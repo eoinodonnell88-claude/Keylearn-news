@@ -1,106 +1,116 @@
 {
- "date": "2026-12-20",
- "top": "tiktok-fine",
+ "date": "2026-12-21",
+ "top": "un-caretaker",
  "stories": [
   {
-   "id": "tiktok-fine",
-   "cat": "Tech",
-   "title": "EU fines TikTok record 1.9 billion euros",
+   "id": "un-caretaker",
+   "cat": "World",
+   "title": "UN set to pick a caretaker leader",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
-   "easy": "the european union has fined tiktok a huge amount of money. it says the app is designed to keep people scrolling for too long. tiktok must make changes to protect children, but it plans to appeal.",
-   "medium": "The European Union has given TikTok a record fine for its addictive design. Officials say endless scrolling and autoplay harm users, especially children. TikTok must add screen time breaks and stop young users at night. The company disagrees and says it will appeal in court.",
-   "hard": "Is TikTok \"a slot machine\"? EU tech chief Henna Virkkunen thinks so. On 17 December, Brussels fined the app 1.91 billion euros (about $2bn) - the biggest penalty ever under the Digital Services Act. TikTok, which has 189 million EU users, must curb endless scrolling, turn off autoplay by default and pay within three months; it says it will appeal."
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know",
+   "easy": "the united nations needs a new leader. the current chief leaves at the end of december. world powers cannot agree on who should come next, so a stand in leader will run the un for a while.",
+   "medium": "Antonio Guterres will stop leading the United Nations at the end of December. The Security Council has failed to agree on a replacement after many rounds of voting. A caretaker will take charge for two months, and the search for a permanent leader will go on.",
+   "hard": "Who will run the UN from 1 January? Nobody knows yet. After 11 informal polls, the Security Council is still deadlocked: Rebeca Grynspan led with 10 votes but faced two vetoes. A caretaker - probably Catherine Pollard, 66, a UN official since 1989 - should serve for two months (possibly longer), but she cannot launch \"new initiatives\" or make appointments."
   },
   {
-   "id": "bbc-licence",
+   "id": "lords-senate",
    "cat": "UK",
-   "title": "TV licence to become a cheaper household fee",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee",
-   "easy": "the tv licence is going to change. every home in the uk will pay a new fee for the bbc. it will cost less than the old licence. young people and poorer homes can pay even less.",
-   "medium": "The government plans to replace the TV licence with a new national media licence. Every household would pay it, but the cost would be lower than today. A cheaper basic option would help young people and families on low incomes. Critics say it is simply a new tax.",
-   "hard": "From 1 January 2028, the 180-pound TV licence will be replaced by a 150-pound \"national media licence\" paid by every UK household; a 100-pound basic tier is planned for young people and those on low incomes. The government says 23 million payers would save about 30 pounds a year. Kemi Badenoch disagrees: she calls it a tax on working people."
+   "title": "PM and Palace clash over Lords plan",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-19/burnham-locked-in-dispute-with-the-king-over-abolishing-house-of-lords",
+   "easy": "the prime minister wants to get rid of the house of lords. he would replace it with a new senate. the palace has asked how the new chamber would still check new laws carefully.",
+   "medium": "Prime Minister Andy Burnham plans to scrap the House of Lords and replace it with a Senate of the Nations and Regions. Buckingham Palace asked how the Lords' experience would be kept. Burnham says Britain must not become a museum, while the Conservatives say it will not cut bills.",
+   "hard": "Should Britain abolish the House of Lords? Andy Burnham thinks so: his 10-year plan, published on Thursday, would create a \"Senate of the Nations and Regions\" with indirectly elected members. In an unusual move, the Palace asked how \"legislative scrutiny\" would be protected. Burnham replied that the UK cannot be a \"museum state\"; Kemi Badenoch called the intervention \"highly unusual\"."
   },
   {
-   "id": "white-christmas",
+   "id": "kings-message",
    "cat": "UK",
-   "title": "Will it be a white Christmas this year?",
-   "src": "Met Office",
-   "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-christmas-forecast-begins-to-take-shape",
-   "easy": "will it snow on christmas day. the weather experts are not sure yet. it could be mild or it could be cold. lots of snow is not likely, but one snowflake is enough to count.",
-   "medium": "The Met Office says the weather for Christmas is still uncertain. High or low pressure could take charge, so it might be mild or cold. Widespread snow is not expected, but a single snowflake seen at an official weather station would make it a white Christmas.",
-   "hard": "Snow on 25 December? The Met Office says it's roughly a 50:50 call between high and low pressure, so the day could be mild (south-westerly winds) or cold (easterly winds). Widespread snow isn't \"strongly signalled\" - but a \"technical\" white Christmas needs just one snowflake at one of the UK's official weather stations. Before then, thundery showers may hit the south."
+   "title": "King films Christmas message at Highgrove",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-19/kings-christmas-message-recorded-at-highgrove-home-for-first-time",
+   "easy": "the king has recorded his christmas message at his country home for the first time. the home is called highgrove. some parts were filmed in its gardens. it will be shown on christmas day.",
+   "medium": "King Charles has recorded this year's Christmas message at Highgrove, his home in Gloucestershire. It is the first time the speech has been filmed there. Some parts were shot in the famous gardens, which the King redesigned to be organic. The message will be broadcast on Christmas Day.",
+   "hard": "For the first time, the King's Christmas message was filmed at Highgrove - a Grade II-listed Georgian house near Tetbury, built between 1796 and 1798. The Duchy of Cornwall bought it in 1980; its organic gardens have been open to tours since the early 1990s (and run by the King's Foundation since 2021). When will it air? On 25 December, as usual."
   },
   {
-   "id": "rotary-speaker",
+   "id": "two-jobs",
+   "cat": "UK",
+   "title": "Record 1.4 million people work two jobs",
+   "src": "LBC",
+   "url": "https://www.lbc.co.uk/article/record-number-work-two-jobs-5Hjdpj9_2/",
+   "easy": "more people in the uk now have two jobs than ever before. about one point four million people do it. many say rising bills are the reason. energy bills are set to go up again in january.",
+   "medium": "A record number of people in the UK now work two jobs, according to official figures. About one point four million people have a second job, the most since records began. Experts say rising energy bills and household costs are pushing many people to take on extra work.",
+   "hard": "How many Britons now juggle two jobs? A record 1.4 million, say ONS figures - the highest since records began in 1992, and 94,000 more than a year earlier. Over half already work full-time in their main job. Meanwhile, Ofgem says average energy bills will rise 25% to 2,166 pounds in January; experts warn \"side hustles\" are often glamorised."
+  },
+  {
+   "id": "man-utd-bottom",
+   "cat": "Sport",
+   "title": "Man United bottom at Christmas",
+   "src": "LBC",
+   "url": "https://www.lbc.co.uk/article/manchester-united-bottom-christmas-arsenal-loss-3-2-5Hjdpj7_2/",
+   "easy": "manchester united lost three two to arsenal. it means united will be bottom of the premier league at christmas. this has not happened to the club for about ninety years. arsenal stay top.",
+   "medium": "Manchester United lost three goals to two at Arsenal on Sunday. The defeat leaves United bottom of the Premier League at Christmas for the first time in about ninety years. Bruno Fernandes scored twice, but it was not enough. Arsenal are now six points clear at the top.",
+   "hard": "Arsenal 3, Manchester United 2: was this United's lowest point in decades? Goals from Tzolis, Hincapie and Havertz sank them; Bruno Fernandes scored twice (one a penalty). United have just 11 points from 16 games - bottom at Christmas for the first time since 1936. History is grim: only 4 of 34 previous Christmas-bottom teams avoided relegation."
+  },
+  {
+   "id": "dune-china",
+   "cat": "World",
+   "title": "China cancels Dune film premiere",
+   "src": "LBC",
+   "url": "https://www.lbc.co.uk/article/dune-part-three-cancelled-china-5HjdphW_2/",
+   "easy": "china has cancelled the premiere of the new dune film. no clear reason was given. a costume designer said one robe in the film was inspired by the dalai lama, who china opposes.",
+   "medium": "The premiere of Dune Part Three in China was suddenly cancelled. Officials did not explain why. The film's costume designer had said one robe was inspired by something the Dalai Lama wore. China's government sees the exiled Tibetan leader as a threat, so the costume may have caused trouble.",
+   "hard": "Why was Dune: Part Three's Chinese premiere scrapped? Nobody official will say. Events planned for 21-22 December were cancelled, and regulators reportedly said the film \"crossed a red line\". Designer Jacqueline West had admitted a robe was \"inspired by\" the Dalai Lama. The full release (31 December) is now uncertain; Dune: Part Two earned 359 million yuan there in 2024."
+  },
+  {
+   "id": "renfe-hack",
    "cat": "Tech",
-   "title": "Speaker makes swirling sound with no moving parts",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-   "easy": "engineers in nottingham have made a new kind of speaker. old speakers used motors to spin and make a swirling sound. the new one has no moving parts. it moves the sound around a ring of speakers instead.",
-   "medium": "Engineers at the University of Nottingham have built a speaker that creates a swirling sound without any moving parts. Older rotary speakers used motors and belts to spin. The new design passes the sound around a circle of small speakers, and the team hopes musicians everywhere can use it.",
-   "hard": "Since the 1930s, organists have relied on the Leslie speaker: motors and belts spin horns to make a swirling sound. Now a University of Nottingham team - student Nicholas Wolstenholme and Dr Fernando Perez-Cota - has built a \"solid-state\" version with no moving parts. Its ring of speakers shifts sound electronically; the team calls it the biggest sound-effects advance since the 1990s."
-  },
-  {
-   "id": "unifil-lebanon",
-   "cat": "World",
-   "title": "UN agrees plan for peacekeepers to leave Lebanon",
-   "src": "Le Monde",
-   "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
-   "easy": "the united nations has agreed how its peacekeepers will leave lebanon. the soldiers have been there for many years. they will leave slowly next year. france wants a new team to help lebanon after they go.",
-   "medium": "The UN Security Council has approved a plan for its peacekeeping force to leave southern Lebanon. The force will pull out step by step during next year. It will still help with clearing mines and linking the Lebanese and Israeli armies. France is planning a new mission to follow it.",
-   "hard": "After 48 years, UNIFIL is going home. On 18 December, the UN Security Council passed Resolution 2844 by 13 votes (China and Russia abstained). The mandate ends on 31 December, but the pull-out runs through 2027; meanwhile, peacekeepers will clear mines and link the Lebanese and Israeli armies. In November the force had 7,485 troops from 45 countries."
-  },
-  {
-   "id": "duterte-removed",
-   "cat": "World",
-   "title": "Philippine Senate removes Vice President Duterte",
+   "title": "Spanish rail firm Renfe hit by hackers",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
-   "easy": "the vice president of the philippines has lost her job. senators voted to remove sara duterte. they said she could not explain where a lot of her money came from. she says she did nothing wrong.",
-   "medium": "Senators in the Philippines have voted to remove Vice President Sara Duterte from office. Her trial focused on wealth that she had not explained. Most senators found her guilty, which was more than enough to remove her. Duterte denies doing anything wrong and could be banned from future elections.",
-   "hard": "Guilty: on 17 December, 15 of 20 Philippine senators voted to remove Vice President Sara Duterte (4 voted to acquit; 1 abstained), clearing the 14 votes needed. Her trial centred on about $13m in undisclosed assets. Senator Francis Escudero called it \"a betrayal of public trust\". Duterte denies any wrongdoing and may be barred from future office."
+   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
+   "easy": "hackers broke into the computer systems of renfe, the train company in spain. personal details of website users were taken. the company says card details look safe, but users should change passwords.",
+   "medium": "Renfe, the state rail company in Spain, says it was hit by a cyberattack. Hackers reached personal information belonging to people registered on its website. Renfe says there is no sign that card details were taken. It has told users to change their passwords, including on other sites.",
+   "hard": "Is your train ticket data safe? Spain's state rail operator, Renfe, says a \"third party\" gained unauthorised access to its systems - an attack thought to have begun on 11 December. Personal details of website users were exposed, though there is no evidence card data was taken. Advice: change your password (and any reused ones). How many people were affected? Renfe won't say."
   },
   {
-   "id": "france-protests",
-   "cat": "World",
-   "title": "France sends 70,000 police for Christmas protests",
-   "src": "South China Morning Post (AFP)",
-   "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
-   "easy": "france has sent lots of police onto its streets. people are protesting about the cost of living. marches are not allowed in city centres. the government wants to stop the trouble seen in october.",
-   "medium": "France has sent thousands of police across the country for protests on the last Christmas shopping weekend. Students, unions and the Yellow Vests are angry about the cost of living. Marches have been banned from city centres after riots in October, and protesters are not happy about it.",
-   "hard": "How do you police a protest on the busiest shopping weekend of the year? France's answer: 70,000 officers. Interior Minister Laurent Nunez has banned marches from city centres after the riots of 17 October, when city halls were attacked and cars set alight. Protesters - students, unions and the Yellow Vests - call the ban a \"declaration of war\"."
+   "id": "google-ai-quits",
+   "cat": "Tech",
+   "title": "Second Google AI expert quits over safety",
+   "src": "The Independent",
+   "url": "https://uk.news.yahoo.com/google-rocked-second-engineer-quits-201428583.html",
+   "easy": "another expert has left google. he worked on making ai safer. he says ai is moving too fast and safety work cannot keep up. he wants the world to slow down ai.",
+   "medium": "A second senior engineer has quit Google with a warning about artificial intelligence. Neel Nanda led a team trying to understand how AI models think. He says the technology is moving too fast and that we urgently need to slow down development and speed up safety research.",
+   "hard": "Is AI \"going too fast\"? Neel Nanda thinks so. After 3 years leading Google's interpretability team, he quit, writing: \"We urgently need to slow AI development and speed up safety.\" He is the second to leave this month; Jeff Klingner, there for 14 years, warned of a \"reckless pace\". (Geoffrey Hinton left Google in 2023 for similar reasons.)"
   },
   {
-   "id": "roman-telescope",
+   "id": "south-pole-map",
    "cat": "Science",
-   "title": "NASA shares first Roman telescope images",
-   "src": "ScienceDaily (NASA)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
-   "easy": "nasa has shared the first pictures from a new space telescope. it can see huge parts of space at once. one picture shows a big cloud where stars are born. the telescope will start its main work next year.",
-   "medium": "NASA has revealed the first images from the Nancy Grace Roman Space Telescope. It can capture huge areas of the sky without losing detail. The pictures show glowing gas clouds, crowded star fields and distant galaxies. Scientists will use it to study dark matter and search for planets.",
-   "hard": "One picture, more than 10 billion pixels: NASA's Nancy Grace Roman Space Telescope, launched on 30 August 2026, has sent its first seven views. They include the Carina Nebula (about 19,000 square light-years), the Orion Nebula (about 1,500 light-years away) and a Galactic Centre mosaic of roughly 300 million stars. Full science work should begin by 1 January 2027."
-  },
-  {
-   "id": "tardigrades-mars",
-   "cat": "Science",
-   "title": "Water bears could survive on Mars for ages",
+   "title": "Telescope maps hidden matter in space",
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-   "easy": "tardigrades are tiny animals that are very tough. scientists tested them in fake mars soil and air. sleeping tardigrades could live there for over a thousand years. but waking up in the soil would be hard.",
-   "medium": "Tardigrades, also called water bears, are tiny animals famous for surviving extreme conditions. Scientists tested dried out tardigrades in fake Martian soil, air and radiation. The thin air did not harm them, but radiation and the soil did. If shielded, they might survive on Mars for more than a thousand years.",
-   "hard": "Could a \"water bear\" outlast us on Mars? A Penn State-led team tested about 6,000 dried-out tardigrades for 28 days under simulated Martian conditions. The CO2-heavy air did little harm; UV radiation and fake regolith (soil) did much more. Shielded from UV, dormant tardigrades might survive over 1,000 years - though reviving in unwashed soil would be tough."
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "easy": "a telescope at the south pole has made a new map of the universe. it shows where matter is, even dark matter we cannot see. it uses the oldest light in space to do it.",
+   "medium": "Scientists have used the South Pole Telescope to make the deepest map of the universe so far. They studied the oldest light in space and how gravity bends it. This shows where matter has gathered, including invisible dark matter. The results match those from other major telescopes.",
+   "hard": "How do you map something invisible? Use gravity. A team from 30 institutions studied the cosmic microwave background - the oldest light we can see - across about 1,500 square degrees of sky, using data from 2019 and 2020. Tiny bends in that light reveal dark matter. Lead author Yuuki Omori calls it \"the deepest map of the universe we have so far\"."
   },
   {
-   "id": "orinoco-crocs",
+   "id": "garlic-mice",
    "cat": "Science",
-   "title": "Colombia frees 19 rare adult crocodiles",
-   "src": "Colombian Ministry of Environment",
-   "url": "https://www.minambiente.gov.co/milagro-en-el-orinoco-19-cocodrilos-regresan-a-su-habitat-en-una-apuesta-del-gobierno-de-la-espriella-por-recuperar-a-la-especie/",
-   "easy": "colombia has set nineteen big crocodiles free. this kind of crocodile is very rare. people hunted them for their skins. the crocodiles were flown to a national park in a big plane and let go in a river.",
-   "medium": "Colombia has released nineteen adult Orinoco crocodiles into the wild for the first time. The species is critically endangered because people once hunted it for its skin. The animals were flown to El Tuparro National Park by the air force. Officials hope they will now breed in the river.",
-   "hard": "Each one weighs over 250kg: on 14 December, Colombia released 19 adult Orinoco crocodiles (Crocodylus intermedius) at El Tuparro National Park - the first time mature adults of this critically endangered species have been freed. A Hercules plane and a 21-person team moved them. Minister Fabio Arjona called it the \"Miracle on the Orinoco\"; more releases are planned."
+   "title": "Garlic compound helps old mice get stronger",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
+   "easy": "scientists in japan found that a substance in aged garlic helped old mice. the mice got stronger and less frail. it has not been shown to work in people yet.",
+   "medium": "Researchers in Japan have found that a compound in aged garlic extract helped older mice become stronger. The mice were less frail and kept a healthier body temperature. The compound works through fat and the brain, not muscle directly. Scientists still need to test whether it helps people.",
+   "hard": "Could aged garlic slow ageing? In mice, perhaps. Tokyo researchers found that S1PC - a compound in aged garlic extract - lowered frailty scores, boosted muscle force and restored body temperature in old mice. Oddly, it works via fat tissue and the brain (the hypothalamus). Caveats: human tests only measured blood markers, and garlic firm Wakunaga sponsored the 2026 study."
+  },
+  {
+   "id": "diamond-maser",
+   "cat": "Science",
+   "title": "Diamond device could boost quantum computers",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "easy": "scientists in japan used a diamond to make very weak signals much stronger. the idea is based on an old invention called the maser. it could help future quantum computers work better.",
+   "medium": "Scientists in Okinawa, Japan have built a diamond device that makes faint microwave signals over a thousand times stronger. It is based on the maser, which was invented in the nineteen fifties. The device adds very little noise, so it could help read results from quantum computers.",
+   "hard": "What can a 72-year-old invention do for quantum computing? Quite a lot. The maser, first shown in 1954 (six years before the laser), inspired OIST's new diamond amplifier: it boosts faint microwave signals over 1,000-fold while adding just 2.55 quanta of noise (the absolute limit is 0.5). It runs near absolute zero; the study appeared in Nature Communications."
   }
  ]
 }

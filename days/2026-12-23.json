@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-23",
+ "top": "starship-double-catch",
+ "stories": [
+  {
+   "id": "starship-double-catch",
+   "cat": "Science",
+   "title": "SpaceX catches both halves of its giant rocket",
+   "src": "FOX Weather",
+   "url": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster",
+   "easy": "a giant rocket went to space and both of its parts came back. huge metal arms on a tower caught the first part within minutes. the second part was caught the next day.",
+   "medium": "SpaceX has caught both parts of its Starship rocket on the same mission for the first time. The booster returned to its Texas launch tower minutes after liftoff. The spacecraft followed a day later, after releasing a group of internet satellites in space.",
+   "hard": "Can a whole rocket be used again? SpaceX hopes so: on 21 December, its tower arms in Texas caught the Super Heavy booster just over 6 minutes after liftoff. Then, on 22 December, they caught Starship itself (after more than 22 hours in space). The mission - Flight 16 - also released 24 Starlink satellites; Elon Musk says both parts \"will be reflown\"."
+  },
+  {
+   "id": "un-pollard",
+   "cat": "World",
+   "title": "UN backs first woman to lead it, for two months",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "easy": "the united nations is close to having a woman in charge for the first time. catherine pollard from guyana has been picked to lead it for two months. a bigger vote must still agree.",
+   "medium": "The Security Council has backed Catherine Pollard, a diplomat from Guyana, as temporary head of the United Nations. She would be the first woman to lead the organisation. Members have failed to agree on a permanent leader, and the General Assembly must still approve her.",
+   "hard": "Who will run the UN in January? The Security Council has named Catherine Pollard, 66, as caretaker: she would serve from 1 January to 28 February, replacing Antonio Guterres. She would be the first woman in charge in 81 years; however, all 193 member states must still have their say. Why a \"caretaker\"? Because 11 attempts to choose a permanent chief have failed."
+  },
+  {
+   "id": "australia-hacks",
+   "cat": "Tech",
+   "title": "Australia blames criminals for wave of hacks",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
+   "easy": "hackers have caused trouble for shops in australia just before christmas. some shelves were left empty. experts say criminals who want money did it, not another country. people have been told to shop as normal.",
+   "medium": "Australia says criminal gangs, not foreign governments, are behind a wave of cyberattacks. Woolworths, the country's largest supermarket, was hit hardest and some shelves were left empty before Christmas. The prime minister has asked people to shop normally and treat shop workers with respect.",
+   "hard": "Who is hacking Australia? Not a rival state, says spy agency chief Abigail Bradshaw: \"Cybercriminals are opportunistic.\" Woolworths (the biggest supermarket) was hit hardest; a hack on 16 December reportedly reached about 14 million customer and member records. Online shopping there may not return before the new year - and analysts think lost sales could total 1.1 billion Australian dollars."
+  },
+  {
+   "id": "uk-growth",
+   "cat": "UK",
+   "title": "UK economy grew a little less than thought",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-22/economic-growth-not-as-strong-as-first-thought-in-third-quarter-ons",
+   "easy": "the uk economy grew over the summer, but by a bit less than people first thought. computer firms helped it to grow. builders had a harder time, and their work went down.",
+   "medium": "New figures show the UK economy grew slightly less than first thought between July and September. Growth was still faster than in the previous three months. Computer programming firms gave the biggest boost to services, while construction shrank by more than first estimated.",
+   "hard": "How fast is the UK economy growing? Slightly slower than we thought: it grew 0.6% between July and September, not 0.7%. That still beats the 0.5% seen in the previous quarter. Services rose 0.8% and manufacturing 1.1%; construction, however, fell 1.3%. The economy grew \"a little less strongly\" than first estimated, said Liz McKeown (of the Office for National Statistics)."
+  },
+  {
+   "id": "energy-help",
+   "cat": "UK",
+   "title": "MPs want more help with winter energy bills",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-21/mps-call-for-low-income-households-to-receive-further-250-to-cover-energy-bills",
+   "easy": "energy bills are going up in january. a group of mps says poorer homes need more money to stay warm this winter. they fear that many people who need help will miss out.",
+   "medium": "A group of MPs wants the government to give poorer households more help with energy bills this winter. They say the current payment will miss many families who need it, while some wealthy homes will receive it. The government says millions will also get a separate discount.",
+   "hard": "Is 100 pounds enough to keep warm? MPs say no: they want up to 250 pounds more for low-income homes. The price cap will rise 26% for the three months to March, and the committee fears 700,000 of the poorest households could be left \"in the cold\". Meanwhile, 3.5 million of the wealthiest homes would be paid (14% of the funding)."
+  },
+  {
+   "id": "record-cash",
+   "cat": "UK",
+   "title": "Average cash withdrawal hits a record high",
+   "src": "LBC",
+   "url": "https://lbc.co.uk/article/d956b5ca966d45dca4463768463ebbda-5Hjdpnh_2",
+   "easy": "people are taking out more money each time they use a cash machine. the average amount hit a new high last week. some of that cash will be given as christmas presents.",
+   "medium": "The average amount taken from a cash machine reached a record high last Friday. People are still using the machines less often than a year ago, though. A survey found a quarter of adults plan to give cash this Christmas, and some will give emergency items like power banks.",
+   "hard": "Is cash making a comeback? Not quite. The average withdrawal hit a record on 18 December (just over 110 pounds), yet total transactions last week were down 6.5% on a year ago. In a survey, 25% of adults said they would give cash for Christmas; 17% chose emergency gifts. A power bank \"could be the most useful one\", said Graham Mott of Link."
+  },
+  {
+   "id": "christmas-weather",
+   "cat": "UK",
+   "title": "Mild south, showery north for Christmas Day",
+   "src": "Met Office",
+   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/mixed-weather-for-christmas-week",
+   "easy": "christmas day will feel very mild in the south of the uk. the north will be cooler, with some sun and some showers. snow may fall on high hills in scotland, but not in towns.",
+   "medium": "The Met Office expects a split in the weather on Christmas Day. The south will be very mild, with rain in parts of England and Wales. The north will be closer to normal, with sunshine and showers. Any snow should stay on high ground in Scotland.",
+   "hard": "Will it snow on 25 December? Possibly - but only over Scottish high ground, says the Met Office. First comes the wind: gusts of 50-60 mph are expected on 23 December (mainly over high ground and western coasts). Christmas Day then splits: very mild south; showery north. For an official \"white Christmas\", just 1 snowflake must be seen at a Met Office site."
+  },
+  {
+   "id": "south-sudan-hunger",
+   "cat": "World",
+   "title": "Experts warn of famine in South Sudan",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+   "easy": "experts say parts of south sudan may soon run out of food. fighting has forced many people to leave their homes, and there has been too little rain. aid groups want to get help there fast.",
+   "medium": "Experts have warned that famine is expected in parts of South Sudan in the coming months. Fighting has forced many families from their homes, while dry weather and cuts to aid have made things worse. The World Food Programme has promised to work with others to get help to families.",
+   "hard": "What happens when war, drought and aid cuts collide? In South Sudan, experts expect famine in 3 counties (Nyirol, Uror and Akobo West) before the end of March. Conflict has displaced about 465,000 people since January; dry spells have made things worse. \"People are already suffering,\" said Mutina Chimuka of the World Food Programme. It would be the country's third famine since 2011."
+  },
+  {
+   "id": "bacteria-computer",
+   "cat": "Tech",
+   "title": "Scientists build a computer from bacteria",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "easy": "scientists have made a computer that uses living bacteria. the tiny cells move through a maze of very small paths to find answers. as the cells grow in number, the computer can do more work.",
+   "medium": "Researchers led by McGill University in Canada have built a computer that runs on living bacteria. The cells travel through a network of microscopic channels, and each path stands for a possible answer. The team says it could work alongside normal computers, not replace them.",
+   "hard": "Could bacteria do your maths homework? Perhaps: a team led by McGill University has turned a classic problem into a maze of tiny channels, where each route is a possible answer. About 1 million living \"chips\" (bacteria) search at the same time; each one is slow, but together they are powerful. Possible uses include encryption, biology and AI - after 2 decades of teamwork."
+  },
+  {
+   "id": "moon-rocks",
+   "cat": "Science",
+   "title": "Sealed Moon samples hold a surprise",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "easy": "astronauts brought back samples from the moon long ago, and some were kept sealed for years. scientists have now tested them. they found a kind of sulfur mix that does not match the earth.",
+   "medium": "Scientists have studied Moon samples that were sealed away after the last Apollo mission. The sulfur inside is very different from anything found on Earth, which surprised the team. It may come from an early lunar atmosphere, or from the object thought to have formed the Moon.",
+   "hard": "What was hiding in a tube sealed since 1972? A puzzle! Apollo 17 astronauts pushed the tube about 60 cm into the lunar soil; decades later, James Dottin's team (at Brown University) found unusually low levels of sulfur-33. Two explanations exist: the Moon once had a thin atmosphere, or the sulfur came from \"Theia\" - the Mars-sized body thought to have hit the young Earth."
+  },
+  {
+   "id": "drowned-forests",
+   "cat": "Science",
+   "title": "Drowned forests are now homes for fish",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "easy": "long ago, the sea rose and covered forests near mozambique. the old forest floor is now a reef under the water. young fish, lobsters and oysters live there, and seagrass grows on it.",
+   "medium": "Forests that were covered by rising seas long ago have become busy underwater reefs. Scientists studied them in shallow water off Mozambique. They have no living coral, but they shelter young fish, spiny lobsters and oysters. Similar reefs may exist in other parts of the world.",
+   "hard": "Can a forest become a reef? Off Mozambique, it already has: scientists surveyed 3 \"peat reefs\", made from soil formed roughly 300 to 5,000 years ago. Each one (just 2 to 4 metres deep) had between 26 and 36 species of small fish; much like a nearby coral reef. \"What was once a forest floor is now a nursery for reef fish,\" said Mario Lebrato."
+  },
+  {
+   "id": "man-city-appeal",
+   "cat": "Sport",
+   "title": "Man City await verdict after appeal ends",
+   "src": "LBC",
+   "url": "https://www.lbc.co.uk/article/manchester-city-appeal-financial-misconduct-5HjdpmJ_2/",
+   "easy": "manchester city must wait to hear what happens next. the club was found to have broken money rules, and it has asked for that to be changed. the answer should come in january.",
+   "medium": "Manchester City's appeal against a ruling that they broke financial rules has finished in London. Three people will now decide whether the ruling should stand, and their verdict is expected in January. If most of it is upheld, the club could face severe punishment.",
+   "hard": "What next for Manchester City? Their appeal is \"all finished\", said the club's lawyer, Lord Pannick, on 21 December. The club is challenging a ruling that it broke financial rules over 9 seasons; a 3-person board will now decide. Its verdict is due within 30 days (by about 20 January), although Christmas could cause a delay. If the club loses - severe sanctions may follow."
+  }
+ ]
+}

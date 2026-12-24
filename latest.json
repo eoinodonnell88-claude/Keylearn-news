@@ -1,126 +1,126 @@
 {
- "date": "2026-12-23",
- "top": "starship-double-catch",
- "stories": [
-  {
-   "id": "starship-double-catch",
-   "cat": "Science",
-   "title": "SpaceX catches both halves of its giant rocket",
-   "src": "FOX Weather",
-   "url": "https://www.foxweather.com/earth-space/spacex-makes-history-first-ever-double-catch-starship-super-heavy-booster",
-   "easy": "a giant rocket went to space and both of its parts came back. huge metal arms on a tower caught the first part within minutes. the second part was caught the next day.",
-   "medium": "SpaceX has caught both parts of its Starship rocket on the same mission for the first time. The booster returned to its Texas launch tower minutes after liftoff. The spacecraft followed a day later, after releasing a group of internet satellites in space.",
-   "hard": "Can a whole rocket be used again? SpaceX hopes so: on 21 December, its tower arms in Texas caught the Super Heavy booster just over 6 minutes after liftoff. Then, on 22 December, they caught Starship itself (after more than 22 hours in space). The mission - Flight 16 - also released 24 Starlink satellites; Elon Musk says both parts \"will be reflown\"."
-  },
-  {
-   "id": "un-pollard",
-   "cat": "World",
-   "title": "UN backs first woman to lead it, for two months",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-   "easy": "the united nations is close to having a woman in charge for the first time. catherine pollard from guyana has been picked to lead it for two months. a bigger vote must still agree.",
-   "medium": "The Security Council has backed Catherine Pollard, a diplomat from Guyana, as temporary head of the United Nations. She would be the first woman to lead the organisation. Members have failed to agree on a permanent leader, and the General Assembly must still approve her.",
-   "hard": "Who will run the UN in January? The Security Council has named Catherine Pollard, 66, as caretaker: she would serve from 1 January to 28 February, replacing Antonio Guterres. She would be the first woman in charge in 81 years; however, all 193 member states must still have their say. Why a \"caretaker\"? Because 11 attempts to choose a permanent chief have failed."
-  },
-  {
-   "id": "australia-hacks",
-   "cat": "Tech",
-   "title": "Australia blames criminals for wave of hacks",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
-   "easy": "hackers have caused trouble for shops in australia just before christmas. some shelves were left empty. experts say criminals who want money did it, not another country. people have been told to shop as normal.",
-   "medium": "Australia says criminal gangs, not foreign governments, are behind a wave of cyberattacks. Woolworths, the country's largest supermarket, was hit hardest and some shelves were left empty before Christmas. The prime minister has asked people to shop normally and treat shop workers with respect.",
-   "hard": "Who is hacking Australia? Not a rival state, says spy agency chief Abigail Bradshaw: \"Cybercriminals are opportunistic.\" Woolworths (the biggest supermarket) was hit hardest; a hack on 16 December reportedly reached about 14 million customer and member records. Online shopping there may not return before the new year - and analysts think lost sales could total 1.1 billion Australian dollars."
-  },
-  {
-   "id": "uk-growth",
-   "cat": "UK",
-   "title": "UK economy grew a little less than thought",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-22/economic-growth-not-as-strong-as-first-thought-in-third-quarter-ons",
-   "easy": "the uk economy grew over the summer, but by a bit less than people first thought. computer firms helped it to grow. builders had a harder time, and their work went down.",
-   "medium": "New figures show the UK economy grew slightly less than first thought between July and September. Growth was still faster than in the previous three months. Computer programming firms gave the biggest boost to services, while construction shrank by more than first estimated.",
-   "hard": "How fast is the UK economy growing? Slightly slower than we thought: it grew 0.6% between July and September, not 0.7%. That still beats the 0.5% seen in the previous quarter. Services rose 0.8% and manufacturing 1.1%; construction, however, fell 1.3%. The economy grew \"a little less strongly\" than first estimated, said Liz McKeown (of the Office for National Statistics)."
-  },
-  {
-   "id": "energy-help",
-   "cat": "UK",
-   "title": "MPs want more help with winter energy bills",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-21/mps-call-for-low-income-households-to-receive-further-250-to-cover-energy-bills",
-   "easy": "energy bills are going up in january. a group of mps says poorer homes need more money to stay warm this winter. they fear that many people who need help will miss out.",
-   "medium": "A group of MPs wants the government to give poorer households more help with energy bills this winter. They say the current payment will miss many families who need it, while some wealthy homes will receive it. The government says millions will also get a separate discount.",
-   "hard": "Is 100 pounds enough to keep warm? MPs say no: they want up to 250 pounds more for low-income homes. The price cap will rise 26% for the three months to March, and the committee fears 700,000 of the poorest households could be left \"in the cold\". Meanwhile, 3.5 million of the wealthiest homes would be paid (14% of the funding)."
-  },
-  {
-   "id": "record-cash",
-   "cat": "UK",
-   "title": "Average cash withdrawal hits a record high",
-   "src": "LBC",
-   "url": "https://lbc.co.uk/article/d956b5ca966d45dca4463768463ebbda-5Hjdpnh_2",
-   "easy": "people are taking out more money each time they use a cash machine. the average amount hit a new high last week. some of that cash will be given as christmas presents.",
-   "medium": "The average amount taken from a cash machine reached a record high last Friday. People are still using the machines less often than a year ago, though. A survey found a quarter of adults plan to give cash this Christmas, and some will give emergency items like power banks.",
-   "hard": "Is cash making a comeback? Not quite. The average withdrawal hit a record on 18 December (just over 110 pounds), yet total transactions last week were down 6.5% on a year ago. In a survey, 25% of adults said they would give cash for Christmas; 17% chose emergency gifts. A power bank \"could be the most useful one\", said Graham Mott of Link."
-  },
-  {
-   "id": "christmas-weather",
-   "cat": "UK",
-   "title": "Mild south, showery north for Christmas Day",
-   "src": "Met Office",
-   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/mixed-weather-for-christmas-week",
-   "easy": "christmas day will feel very mild in the south of the uk. the north will be cooler, with some sun and some showers. snow may fall on high hills in scotland, but not in towns.",
-   "medium": "The Met Office expects a split in the weather on Christmas Day. The south will be very mild, with rain in parts of England and Wales. The north will be closer to normal, with sunshine and showers. Any snow should stay on high ground in Scotland.",
-   "hard": "Will it snow on 25 December? Possibly - but only over Scottish high ground, says the Met Office. First comes the wind: gusts of 50-60 mph are expected on 23 December (mainly over high ground and western coasts). Christmas Day then splits: very mild south; showery north. For an official \"white Christmas\", just 1 snowflake must be seen at a Met Office site."
-  },
-  {
-   "id": "south-sudan-hunger",
-   "cat": "World",
-   "title": "Experts warn of famine in South Sudan",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
-   "easy": "experts say parts of south sudan may soon run out of food. fighting has forced many people to leave their homes, and there has been too little rain. aid groups want to get help there fast.",
-   "medium": "Experts have warned that famine is expected in parts of South Sudan in the coming months. Fighting has forced many families from their homes, while dry weather and cuts to aid have made things worse. The World Food Programme has promised to work with others to get help to families.",
-   "hard": "What happens when war, drought and aid cuts collide? In South Sudan, experts expect famine in 3 counties (Nyirol, Uror and Akobo West) before the end of March. Conflict has displaced about 465,000 people since January; dry spells have made things worse. \"People are already suffering,\" said Mutina Chimuka of the World Food Programme. It would be the country's third famine since 2011."
-  },
-  {
-   "id": "bacteria-computer",
-   "cat": "Tech",
-   "title": "Scientists build a computer from bacteria",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-   "easy": "scientists have made a computer that uses living bacteria. the tiny cells move through a maze of very small paths to find answers. as the cells grow in number, the computer can do more work.",
-   "medium": "Researchers led by McGill University in Canada have built a computer that runs on living bacteria. The cells travel through a network of microscopic channels, and each path stands for a possible answer. The team says it could work alongside normal computers, not replace them.",
-   "hard": "Could bacteria do your maths homework? Perhaps: a team led by McGill University has turned a classic problem into a maze of tiny channels, where each route is a possible answer. About 1 million living \"chips\" (bacteria) search at the same time; each one is slow, but together they are powerful. Possible uses include encryption, biology and AI - after 2 decades of teamwork."
-  },
-  {
-   "id": "moon-rocks",
-   "cat": "Science",
-   "title": "Sealed Moon samples hold a surprise",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-   "easy": "astronauts brought back samples from the moon long ago, and some were kept sealed for years. scientists have now tested them. they found a kind of sulfur mix that does not match the earth.",
-   "medium": "Scientists have studied Moon samples that were sealed away after the last Apollo mission. The sulfur inside is very different from anything found on Earth, which surprised the team. It may come from an early lunar atmosphere, or from the object thought to have formed the Moon.",
-   "hard": "What was hiding in a tube sealed since 1972? A puzzle! Apollo 17 astronauts pushed the tube about 60 cm into the lunar soil; decades later, James Dottin's team (at Brown University) found unusually low levels of sulfur-33. Two explanations exist: the Moon once had a thin atmosphere, or the sulfur came from \"Theia\" - the Mars-sized body thought to have hit the young Earth."
-  },
-  {
-   "id": "drowned-forests",
-   "cat": "Science",
-   "title": "Drowned forests are now homes for fish",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-   "easy": "long ago, the sea rose and covered forests near mozambique. the old forest floor is now a reef under the water. young fish, lobsters and oysters live there, and seagrass grows on it.",
-   "medium": "Forests that were covered by rising seas long ago have become busy underwater reefs. Scientists studied them in shallow water off Mozambique. They have no living coral, but they shelter young fish, spiny lobsters and oysters. Similar reefs may exist in other parts of the world.",
-   "hard": "Can a forest become a reef? Off Mozambique, it already has: scientists surveyed 3 \"peat reefs\", made from soil formed roughly 300 to 5,000 years ago. Each one (just 2 to 4 metres deep) had between 26 and 36 species of small fish; much like a nearby coral reef. \"What was once a forest floor is now a nursery for reef fish,\" said Mario Lebrato."
-  },
-  {
-   "id": "man-city-appeal",
-   "cat": "Sport",
-   "title": "Man City await verdict after appeal ends",
-   "src": "LBC",
-   "url": "https://www.lbc.co.uk/article/manchester-city-appeal-financial-misconduct-5HjdpmJ_2/",
-   "easy": "manchester city must wait to hear what happens next. the club was found to have broken money rules, and it has asked for that to be changed. the answer should come in january.",
-   "medium": "Manchester City's appeal against a ruling that they broke financial rules has finished in London. Three people will now decide whether the ruling should stand, and their verdict is expected in January. If most of it is upheld, the club could face severe punishment.",
-   "hard": "What next for Manchester City? Their appeal is \"all finished\", said the club's lawyer, Lord Pannick, on 21 December. The club is challenging a ruling that it broke financial rules over 9 seasons; a 3-person board will now decide. Its verdict is due within 30 days (by about 20 January), although Christmas could cause a delay. If the club loses - severe sanctions may follow."
-  }
- ]
+  "date": "2026-12-24",
+  "top": "kenya-ebola-free",
+  "stories": [
+    {
+      "id": "kenya-ebola-free",
+      "cat": "World",
+      "title": "Kenya is declared free of Ebola",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+      "easy": "kenya is now free of ebola. no new cases were found for six weeks. health teams worked hard to stop the virus. they will keep checking for it, because it is still spreading in the region.",
+      "medium": "Kenya has been declared free of Ebola after six weeks without a new case. The country found its first ever case in October, in a person who had travelled home from abroad. Health teams will keep checking at borders and clinics for another ninety days.",
+      "hard": "How do you know an outbreak is over? Kenya waited 42 days without a new case; then, on 23 December, it declared itself Ebola-free. The outbreak (the first in its history) began on 6 October and reached 9 cases, including 2 deaths. Checks will go on for 90 more days - the WHO's Kenya representative warned: \"we must stay alert\"."
+    },
+    {
+      "id": "bolivia-miners",
+      "cat": "World",
+      "title": "Miners rescued from flooded mine in Bolivia",
+      "src": "AFP / Kuwait Times",
+      "url": "https://kuwaittimes.com/article/56107/world/at-least-25-miners-rescued-from-flooded-bolivian-gold-mine/",
+      "easy": "a flood trapped a group of miners deep under the ground in bolivia. they waited for many hours with no food or water. divers and soldiers came to help, and most of the miners got out.",
+      "medium": "Rescuers in Bolivia have brought at least twenty five miners out of a flooded gold mine. Heavy rain sent water rushing into the tunnels early on Tuesday. Navy divers went in while machines pumped water out and oxygen in. Sadly, one miner died.",
+      "hard": "Who could reach them in time? More than 30 miners were reported trapped when a flash flood hit a gold mine in Sorata, Bolivia (about 150 km north of La Paz). On 23 December, military teams rescued at least 25; sadly, 1 miner died. Navy divers helped, and pumps sent in oxygen - \"We're still alive,\" one survivor told reporters."
+    },
+    {
+      "id": "christmas-eve-travel",
+      "cat": "UK",
+      "title": "Millions of drivers set off on Christmas Eve",
+      "src": "PA / Yahoo News UK",
+      "url": "https://uk.news.yahoo.com/christmas-eve-traffic-warning-millions-000100529.html",
+      "easy": "it is christmas eve, and millions of cars will be on the roads today. shops and city centres may be very busy. trains will stop early tonight, and none will run on christmas day.",
+      "medium": "Millions of drivers are expected on the roads this Christmas Eve, with long delays likely near city centres and shops. Experts say it is best to set off early. Trains will finish sooner than usual tonight, and no trains will run at all on Christmas Day.",
+      "hard": "Still travelling today? You are not alone: the AA expects 21.9 million cars on the roads this Christmas Eve. Jams are \"more likely to be localised\" (around cities and retail parks), says the RAC. Trains are tricky too; Birmingham New Street has no services for 5 days - part of a 3-year, 13 million pound project to replace old equipment."
+    },
+    {
+      "id": "chip-export-bill",
+      "cat": "Tech",
+      "title": "US Congress backs tougher rules on AI chips",
+      "src": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+      "easy": "leaders in america want new rules for powerful computer chips. firms would have to track where their chips go. this could help stop smuggling. the president has not said if he will sign the plan.",
+      "medium": "The United States Congress has passed a bill to control where powerful computer chips are sold. Companies would need to track their chips, which could make smuggling harder. China has criticised the plan, and President Trump has not said whether he will sign it.",
+      "hard": "Where do the world's most powerful chips end up? A new US bill aims to find out: exported AI chips would need location checks (or similar safeguards), with bigger penalties for breaking the rules. The House passed it 331-0 on 21 December; China called it \"egregious\". Will President Trump sign? His answer on 22 December was short - \"We'll see.\""
+    },
+    {
+      "id": "space-fuel-test",
+      "cat": "Science",
+      "title": "NASA tests a way to store fuel in space",
+      "src": "NASA",
+      "url": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
+      "easy": "a small rocket has taken a new test into space. it will try to store very cold liquid oxygen and move it between tanks. one day, ships could fill up in space on the way to the moon.",
+      "medium": "A small spacecraft has launched from New Zealand to test how to store very cold liquid oxygen in space. It will also try moving the liquid from one tank to another. The results could help future ships refuel before long trips to the Moon and Mars.",
+      "hard": "Could spaceships stop to refuel? A NASA-backed mission called LOXSAT (built by Eta Space) hopes to help: it launched from New Zealand at 12:16 a.m. US Eastern time on 23 December. For 9 months, it will store super-cold liquid oxygen and move it between tanks; the \"cryogenic\" tests could help crews reach the Moon, Mars - and beyond."
+    },
+    {
+      "id": "black-hole-star",
+      "cat": "Science",
+      "title": "Fast star circles our galaxy's black hole",
+      "src": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "easy": "a star has been found close to the giant black hole in the middle of our galaxy. it moves very fast. by watching it, experts hope to test old ideas about how gravity works.",
+      "medium": "Astronomers have found a star that races around the giant black hole at the centre of our galaxy. It completes a full trip in less than nine years, which is a record for stars of its kind. Watching it could help test Einstein's ideas about gravity.",
+      "hard": "How fast can a star go? Meet S301: at its closest to our galaxy's central black hole (known as Sagittarius A*), it travels at more than 8% of the speed of light. One orbit takes just 8.7 years; that is the shortest known for any \"S-star\". Its path also shifts by about 2 degrees each time - a useful test for Einstein's theory."
+    },
+    {
+      "id": "christmas-supermoon",
+      "cat": "Science",
+      "title": "Closest full moon since 2018 lights up the sky",
+      "src": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/article/decembers-supermoon-is-the-closest-full-moon-since-2018-heres-when-to-see-it-141355271.html",
+      "easy": "look up at the sky tonight. the moon will look big, bright and almost full. it has not been this close to us as a full moon for years. you do not need a telescope to see it.",
+      "medium": "A bright supermoon is shining over Christmas this year. It is the closest full moon to Earth in almost nine years, and it will still look almost full on Christmas Eve. You can see it with just your eyes, as long as the clouds stay away.",
+      "hard": "Why does the moon look so bright this week? It is a supermoon: a full moon near its closest point to Earth (about 226,000 miles away). NASA says it can look up to 14% larger and 30% brighter than the farthest full moon. This one - the \"cold moon\" - is the closest since January 2018; it is also the 3rd and last of 2026."
+    },
+    {
+      "id": "santa-tracker",
+      "cat": "World",
+      "title": "Santa tracker returns for its 71st year",
+      "src": "PinkNews",
+      "url": "https://www.thepinknews.com/2026/12/24/norad-santa-tracker-2026/",
+      "easy": "you can follow santa on a map today. a team in america has done this for many years. it all began when a child rang the wrong number, and a kind officer played along.",
+      "medium": "Families around the world can follow Santa on a live map this Christmas Eve. The tradition began in the fifties, when a newspaper advert printed the wrong phone number. A child reached a military base by mistake, and the officer on duty decided to play along.",
+      "hard": "Where is Santa now? NORAD, the US and Canadian air defence team, is tracking him for the 71st year: its live map opens at 9am UK time on 24 December. It all began in 1955 with a wrong number (printed in a Sears advert); the officer on duty said: \"Ho, ho, ho\". Last year brought nearly 440,000 calls - and about 20 million website views."
+    },
+    {
+      "id": "business-confidence",
+      "cat": "UK",
+      "title": "UK firms end the year feeling more confident",
+      "src": "Lloyds Banking Group",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
+      "easy": "many firms in the uk feel a bit more hopeful than they did in january. more than half plan to hire new staff next year. shops are less sure, as their costs are going up.",
+      "medium": "British businesses are ending the year slightly more confident than they began it, according to a survey by Lloyds. More than half of firms expect to take on more staff. Shops are the exception, because rising costs have made them feel less hopeful this month.",
+      "hard": "Are UK firms feeling cheerful? A little: the Lloyds Business Barometer rose 2 points to 46% in December (it was 44% in January). Some 53% of firms expect to hire more people; only 17% expect to have fewer. Retail had a tougher month - down 10 points to 30% - but Lloyds praised the \"grit and resilience\" of businesses in 2026."
+    },
+    {
+      "id": "hmrc-data-breach",
+      "cat": "Tech",
+      "title": "Tax office told off over huge data theft",
+      "src": "LBC",
+      "url": "https://www.lbc.co.uk/article/hmrc-hack-8m-data-slammed-ico-tax-5HjdpmZ_2/",
+      "easy": "hackers took the names and addresses of millions of people from the uk tax office. a fix for the weak spot had been ready for years, but it was not used. the problem has now been solved.",
+      "medium": "The UK tax office has been told off for failing to protect people's data. Hackers stole the names and addresses of more than eight million people. A fix for the weak spot had been ready for years. The tax office says it has found no sign that anyone lost money.",
+      "hard": "Why do software updates matter? Ask HMRC: in September 2023, a hacker used a known flaw to take data on 8.5 million people (mostly names and addresses). A fix had existed since October 2017; it was not installed in time. The data watchdog has now issued a \"reprimand\" - HMRC accepts the findings, and says it has seen no evidence of financial loss."
+    },
+    {
+      "id": "chile-copper-mine",
+      "cat": "World",
+      "title": "Chile shuts big copper mine over river fears",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+      "easy": "chile has closed a very large copper mine. officials say dirty water from the mine ran into a stream. they are worried, because the rivers there help give people water to drink.",
+      "medium": "Chile has ordered a major copper mine to close until it can show that it is safe. Officials say polluted water from the site flowed into a stream near the capital, Santiago. The rivers in that area help supply drinking water to millions of people.",
+      "hard": "What happens when a mine leaks? In Chile, regulators have shut Los Bronces (owned by Anglo American) until it is safe. Officials allege that acidic, metal-filled water reached a stream between 25 November and 19 December; nearby rivers help supply Santiago, home to over 7 million people. One expert called it the \"greatest environmental tragedy\" the country has known - a serious claim."
+    },
+    {
+      "id": "darts-shocks",
+      "cat": "Sport",
+      "title": "Van Gerwen wins as darts seeds tumble",
+      "src": "Mansfield Radio",
+      "url": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-sport/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace/",
+      "easy": "it was a day of shocks at the world darts in london. four top players were knocked out. one big star did win his match, and he will play again after christmas.",
+      "medium": "Michael van Gerwen is through to the third round of the World Darts Championship in London after beating Keane Barry. Other big names were not so lucky, as four seeded players went out on the same day. The players now rest until after Christmas.",
+      "hard": "Is any seed safe at Alexandra Palace? On 23 December, 4 more went out of the World Darts Championship: Cam Crabtree beat Ryan Searle (the 14th seed) 3-1, and Dave Chisnall beat Damon Heta 3-1. Michael van Gerwen survived; he beat Keane Barry 3-1 and said his rival \"deserves all the credit\". Round three starts on 27 December - after a Christmas break."
+    }
+  ]
 }

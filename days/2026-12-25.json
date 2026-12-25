@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-25",
+ "top": "ukraine-christmas-truce",
+ "stories": [
+  {
+   "id": "ukraine-christmas-truce",
+   "cat": "World",
+   "title": "Christmas truce mostly holds in Ukraine",
+   "src": "AFP via Yahoo News",
+   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
+   "easy": "ukraine and russia have agreed to stop fighting for two days over christmas. both sides say the truce is mostly holding, but each blames the other for breaking it. leaders in europe want it to last longer.",
+   "medium": "A Christmas truce between Ukraine and Russia is mostly holding, although each side accuses the other of breaking it. The pause is due to end on Friday night. European leaders want it to continue into January, but Moscow has not agreed to that.",
+   "hard": "Could a short truce lead to something longer? Ukraine and Russia began a 48-hour ceasefire late on 23 December; it is the first of 3 planned pauses (Christmas, New Year and Orthodox Christmas). Russia claims 346 violations by Ukraine - Kyiv reports over 100 by Russia. Still, Zelensky said: \"the situation remains calm in most sectors of the front line.\""
+  },
+  {
+   "id": "mild-christmas-day",
+   "cat": "UK",
+   "title": "Christmas Day could be one of the warmest ever",
+   "src": "Evening Standard via Yahoo News",
+   "url": "https://uk.news.yahoo.com/christmas-day-set-one-warmest-165712405.html",
+   "easy": "this christmas could be one of the warmest ever in the uk. london will be cloudy, with rain and a breeze. there will be no snow in the city, so you may not need your big coat.",
+   "medium": "Forecasters say this could be one of the warmest Christmas Days the UK has ever recorded. London is expected to be cloudy, breezy and damp, with no chance of a white Christmas. The national record was set in Devon more than a hundred years ago.",
+   "hard": "Dreaming of a white Christmas? Not in London: the Met Office expects cloud, drizzle and a high of 14C. The UK record for 25 December is 15.6C (Killerton, Devon, in 1920); London's own best is 15.2C, set in 2015. Forecaster Tom Morgan said: \"It's going to be exceptionally mild.\" Widespread lying snow is rare - it has happened just 4 times since 1960."
+  },
+  {
+   "id": "bethlehem-christmas-eve",
+   "cat": "World",
+   "title": "Thousands gather for Christmas in Bethlehem",
+   "src": "AP via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "easy": "thousands of people came to bethlehem for christmas eve. there was a big tree in red and gold, and scouts played drums and bagpipes. many people hope that more visitors will soon come back to the city.",
+   "medium": "Thousands of people filled Manger Square in Bethlehem on Christmas Eve. Scout bands marched with drums and bagpipes near a tall tree in red and gold. The city cancelled its celebrations during the first two years of the Gaza war, and most residents rely on tourism for work.",
+   "hard": "Is Bethlehem's Christmas spirit returning? On 24 December, thousands packed Manger Square; scouts marched with drums and bagpipes. The city (where about 80% of people depend on tourism) cancelled festivities for 2 years during the Gaza war. Israel expects 140,000 Christian tourists this December - up from 40,000 in 2025. Visitor Mariam Kopti feels that \"things are coming back.\""
+  },
+  {
+   "id": "us-china-trade-truce",
+   "cat": "World",
+   "title": "US and China extend their trade truce",
+   "src": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+   "easy": "the united states and china have agreed to keep their trade truce going for six more months. this means taxes on goods will stay low for now. the two sides still disagree about computer chips.",
+   "medium": "The United States and China have agreed to extend their trade truce by six months, until next July. Both countries will keep tariffs low and ease limits on exports. However, a new American bill on computer chips could still cause trouble between them.",
+   "hard": "What happens when 2 giant economies stop arguing? The US and China have extended their trade truce by 6 months: it now runs until 10 July 2027, not 10 January. In 2025, tariffs on Chinese goods hit 145%; the truce (first agreed in Busan, South Korea) keeps them low. US officials say it \"avoids unnecessary disruption to the economy\" - but a row over chips remains."
+  },
+  {
+   "id": "british-food-exports",
+   "cat": "UK",
+   "title": "New push to sell British food in Europe",
+   "src": "Farmers Guide",
+   "url": "https://www.farmersguide.co.uk/business/food-drink/government-announces-new-package-for-british-producers-to-boost-export/",
+   "easy": "the government wants to help british farmers and food makers sell more in europe. new advisers will give them help and advice. there will also be events where they can meet buyers. sales to europe have dropped in recent years.",
+   "medium": "The government has announced a plan to help British food and drink firms sell more in Europe. It includes new export advisers, workshops and events where producers can meet buyers. Ministers have not yet said how much money will be spent or exactly who can apply.",
+   "hard": "Can British food win back Europe? Since 2018, food exports to the EU have fallen by 4.7 billion pounds in real terms; now there is a plan. England gets 3 export advisers, and the team in Europe grows from 2 staff to 5. Environment Secretary Angela Eagle said: \"The appetite for British food hasn't gone away\" - but the total budget (so far) is unknown."
+  },
+  {
+   "id": "transparent-wood",
+   "cat": "Science",
+   "title": "Scientists make wood you can see through",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "easy": "scientists in sweden have made wood that you can see through. it is light, strong and can bend. they used baths of chemicals to change the wood, then left it to dry in the air.",
+   "medium": "Researchers in Sweden have turned balsa wood into a clear, flexible and very strong material. They used chemical baths to remove parts of the wood, then let it dry in the air without pressing it. Making it on a large scale will need a simpler and greener method.",
+   "hard": "Would you look through a wooden window? A team at Linkoping University (in Sweden) has made balsa wood transparent; the results were published on 23 December 2026. For its weight, it is about as strong as aluminium - and several times stronger than nylon. The trick: remove 2 natural substances, lignin and hemicellulose. As researcher Peter Olsen put it, \"Wood mainly consists of empty space.\""
+  },
+  {
+   "id": "baboons-pick-challenge",
+   "cat": "Science",
+   "title": "Some baboons choose the harder puzzle",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "easy": "baboons in france played games on a touch screen to win food. most of them picked the easy game. two of them kept choosing harder games, even though the easy one was right there.",
+   "medium": "Scientists in France let a group of baboons choose between easy and hard puzzles on a touchscreen. Most picked the easiest one, which gave them food every time. Two of them, called Mako and Lome, kept going for harder puzzles, even when an easier choice was available.",
+   "hard": "Easy win or tough challenge? In France, 22 baboons each completed 1,500 touchscreen trials for food; puzzles had between 0 and 3 wrong symbols to avoid. Most chose the easiest task about two-thirds of the time. But 2 animals (Mako and Lome) kept preferring harder ones - and nobody forced them to. The researchers are careful: comparisons with humans are \"tempting but premature.\""
+  },
+  {
+   "id": "baby-elephant-home",
+   "cat": "Science",
+   "title": "Lost baby elephant finds her family again",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "easy": "a lost baby elephant in kenya is back with her family. she had walked into a camp for tourists. her aunt found her and called out, and then the whole family came to greet her with loud calls.",
+   "medium": "A lost baby elephant has been reunited with her family in northern Kenya. She had wandered into a tourist camp, so researchers went looking for her relatives. Her aunt called to her, the herd gathered round with rumbles and trumpets, and another aunt began to feed her.",
+   "hard": "How do you find 1 elephant family among about 40? That was the puzzle in Samburu, Kenya, after a calf (roughly 4 months old) walked into a tourist camp. Scientists tracked down her herd; her aunt Adelaide called out, and the others came trumpeting. George Wittemyer, who has studied elephants there for nearly 30 years, says they form \"powerful bonds\" - ones that last a lifetime."
+  },
+  {
+   "id": "distant-little-red-dot",
+   "cat": "Science",
+   "title": "Webb spots the most distant little red dot",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "easy": "a space telescope has found a tiny red dot that is very, very far away. its light comes from a time when the universe was young. it may help us learn how giant black holes began.",
+   "medium": "Astronomers have confirmed the most distant little red dot ever seen, using the James Webb Space Telescope. These strange objects were first noticed in recent years. This one dates from when the universe was very young, and it could offer clues about how giant black holes began.",
+   "hard": "What is a \"Little Red Dot\"? Astronomers aren't fully sure; they first identified these objects in 2022. Now the James Webb telescope has confirmed the most distant one yet: CW-LRD-z10, seen as it was 400 to 500 million years after the Big Bang. Earlier examples (all of them) came from 600 million years or later - so this one may reveal how huge black holes started."
+  },
+  {
+   "id": "tesla-cybercab-sale",
+   "cat": "Tech",
+   "title": "Tesla sells a car with no steering wheel",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "easy": "tesla has sold its first car with no steering wheel and no pedals. it has two seats and drives itself. the owner can only use it in some cities, and safety officials are still looking into the car.",
+   "medium": "Tesla has delivered its first Cybercab to a private customer in Texas. The car has two seats, drives itself and has no steering wheel or pedals. Owners can only use it in three American cities, and safety officials are investigating how the company approved the design.",
+   "hard": "Would you buy a car with no steering wheel? On 23 December, Tesla delivered its first privately sold Cybercab; the buyer was Matt Holm, founder of an owners' club in Austin, Texas. The price: $29,990, plus $299 a month. It has 2 seats, 0 pedals and works in parts of just 3 cities (Austin, Dallas and Miami) - and regulators are investigating. His video caption? \"Arrived!\""
+  },
+  {
+   "id": "europe-robot-race",
+   "cat": "Tech",
+   "title": "Europe joins the race to build factory robots",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
+   "easy": "companies in europe are racing to build robots that can work in factories. china and america have spent more money so far. europe hopes that knowing a lot about factories will help it catch up.",
+   "medium": "European companies hope their knowledge of factories will help them compete in the robot race. China and the United States have attracted far more money so far. A British startup called Humanoid plans to put its robots to work at two German factory sites next month.",
+   "hard": "Who will win the robot race? In the first 8 months of 2026, robotics firms raised about $3 billion in Europe; the US managed $7 billion, and China $11 billion. Humanoid (a British startup) will send robots to 2 German sites next month - aiming for 1,000 to 2,000 by 2032. Legs are optional: \"Most customers have told us they don't really need legs.\""
+  },
+  {
+   "id": "boxing-day-football",
+   "cat": "Sport",
+   "title": "Seven Premier League games on Boxing Day",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html",
+   "easy": "there are seven big football games on boxing day. aston villa play leeds in the first one. newcastle play manchester city in the last one, at night. arsenal are top of the table and play on sunday.",
+   "medium": "Football fans can look forward to seven Premier League matches on Boxing Day. Aston Villa host Leeds United at lunchtime, and Newcastle face Manchester City in the evening. Arsenal, who lead the table, must wait until Sunday to play Crystal Palace at Selhurst Park.",
+   "hard": "Ready for a football feast? Boxing Day brings 7 Premier League games: Aston Villa v Leeds kicks off at 12:30, and Newcastle v Manchester City ends the day at 20:00. In between, there are 4 matches at 15:00 (none shown live on UK TV, because of the \"blackout\" rule); Hull host Liverpool at 17:30. Leaders Arsenal - 6 points clear - visit Crystal Palace on 27 December."
+  }
+ ]
+}

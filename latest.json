@@ -1,126 +1,126 @@
 {
-  "date": "2026-12-24",
-  "top": "kenya-ebola-free",
-  "stories": [
-    {
-      "id": "kenya-ebola-free",
-      "cat": "World",
-      "title": "Kenya is declared free of Ebola",
-      "src": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
-      "easy": "kenya is now free of ebola. no new cases were found for six weeks. health teams worked hard to stop the virus. they will keep checking for it, because it is still spreading in the region.",
-      "medium": "Kenya has been declared free of Ebola after six weeks without a new case. The country found its first ever case in October, in a person who had travelled home from abroad. Health teams will keep checking at borders and clinics for another ninety days.",
-      "hard": "How do you know an outbreak is over? Kenya waited 42 days without a new case; then, on 23 December, it declared itself Ebola-free. The outbreak (the first in its history) began on 6 October and reached 9 cases, including 2 deaths. Checks will go on for 90 more days - the WHO's Kenya representative warned: \"we must stay alert\"."
-    },
-    {
-      "id": "bolivia-miners",
-      "cat": "World",
-      "title": "Miners rescued from flooded mine in Bolivia",
-      "src": "AFP / Kuwait Times",
-      "url": "https://kuwaittimes.com/article/56107/world/at-least-25-miners-rescued-from-flooded-bolivian-gold-mine/",
-      "easy": "a flood trapped a group of miners deep under the ground in bolivia. they waited for many hours with no food or water. divers and soldiers came to help, and most of the miners got out.",
-      "medium": "Rescuers in Bolivia have brought at least twenty five miners out of a flooded gold mine. Heavy rain sent water rushing into the tunnels early on Tuesday. Navy divers went in while machines pumped water out and oxygen in. Sadly, one miner died.",
-      "hard": "Who could reach them in time? More than 30 miners were reported trapped when a flash flood hit a gold mine in Sorata, Bolivia (about 150 km north of La Paz). On 23 December, military teams rescued at least 25; sadly, 1 miner died. Navy divers helped, and pumps sent in oxygen - \"We're still alive,\" one survivor told reporters."
-    },
-    {
-      "id": "christmas-eve-travel",
-      "cat": "UK",
-      "title": "Millions of drivers set off on Christmas Eve",
-      "src": "PA / Yahoo News UK",
-      "url": "https://uk.news.yahoo.com/christmas-eve-traffic-warning-millions-000100529.html",
-      "easy": "it is christmas eve, and millions of cars will be on the roads today. shops and city centres may be very busy. trains will stop early tonight, and none will run on christmas day.",
-      "medium": "Millions of drivers are expected on the roads this Christmas Eve, with long delays likely near city centres and shops. Experts say it is best to set off early. Trains will finish sooner than usual tonight, and no trains will run at all on Christmas Day.",
-      "hard": "Still travelling today? You are not alone: the AA expects 21.9 million cars on the roads this Christmas Eve. Jams are \"more likely to be localised\" (around cities and retail parks), says the RAC. Trains are tricky too; Birmingham New Street has no services for 5 days - part of a 3-year, 13 million pound project to replace old equipment."
-    },
-    {
-      "id": "chip-export-bill",
-      "cat": "Tech",
-      "title": "US Congress backs tougher rules on AI chips",
-      "src": "Yahoo News",
-      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
-      "easy": "leaders in america want new rules for powerful computer chips. firms would have to track where their chips go. this could help stop smuggling. the president has not said if he will sign the plan.",
-      "medium": "The United States Congress has passed a bill to control where powerful computer chips are sold. Companies would need to track their chips, which could make smuggling harder. China has criticised the plan, and President Trump has not said whether he will sign it.",
-      "hard": "Where do the world's most powerful chips end up? A new US bill aims to find out: exported AI chips would need location checks (or similar safeguards), with bigger penalties for breaking the rules. The House passed it 331-0 on 21 December; China called it \"egregious\". Will President Trump sign? His answer on 22 December was short - \"We'll see.\""
-    },
-    {
-      "id": "space-fuel-test",
-      "cat": "Science",
-      "title": "NASA tests a way to store fuel in space",
-      "src": "NASA",
-      "url": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
-      "easy": "a small rocket has taken a new test into space. it will try to store very cold liquid oxygen and move it between tanks. one day, ships could fill up in space on the way to the moon.",
-      "medium": "A small spacecraft has launched from New Zealand to test how to store very cold liquid oxygen in space. It will also try moving the liquid from one tank to another. The results could help future ships refuel before long trips to the Moon and Mars.",
-      "hard": "Could spaceships stop to refuel? A NASA-backed mission called LOXSAT (built by Eta Space) hopes to help: it launched from New Zealand at 12:16 a.m. US Eastern time on 23 December. For 9 months, it will store super-cold liquid oxygen and move it between tanks; the \"cryogenic\" tests could help crews reach the Moon, Mars - and beyond."
-    },
-    {
-      "id": "black-hole-star",
-      "cat": "Science",
-      "title": "Fast star circles our galaxy's black hole",
-      "src": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-      "easy": "a star has been found close to the giant black hole in the middle of our galaxy. it moves very fast. by watching it, experts hope to test old ideas about how gravity works.",
-      "medium": "Astronomers have found a star that races around the giant black hole at the centre of our galaxy. It completes a full trip in less than nine years, which is a record for stars of its kind. Watching it could help test Einstein's ideas about gravity.",
-      "hard": "How fast can a star go? Meet S301: at its closest to our galaxy's central black hole (known as Sagittarius A*), it travels at more than 8% of the speed of light. One orbit takes just 8.7 years; that is the shortest known for any \"S-star\". Its path also shifts by about 2 degrees each time - a useful test for Einstein's theory."
-    },
-    {
-      "id": "christmas-supermoon",
-      "cat": "Science",
-      "title": "Closest full moon since 2018 lights up the sky",
-      "src": "Yahoo News",
-      "url": "https://www.yahoo.com/news/us/article/decembers-supermoon-is-the-closest-full-moon-since-2018-heres-when-to-see-it-141355271.html",
-      "easy": "look up at the sky tonight. the moon will look big, bright and almost full. it has not been this close to us as a full moon for years. you do not need a telescope to see it.",
-      "medium": "A bright supermoon is shining over Christmas this year. It is the closest full moon to Earth in almost nine years, and it will still look almost full on Christmas Eve. You can see it with just your eyes, as long as the clouds stay away.",
-      "hard": "Why does the moon look so bright this week? It is a supermoon: a full moon near its closest point to Earth (about 226,000 miles away). NASA says it can look up to 14% larger and 30% brighter than the farthest full moon. This one - the \"cold moon\" - is the closest since January 2018; it is also the 3rd and last of 2026."
-    },
-    {
-      "id": "santa-tracker",
-      "cat": "World",
-      "title": "Santa tracker returns for its 71st year",
-      "src": "PinkNews",
-      "url": "https://www.thepinknews.com/2026/12/24/norad-santa-tracker-2026/",
-      "easy": "you can follow santa on a map today. a team in america has done this for many years. it all began when a child rang the wrong number, and a kind officer played along.",
-      "medium": "Families around the world can follow Santa on a live map this Christmas Eve. The tradition began in the fifties, when a newspaper advert printed the wrong phone number. A child reached a military base by mistake, and the officer on duty decided to play along.",
-      "hard": "Where is Santa now? NORAD, the US and Canadian air defence team, is tracking him for the 71st year: its live map opens at 9am UK time on 24 December. It all began in 1955 with a wrong number (printed in a Sears advert); the officer on duty said: \"Ho, ho, ho\". Last year brought nearly 440,000 calls - and about 20 million website views."
-    },
-    {
-      "id": "business-confidence",
-      "cat": "UK",
-      "title": "UK firms end the year feeling more confident",
-      "src": "Lloyds Banking Group",
-      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html",
-      "easy": "many firms in the uk feel a bit more hopeful than they did in january. more than half plan to hire new staff next year. shops are less sure, as their costs are going up.",
-      "medium": "British businesses are ending the year slightly more confident than they began it, according to a survey by Lloyds. More than half of firms expect to take on more staff. Shops are the exception, because rising costs have made them feel less hopeful this month.",
-      "hard": "Are UK firms feeling cheerful? A little: the Lloyds Business Barometer rose 2 points to 46% in December (it was 44% in January). Some 53% of firms expect to hire more people; only 17% expect to have fewer. Retail had a tougher month - down 10 points to 30% - but Lloyds praised the \"grit and resilience\" of businesses in 2026."
-    },
-    {
-      "id": "hmrc-data-breach",
-      "cat": "Tech",
-      "title": "Tax office told off over huge data theft",
-      "src": "LBC",
-      "url": "https://www.lbc.co.uk/article/hmrc-hack-8m-data-slammed-ico-tax-5HjdpmZ_2/",
-      "easy": "hackers took the names and addresses of millions of people from the uk tax office. a fix for the weak spot had been ready for years, but it was not used. the problem has now been solved.",
-      "medium": "The UK tax office has been told off for failing to protect people's data. Hackers stole the names and addresses of more than eight million people. A fix for the weak spot had been ready for years. The tax office says it has found no sign that anyone lost money.",
-      "hard": "Why do software updates matter? Ask HMRC: in September 2023, a hacker used a known flaw to take data on 8.5 million people (mostly names and addresses). A fix had existed since October 2017; it was not installed in time. The data watchdog has now issued a \"reprimand\" - HMRC accepts the findings, and says it has seen no evidence of financial loss."
-    },
-    {
-      "id": "chile-copper-mine",
-      "cat": "World",
-      "title": "Chile shuts big copper mine over river fears",
-      "src": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
-      "easy": "chile has closed a very large copper mine. officials say dirty water from the mine ran into a stream. they are worried, because the rivers there help give people water to drink.",
-      "medium": "Chile has ordered a major copper mine to close until it can show that it is safe. Officials say polluted water from the site flowed into a stream near the capital, Santiago. The rivers in that area help supply drinking water to millions of people.",
-      "hard": "What happens when a mine leaks? In Chile, regulators have shut Los Bronces (owned by Anglo American) until it is safe. Officials allege that acidic, metal-filled water reached a stream between 25 November and 19 December; nearby rivers help supply Santiago, home to over 7 million people. One expert called it the \"greatest environmental tragedy\" the country has known - a serious claim."
-    },
-    {
-      "id": "darts-shocks",
-      "cat": "Sport",
-      "title": "Van Gerwen wins as darts seeds tumble",
-      "src": "Mansfield Radio",
-      "url": "https://www.mansfieldradio.co.uk/newsandsport/news-and-sport/national-sport/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace/",
-      "easy": "it was a day of shocks at the world darts in london. four top players were knocked out. one big star did win his match, and he will play again after christmas.",
-      "medium": "Michael van Gerwen is through to the third round of the World Darts Championship in London after beating Keane Barry. Other big names were not so lucky, as four seeded players went out on the same day. The players now rest until after Christmas.",
-      "hard": "Is any seed safe at Alexandra Palace? On 23 December, 4 more went out of the World Darts Championship: Cam Crabtree beat Ryan Searle (the 14th seed) 3-1, and Dave Chisnall beat Damon Heta 3-1. Michael van Gerwen survived; he beat Keane Barry 3-1 and said his rival \"deserves all the credit\". Round three starts on 27 December - after a Christmas break."
-    }
-  ]
+ "date": "2026-12-25",
+ "top": "ukraine-christmas-truce",
+ "stories": [
+  {
+   "id": "ukraine-christmas-truce",
+   "cat": "World",
+   "title": "Christmas truce mostly holds in Ukraine",
+   "src": "AFP via Yahoo News",
+   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
+   "easy": "ukraine and russia have agreed to stop fighting for two days over christmas. both sides say the truce is mostly holding, but each blames the other for breaking it. leaders in europe want it to last longer.",
+   "medium": "A Christmas truce between Ukraine and Russia is mostly holding, although each side accuses the other of breaking it. The pause is due to end on Friday night. European leaders want it to continue into January, but Moscow has not agreed to that.",
+   "hard": "Could a short truce lead to something longer? Ukraine and Russia began a 48-hour ceasefire late on 23 December; it is the first of 3 planned pauses (Christmas, New Year and Orthodox Christmas). Russia claims 346 violations by Ukraine - Kyiv reports over 100 by Russia. Still, Zelensky said: \"the situation remains calm in most sectors of the front line.\""
+  },
+  {
+   "id": "mild-christmas-day",
+   "cat": "UK",
+   "title": "Christmas Day could be one of the warmest ever",
+   "src": "Evening Standard via Yahoo News",
+   "url": "https://uk.news.yahoo.com/christmas-day-set-one-warmest-165712405.html",
+   "easy": "this christmas could be one of the warmest ever in the uk. london will be cloudy, with rain and a breeze. there will be no snow in the city, so you may not need your big coat.",
+   "medium": "Forecasters say this could be one of the warmest Christmas Days the UK has ever recorded. London is expected to be cloudy, breezy and damp, with no chance of a white Christmas. The national record was set in Devon more than a hundred years ago.",
+   "hard": "Dreaming of a white Christmas? Not in London: the Met Office expects cloud, drizzle and a high of 14C. The UK record for 25 December is 15.6C (Killerton, Devon, in 1920); London's own best is 15.2C, set in 2015. Forecaster Tom Morgan said: \"It's going to be exceptionally mild.\" Widespread lying snow is rare - it has happened just 4 times since 1960."
+  },
+  {
+   "id": "bethlehem-christmas-eve",
+   "cat": "World",
+   "title": "Thousands gather for Christmas in Bethlehem",
+   "src": "AP via KSAT",
+   "url": "https://www.ksat.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "easy": "thousands of people came to bethlehem for christmas eve. there was a big tree in red and gold, and scouts played drums and bagpipes. many people hope that more visitors will soon come back to the city.",
+   "medium": "Thousands of people filled Manger Square in Bethlehem on Christmas Eve. Scout bands marched with drums and bagpipes near a tall tree in red and gold. The city cancelled its celebrations during the first two years of the Gaza war, and most residents rely on tourism for work.",
+   "hard": "Is Bethlehem's Christmas spirit returning? On 24 December, thousands packed Manger Square; scouts marched with drums and bagpipes. The city (where about 80% of people depend on tourism) cancelled festivities for 2 years during the Gaza war. Israel expects 140,000 Christian tourists this December - up from 40,000 in 2025. Visitor Mariam Kopti feels that \"things are coming back.\""
+  },
+  {
+   "id": "us-china-trade-truce",
+   "cat": "World",
+   "title": "US and China extend their trade truce",
+   "src": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+   "easy": "the united states and china have agreed to keep their trade truce going for six more months. this means taxes on goods will stay low for now. the two sides still disagree about computer chips.",
+   "medium": "The United States and China have agreed to extend their trade truce by six months, until next July. Both countries will keep tariffs low and ease limits on exports. However, a new American bill on computer chips could still cause trouble between them.",
+   "hard": "What happens when 2 giant economies stop arguing? The US and China have extended their trade truce by 6 months: it now runs until 10 July 2027, not 10 January. In 2025, tariffs on Chinese goods hit 145%; the truce (first agreed in Busan, South Korea) keeps them low. US officials say it \"avoids unnecessary disruption to the economy\" - but a row over chips remains."
+  },
+  {
+   "id": "british-food-exports",
+   "cat": "UK",
+   "title": "New push to sell British food in Europe",
+   "src": "Farmers Guide",
+   "url": "https://www.farmersguide.co.uk/business/food-drink/government-announces-new-package-for-british-producers-to-boost-export/",
+   "easy": "the government wants to help british farmers and food makers sell more in europe. new advisers will give them help and advice. there will also be events where they can meet buyers. sales to europe have dropped in recent years.",
+   "medium": "The government has announced a plan to help British food and drink firms sell more in Europe. It includes new export advisers, workshops and events where producers can meet buyers. Ministers have not yet said how much money will be spent or exactly who can apply.",
+   "hard": "Can British food win back Europe? Since 2018, food exports to the EU have fallen by 4.7 billion pounds in real terms; now there is a plan. England gets 3 export advisers, and the team in Europe grows from 2 staff to 5. Environment Secretary Angela Eagle said: \"The appetite for British food hasn't gone away\" - but the total budget (so far) is unknown."
+  },
+  {
+   "id": "transparent-wood",
+   "cat": "Science",
+   "title": "Scientists make wood you can see through",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "easy": "scientists in sweden have made wood that you can see through. it is light, strong and can bend. they used baths of chemicals to change the wood, then left it to dry in the air.",
+   "medium": "Researchers in Sweden have turned balsa wood into a clear, flexible and very strong material. They used chemical baths to remove parts of the wood, then let it dry in the air without pressing it. Making it on a large scale will need a simpler and greener method.",
+   "hard": "Would you look through a wooden window? A team at Linkoping University (in Sweden) has made balsa wood transparent; the results were published on 23 December 2026. For its weight, it is about as strong as aluminium - and several times stronger than nylon. The trick: remove 2 natural substances, lignin and hemicellulose. As researcher Peter Olsen put it, \"Wood mainly consists of empty space.\""
+  },
+  {
+   "id": "baboons-pick-challenge",
+   "cat": "Science",
+   "title": "Some baboons choose the harder puzzle",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "easy": "baboons in france played games on a touch screen to win food. most of them picked the easy game. two of them kept choosing harder games, even though the easy one was right there.",
+   "medium": "Scientists in France let a group of baboons choose between easy and hard puzzles on a touchscreen. Most picked the easiest one, which gave them food every time. Two of them, called Mako and Lome, kept going for harder puzzles, even when an easier choice was available.",
+   "hard": "Easy win or tough challenge? In France, 22 baboons each completed 1,500 touchscreen trials for food; puzzles had between 0 and 3 wrong symbols to avoid. Most chose the easiest task about two-thirds of the time. But 2 animals (Mako and Lome) kept preferring harder ones - and nobody forced them to. The researchers are careful: comparisons with humans are \"tempting but premature.\""
+  },
+  {
+   "id": "baby-elephant-home",
+   "cat": "Science",
+   "title": "Lost baby elephant finds her family again",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "easy": "a lost baby elephant in kenya is back with her family. she had walked into a camp for tourists. her aunt found her and called out, and then the whole family came to greet her with loud calls.",
+   "medium": "A lost baby elephant has been reunited with her family in northern Kenya. She had wandered into a tourist camp, so researchers went looking for her relatives. Her aunt called to her, the herd gathered round with rumbles and trumpets, and another aunt began to feed her.",
+   "hard": "How do you find 1 elephant family among about 40? That was the puzzle in Samburu, Kenya, after a calf (roughly 4 months old) walked into a tourist camp. Scientists tracked down her herd; her aunt Adelaide called out, and the others came trumpeting. George Wittemyer, who has studied elephants there for nearly 30 years, says they form \"powerful bonds\" - ones that last a lifetime."
+  },
+  {
+   "id": "distant-little-red-dot",
+   "cat": "Science",
+   "title": "Webb spots the most distant little red dot",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "easy": "a space telescope has found a tiny red dot that is very, very far away. its light comes from a time when the universe was young. it may help us learn how giant black holes began.",
+   "medium": "Astronomers have confirmed the most distant little red dot ever seen, using the James Webb Space Telescope. These strange objects were first noticed in recent years. This one dates from when the universe was very young, and it could offer clues about how giant black holes began.",
+   "hard": "What is a \"Little Red Dot\"? Astronomers aren't fully sure; they first identified these objects in 2022. Now the James Webb telescope has confirmed the most distant one yet: CW-LRD-z10, seen as it was 400 to 500 million years after the Big Bang. Earlier examples (all of them) came from 600 million years or later - so this one may reveal how huge black holes started."
+  },
+  {
+   "id": "tesla-cybercab-sale",
+   "cat": "Tech",
+   "title": "Tesla sells a car with no steering wheel",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "easy": "tesla has sold its first car with no steering wheel and no pedals. it has two seats and drives itself. the owner can only use it in some cities, and safety officials are still looking into the car.",
+   "medium": "Tesla has delivered its first Cybercab to a private customer in Texas. The car has two seats, drives itself and has no steering wheel or pedals. Owners can only use it in three American cities, and safety officials are investigating how the company approved the design.",
+   "hard": "Would you buy a car with no steering wheel? On 23 December, Tesla delivered its first privately sold Cybercab; the buyer was Matt Holm, founder of an owners' club in Austin, Texas. The price: $29,990, plus $299 a month. It has 2 seats, 0 pedals and works in parts of just 3 cities (Austin, Dallas and Miami) - and regulators are investigating. His video caption? \"Arrived!\""
+  },
+  {
+   "id": "europe-robot-race",
+   "cat": "Tech",
+   "title": "Europe joins the race to build factory robots",
+   "src": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
+   "easy": "companies in europe are racing to build robots that can work in factories. china and america have spent more money so far. europe hopes that knowing a lot about factories will help it catch up.",
+   "medium": "European companies hope their knowledge of factories will help them compete in the robot race. China and the United States have attracted far more money so far. A British startup called Humanoid plans to put its robots to work at two German factory sites next month.",
+   "hard": "Who will win the robot race? In the first 8 months of 2026, robotics firms raised about $3 billion in Europe; the US managed $7 billion, and China $11 billion. Humanoid (a British startup) will send robots to 2 German sites next month - aiming for 1,000 to 2,000 by 2032. Legs are optional: \"Most customers have told us they don't really need legs.\""
+  },
+  {
+   "id": "boxing-day-football",
+   "cat": "Sport",
+   "title": "Seven Premier League games on Boxing Day",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html",
+   "easy": "there are seven big football games on boxing day. aston villa play leeds in the first one. newcastle play manchester city in the last one, at night. arsenal are top of the table and play on sunday.",
+   "medium": "Football fans can look forward to seven Premier League matches on Boxing Day. Aston Villa host Leeds United at lunchtime, and Newcastle face Manchester City in the evening. Arsenal, who lead the table, must wait until Sunday to play Crystal Palace at Selhurst Park.",
+   "hard": "Ready for a football feast? Boxing Day brings 7 Premier League games: Aston Villa v Leeds kicks off at 12:30, and Newcastle v Manchester City ends the day at 20:00. In between, there are 4 matches at 15:00 (none shown live on UK TV, because of the \"blackout\" rule); Hull host Liverpool at 17:30. Leaders Arsenal - 6 points clear - visit Crystal Palace on 27 December."
+  }
+ ]
 }

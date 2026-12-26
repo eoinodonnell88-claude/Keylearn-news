@@ -1,126 +1,126 @@
 {
- "date": "2026-12-25",
- "top": "ukraine-christmas-truce",
+ "date": "2026-12-26",
+ "top": "christmas-truce-ends",
  "stories": [
   {
-   "id": "ukraine-christmas-truce",
+   "id": "christmas-truce-ends",
    "cat": "World",
-   "title": "Christmas truce mostly holds in Ukraine",
-   "src": "AFP via Yahoo News",
-   "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html",
-   "easy": "ukraine and russia have agreed to stop fighting for two days over christmas. both sides say the truce is mostly holding, but each blames the other for breaking it. leaders in europe want it to last longer.",
-   "medium": "A Christmas truce between Ukraine and Russia is mostly holding, although each side accuses the other of breaking it. The pause is due to end on Friday night. European leaders want it to continue into January, but Moscow has not agreed to that.",
-   "hard": "Could a short truce lead to something longer? Ukraine and Russia began a 48-hour ceasefire late on 23 December; it is the first of 3 planned pauses (Christmas, New Year and Orthodox Christmas). Russia claims 346 violations by Ukraine - Kyiv reports over 100 by Russia. Still, Zelensky said: \"the situation remains calm in most sectors of the front line.\""
+   "title": "Christmas truce ends with new attack on Kyiv",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "easy": "the christmas truce between russia and ukraine is over. about an hour after it ended, missiles were fired at kyiv. two more short breaks in the fighting are planned, one for new year and one in january.",
+   "medium": "A two day Christmas truce between Russia and Ukraine has ended, and Kyiv came under missile attack about an hour later. Ukraine had asked for a longer pause, but Moscow refused. Two more short truces are planned, for New Year and Orthodox Christmas.",
+   "hard": "What happens after a truce? The 48-hour Christmas pause in Ukraine ended at 11:01pm on 25 December; about an hour later, missiles were fired at Kyiv. European leaders had called it \"a unique opportunity to move towards a more permanent peace\" - but Moscow refused to extend it. Two more pauses (from 30 December and 5 January) are planned."
   },
   {
-   "id": "mild-christmas-day",
+   "id": "king-technology-warning",
    "cat": "UK",
-   "title": "Christmas Day could be one of the warmest ever",
-   "src": "Evening Standard via Yahoo News",
-   "url": "https://uk.news.yahoo.com/christmas-day-set-one-warmest-165712405.html",
-   "easy": "this christmas could be one of the warmest ever in the uk. london will be cloudy, with rain and a breeze. there will be no snow in the city, so you may not need your big coat.",
-   "medium": "Forecasters say this could be one of the warmest Christmas Days the UK has ever recorded. London is expected to be cloudy, breezy and damp, with no chance of a white Christmas. The national record was set in Devon more than a hundred years ago.",
-   "hard": "Dreaming of a white Christmas? Not in London: the Met Office expects cloud, drizzle and a high of 14C. The UK record for 25 December is 15.6C (Killerton, Devon, in 1920); London's own best is 15.2C, set in 2015. Forecaster Tom Morgan said: \"It's going to be exceptionally mild.\" Widespread lying snow is rare - it has happened just 4 times since 1960."
+   "title": "King's Christmas message warns about technology",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+   "easy": "king charles used his christmas message to talk about new technology. he said it could do great good, but also great harm. he recorded the speech at highgrove, his own home, for the first time.",
+   "medium": "King Charles has used his Christmas message to warn that new technology could do great harm as well as great good. He said the light of humanity must not be lost. The speech was filmed at Highgrove, his private home in Gloucestershire, for the first time.",
+   "hard": "Can machines replace human kindness? King Charles thinks not. In his 2026 Christmas message, he said the potential of new technology is \"almost limitless\" - for good and for harm. The speech was filmed at Highgrove (a first); it also mentioned 2 big moments: a US visit marking 250 years of independence, and the Bayeux Tapestry's arrival in Britain."
   },
   {
-   "id": "bethlehem-christmas-eve",
-   "cat": "World",
-   "title": "Thousands gather for Christmas in Bethlehem",
-   "src": "AP via KSAT",
-   "url": "https://www.ksat.com/news/world/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
-   "easy": "thousands of people came to bethlehem for christmas eve. there was a big tree in red and gold, and scouts played drums and bagpipes. many people hope that more visitors will soon come back to the city.",
-   "medium": "Thousands of people filled Manger Square in Bethlehem on Christmas Eve. Scout bands marched with drums and bagpipes near a tall tree in red and gold. The city cancelled its celebrations during the first two years of the Gaza war, and most residents rely on tourism for work.",
-   "hard": "Is Bethlehem's Christmas spirit returning? On 24 December, thousands packed Manger Square; scouts marched with drums and bagpipes. The city (where about 80% of people depend on tourism) cancelled festivities for 2 years during the Gaza war. Israel expects 140,000 Christian tourists this December - up from 40,000 in 2025. Visitor Mariam Kopti feels that \"things are coming back.\""
-  },
-  {
-   "id": "us-china-trade-truce",
-   "cat": "World",
-   "title": "US and China extend their trade truce",
-   "src": "BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
-   "easy": "the united states and china have agreed to keep their trade truce going for six more months. this means taxes on goods will stay low for now. the two sides still disagree about computer chips.",
-   "medium": "The United States and China have agreed to extend their trade truce by six months, until next July. Both countries will keep tariffs low and ease limits on exports. However, a new American bill on computer chips could still cause trouble between them.",
-   "hard": "What happens when 2 giant economies stop arguing? The US and China have extended their trade truce by 6 months: it now runs until 10 July 2027, not 10 January. In 2025, tariffs on Chinese goods hit 145%; the truce (first agreed in Busan, South Korea) keeps them low. US officials say it \"avoids unnecessary disruption to the economy\" - but a row over chips remains."
-  },
-  {
-   "id": "british-food-exports",
+   "id": "mild-christmas-record",
    "cat": "UK",
-   "title": "New push to sell British food in Europe",
-   "src": "Farmers Guide",
-   "url": "https://www.farmersguide.co.uk/business/food-drink/government-announces-new-package-for-british-producers-to-boost-export/",
-   "easy": "the government wants to help british farmers and food makers sell more in europe. new advisers will give them help and advice. there will also be events where they can meet buyers. sales to europe have dropped in recent years.",
-   "medium": "The government has announced a plan to help British food and drink firms sell more in Europe. It includes new export advisers, workshops and events where producers can meet buyers. Ministers have not yet said how much money will be spent or exactly who can apply.",
-   "hard": "Can British food win back Europe? Since 2018, food exports to the EU have fallen by 4.7 billion pounds in real terms; now there is a plan. England gets 3 export advisers, and the team in Europe grows from 2 staff to 5. Environment Secretary Angela Eagle said: \"The appetite for British food hasn't gone away\" - but the total budget (so far) is unknown."
+   "title": "Christmas Day just misses the heat record",
+   "src": "PA via Yahoo News",
+   "url": "https://uk.news.yahoo.com/heavy-rain-way-very-mild-015308766.html",
+   "easy": "it was a very mild christmas day in the uk. the warmest place was in north yorkshire, and it only just missed the record. now rain is on the way, and it will turn colder.",
+   "medium": "The UK came within a whisker of its warmest Christmas Day on record. Topcliffe in North Yorkshire was the warmest place, just short of a record set in Devon over a century ago. A village in Wales did set a new record for the mildest Christmas night. Rain and cooler air come next.",
+   "hard": "How close can you get? Topcliffe (North Yorkshire) reached 15.5C on Christmas Day - just 0.1C below the record of 15.6C, set in Devon in 1920. One record did fall: the lowest temperature in Abergwyngregyn, Wales, was 12.8C; the old mark was 12.4C, from 2023. Next comes rain, with a yellow warning in southern Scotland from 3am to 2pm."
   },
   {
-   "id": "transparent-wood",
-   "cat": "Science",
-   "title": "Scientists make wood you can see through",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-   "easy": "scientists in sweden have made wood that you can see through. it is light, strong and can bend. they used baths of chemicals to change the wood, then left it to dry in the air.",
-   "medium": "Researchers in Sweden have turned balsa wood into a clear, flexible and very strong material. They used chemical baths to remove parts of the wood, then let it dry in the air without pressing it. Making it on a large scale will need a simpler and greener method.",
-   "hard": "Would you look through a wooden window? A team at Linkoping University (in Sweden) has made balsa wood transparent; the results were published on 23 December 2026. For its weight, it is about as strong as aluminium - and several times stronger than nylon. The trick: remove 2 natural substances, lignin and hemicellulose. As researcher Peter Olsen put it, \"Wood mainly consists of empty space.\""
+   "id": "energy-bills-january",
+   "cat": "UK",
+   "title": "Energy bills to jump in the new year",
+   "src": "PA via Yahoo News",
+   "url": "https://uk.news.yahoo.com/households-urged-seek-fixed-deals-024544485.html",
+   "easy": "energy bills will go up for millions of homes on the first of january. experts say people should look for a fixed deal now. a fixed deal keeps the price the same for a set time.",
+   "medium": "Energy prices will rise by about a quarter for millions of homes on New Year's Day. Experts are urging people to compare fixed deals, because many are cheaper than the new price cap. Anyone already on a fixed deal should check for exit fees before they switch.",
+   "hard": "Is it time to fix your energy deal? The price cap rises by 26% on 1 January: a typical yearly bill would go from 1,723 to 2,166 pounds. That is 443 pounds more! Uswitch says the cheapest fixed deals are about 17% below the new cap; Which? says people should compare unit rates (and check \"exit fees\") - not just the total cost."
   },
   {
-   "id": "baboons-pick-challenge",
-   "cat": "Science",
-   "title": "Some baboons choose the harder puzzle",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-   "easy": "baboons in france played games on a touch screen to win food. most of them picked the easy game. two of them kept choosing harder games, even though the easy one was right there.",
-   "medium": "Scientists in France let a group of baboons choose between easy and hard puzzles on a touchscreen. Most picked the easiest one, which gave them food every time. Two of them, called Mako and Lome, kept going for harder puzzles, even when an easier choice was available.",
-   "hard": "Easy win or tough challenge? In France, 22 baboons each completed 1,500 touchscreen trials for food; puzzles had between 0 and 3 wrong symbols to avoid. Most chose the easiest task about two-thirds of the time. But 2 animals (Mako and Lome) kept preferring harder ones - and nobody forced them to. The researchers are careful: comparisons with humans are \"tempting but premature.\""
-  },
-  {
-   "id": "baby-elephant-home",
-   "cat": "Science",
-   "title": "Lost baby elephant finds her family again",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
-   "easy": "a lost baby elephant in kenya is back with her family. she had walked into a camp for tourists. her aunt found her and called out, and then the whole family came to greet her with loud calls.",
-   "medium": "A lost baby elephant has been reunited with her family in northern Kenya. She had wandered into a tourist camp, so researchers went looking for her relatives. Her aunt called to her, the herd gathered round with rumbles and trumpets, and another aunt began to feed her.",
-   "hard": "How do you find 1 elephant family among about 40? That was the puzzle in Samburu, Kenya, after a calf (roughly 4 months old) walked into a tourist camp. Scientists tracked down her herd; her aunt Adelaide called out, and the others came trumpeting. George Wittemyer, who has studied elephants there for nearly 30 years, says they form \"powerful bonds\" - ones that last a lifetime."
-  },
-  {
-   "id": "distant-little-red-dot",
-   "cat": "Science",
-   "title": "Webb spots the most distant little red dot",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-   "easy": "a space telescope has found a tiny red dot that is very, very far away. its light comes from a time when the universe was young. it may help us learn how giant black holes began.",
-   "medium": "Astronomers have confirmed the most distant little red dot ever seen, using the James Webb Space Telescope. These strange objects were first noticed in recent years. This one dates from when the universe was very young, and it could offer clues about how giant black holes began.",
-   "hard": "What is a \"Little Red Dot\"? Astronomers aren't fully sure; they first identified these objects in 2022. Now the James Webb telescope has confirmed the most distant one yet: CW-LRD-z10, seen as it was 400 to 500 million years after the Big Bang. Earlier examples (all of them) came from 600 million years or later - so this one may reveal how huge black holes started."
-  },
-  {
-   "id": "tesla-cybercab-sale",
-   "cat": "Tech",
-   "title": "Tesla sells a car with no steering wheel",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-   "easy": "tesla has sold its first car with no steering wheel and no pedals. it has two seats and drives itself. the owner can only use it in some cities, and safety officials are still looking into the car.",
-   "medium": "Tesla has delivered its first Cybercab to a private customer in Texas. The car has two seats, drives itself and has no steering wheel or pedals. Owners can only use it in three American cities, and safety officials are investigating how the company approved the design.",
-   "hard": "Would you buy a car with no steering wheel? On 23 December, Tesla delivered its first privately sold Cybercab; the buyer was Matt Holm, founder of an owners' club in Austin, Texas. The price: $29,990, plus $299 a month. It has 2 seats, 0 pedals and works in parts of just 3 cities (Austin, Dallas and Miami) - and regulators are investigating. His video caption? \"Arrived!\""
-  },
-  {
-   "id": "europe-robot-race",
-   "cat": "Tech",
-   "title": "Europe joins the race to build factory robots",
-   "src": "Reuters via Investing.com",
-   "url": "https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
-   "easy": "companies in europe are racing to build robots that can work in factories. china and america have spent more money so far. europe hopes that knowing a lot about factories will help it catch up.",
-   "medium": "European companies hope their knowledge of factories will help them compete in the robot race. China and the United States have attracted far more money so far. A British startup called Humanoid plans to put its robots to work at two German factory sites next month.",
-   "hard": "Who will win the robot race? In the first 8 months of 2026, robotics firms raised about $3 billion in Europe; the US managed $7 billion, and China $11 billion. Humanoid (a British startup) will send robots to 2 German sites next month - aiming for 1,000 to 2,000 by 2032. Legs are optional: \"Most customers have told us they don't really need legs.\""
-  },
-  {
-   "id": "boxing-day-football",
+   "id": "betting-sponsor-ban",
    "cat": "Sport",
-   "title": "Seven Premier League games on Boxing Day",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html",
-   "easy": "there are seven big football games on boxing day. aston villa play leeds in the first one. newcastle play manchester city in the last one, at night. arsenal are top of the table and play on sunday.",
-   "medium": "Football fans can look forward to seven Premier League matches on Boxing Day. Aston Villa host Leeds United at lunchtime, and Newcastle face Manchester City in the evening. Arsenal, who lead the table, must wait until Sunday to play Crystal Palace at Selhurst Park.",
-   "hard": "Ready for a football feast? Boxing Day brings 7 Premier League games: Aston Villa v Leeds kicks off at 12:30, and Newcastle v Manchester City ends the day at 20:00. In between, there are 4 matches at 15:00 (none shown live on UK TV, because of the \"blackout\" rule); Hull host Liverpool at 17:30. Leaders Arsenal - 6 points clear - visit Crystal Palace on 27 December."
+   "title": "Unlicensed betting firms banned from sport",
+   "src": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+   "easy": "betting firms with no british licence will not be allowed to sponsor sport. the new rule starts next august, before the new football season. it covers shirts, stadiums and signs around the pitch.",
+   "medium": "Gambling companies without a British licence will be banned from sponsoring sport from next August. The rule covers football kits, stadium names and signs beside the pitch. Clubs with existing deals will not be let off, and breaking the ban will be a criminal offence.",
+   "hard": "Who should be allowed to sponsor a football club? From August 2027, gambling firms without a British licence will be banned from sponsoring sport; there is no exemption for existing contracts. The ban covers kits (including sleeves), pitchside adverts and stadium names. Culture Secretary Lisa Nandy said of the firms: \"They are irresponsible and unaccountable.\""
+  },
+  {
+   "id": "rio-heat-alert",
+   "cat": "World",
+   "title": "Rio reaches its highest heat alert",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+   "easy": "it was a very hot christmas in brazil. the city of rio is on its highest heat alert for the first time. it has opened special places where people can go to cool down.",
+   "medium": "Rio de Janeiro spent Christmas under its highest heat alert, a level it had never reached before this week. The city has opened dozens of cooling points to help people cope. Thousands have needed treatment for problems that may be linked to the heat, which should ease on Sunday.",
+   "hard": "How hot is too hot? Rio de Janeiro has reached level 5 - the top of its heat alert scale - for the first time since the system began in 2024. One station recorded 40.5C on Thursday; with humidity, it felt like 44.8C. The city opened 76 cooling points, and 4,086 people were treated for problems \"possibly related to the heat\" (since Saturday)."
+  },
+  {
+   "id": "christmas-eve-spacewalk",
+   "cat": "Science",
+   "title": "Stuck clamp slows space station repair",
+   "src": "Xinhua",
+   "url": "https://english.news.cn/northamerica/20261225/eb8c7bcc3dc64c95a12fc400e27891c4/c.html",
+   "easy": "two astronauts went outside the space station on christmas eve. they were trying to fix a broken cooling pump. a clamp got stuck, so they could not finish, and another trip outside is needed.",
+   "medium": "Two astronauts spent Christmas Eve outside the International Space Station, working on a broken cooling pump. They removed two of its four fluid lines, but a stuck clamp stopped them from going further. Engineers are studying photos of the problem so they can plan another spacewalk.",
+   "hard": "What do you do when a clamp gets stuck in space? On 24 December, Anil Menon (NASA) and Joshua Kutryk (Canada) spent 6 hours and 20 minutes outside the space station; their job was to help replace a failed cooling pump. They removed 2 of its 4 fluid lines - then a clamp jammed. It was the station's 287th spacewalk: at least 1 more is needed."
+  },
+  {
+   "id": "mediterranean-tsunami",
+   "cat": "Science",
+   "title": "Why the Mediterranean plans for tsunamis",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "easy": "big waves called tsunamis can happen in the mediterranean sea, not just in the pacific. experts say one is almost certain in the coming decades. towns in france are putting up signs and practising what to do.",
+   "medium": "Tsunamis are not only a Pacific problem. Experts say a wave over a metre high is almost certain in the Mediterranean within the next few decades. Towns on the French Riviera are getting ready with warning signs, safe places to gather and practice drills.",
+   "hard": "Did you know the Mediterranean gets tsunamis? In 2022, UNESCO said the chance of a wave over 1 metre within 30 years was close to 100%. About 20 have been recorded on the French Riviera since the 16th century. France is preparing: its warning centre can send an alert in under 15 minutes; nearly 800 \"Tsunami Ready\" signs (399 in Nice) are up."
+  },
+  {
+   "id": "ai-changes-minds",
+   "cat": "Tech",
+   "title": "Five minute AI chat can change minds",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "easy": "can a chat with a computer change your mind. a new study says it can. people talked to an ai for five minutes about a false belief, and almost a third of them gave it up.",
+   "medium": "A short chat with an AI can change what people believe, a new study suggests. Each person spent five minutes discussing a false belief with a chatbot, and nearly a third dropped it. The chatbot worked best when people thought they were talking to a human expert.",
+   "hard": "Could a chatbot change your mind in 5 minutes? Researchers asked 1,730 Americans to discuss a false belief online; every chat was run by AI, but some people were told it was an expert (or another volunteer). Afterwards, 29% dropped the belief completely. The twist: the AI was most persuasive when people thought it was a \"human expert\" - not a machine."
+  },
+  {
+   "id": "korea-customs-hack",
+   "cat": "Tech",
+   "title": "AI suspected in Korean travel data hack",
+   "src": "Reuters via Gulf Times",
+   "url": "https://www.gulf-times.com/article/740889/international/korea/korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+   "easy": "hackers have broken into a travel website in south korea. the details of many travellers may have been seen. officials think the hackers used ai to help them, but they have not said why.",
+   "medium": "South Korea says hackers broke into the website travellers use for customs forms, and it suspects they had help from AI. Names, birthdays and parts of passport numbers may have been exposed. Officials blocked the attack and plan to contact the people affected.",
+   "hard": "Did AI help hackers break in? South Korea's customs agency suspects so. It says data on about 860,000 travellers may have been exposed: names, birth dates and the first 3 characters of passport numbers. The \"abnormal access\" was spotted on Tuesday and blocked; no suspects have been named - and the agency (so far) has not explained why it blames AI."
+  },
+  {
+   "id": "lebron-v-bronny",
+   "cat": "Sport",
+   "title": "LeBron James plays against his own son",
+   "src": "NBA.com",
+   "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+   "easy": "basketball star lebron james played against his son bronny on christmas day. they had never faced each other in a game before. they even guarded each other, and the team of lebron won easily.",
+   "medium": "LeBron James and his son Bronny have faced each other in an NBA game for the first time. They guarded each other late on Christmas Day, as Philadelphia beat the Lakers easily. LeBron left the Lakers in July, so the two are no longer teammates.",
+   "hard": "What is it like to guard your own dad? Bronny James found out on 25 December: he and LeBron played against each other for the first time. LeBron (now in his 24th NBA season) had 24 points and 12 rebounds; his Philadelphia 76ers beat the Los Angeles Lakers 126-104. His verdict on the big moment - \"It's really cool.\""
+  },
+  {
+   "id": "sydney-hobart-start",
+   "cat": "Sport",
+   "title": "Sydney to Hobart yacht race sets sail",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+   "easy": "a famous boat race has started in australia. the yachts sail from sydney to hobart, and the trip can take days. a big yacht called tribeca loyal was in front as they left the harbour.",
+   "medium": "One of the world's great yacht races is under way in Australia. The fleet left Sydney on Boxing Day and is heading south to Hobart, with big waves waiting outside the harbour. Tribeca Loyal took the early lead, with three other giant yachts close behind.",
+   "hard": "Who will reach Hobart first? The 81st Sydney to Hobart race began at 1pm on Boxing Day, with 92 boats (down from 129 last year). Tribeca Loyal led early; Wild Thing 100, InfoTrack and Palm Beach XI followed. The course is 628 nautical miles - about 1,163 km - and the record is quick: 1 day, 9 hours and 15 minutes, set by \"Comanche\" in 2017."
   }
  ]
 }

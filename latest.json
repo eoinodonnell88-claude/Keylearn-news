@@ -1,126 +1,126 @@
 {
- "date": "2026-12-26",
- "top": "christmas-truce-ends",
+ "date": "2026-12-27",
+ "top": "congo-ebola-toll",
  "stories": [
   {
-   "id": "christmas-truce-ends",
+   "id": "congo-ebola-toll",
    "cat": "World",
-   "title": "Christmas truce ends with new attack on Kyiv",
+   "title": "Congo's Ebola outbreak passes a grim mark",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-   "easy": "the christmas truce between russia and ukraine is over. about an hour after it ended, missiles were fired at kyiv. two more short breaks in the fighting are planned, one for new year and one in january.",
-   "medium": "A two day Christmas truce between Russia and Ukraine has ended, and Kyiv came under missile attack about an hour later. Ukraine had asked for a longer pause, but Moscow refused. Two more short truces are planned, for New Year and Orthodox Christmas.",
-   "hard": "What happens after a truce? The 48-hour Christmas pause in Ukraine ended at 11:01pm on 25 December; about an hour later, missiles were fired at Kyiv. European leaders had called it \"a unique opportunity to move towards a more permanent peace\" - but Moscow refused to extend it. Two more pauses (from 30 December and 5 January) are planned."
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+   "easy": "more than seven thousand people have died from ebola in congo. it is the second biggest outbreak ever. there is no approved vaccine for this type, and fighting makes it hard for health workers to help.",
+   "medium": "The Ebola outbreak in the Democratic Republic of Congo has now killed more than seven thousand people. Only the West African outbreak a decade ago was worse. This type of the virus has no approved vaccine, and fighting in the east is making it harder for health workers to reach people.",
+   "hard": "Why is this outbreak so hard to stop? Congo has reported 7,021 Ebola deaths and 13,946 confirmed cases since 15 May; 3,921 people have recovered. The cause is the Bundibugyo virus - it has no approved vaccine or treatment. Another problem: fighting in the east. The head of the WHO (the UN's health agency) wants a \"ceasefire\" so health workers can operate safely."
   },
   {
-   "id": "king-technology-warning",
+   "id": "trail-hunting-ban",
    "cat": "UK",
-   "title": "King's Christmas message warns about technology",
-   "src": "ABC News Australia",
-   "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
-   "easy": "king charles used his christmas message to talk about new technology. he said it could do great good, but also great harm. he recorded the speech at highgrove, his own home, for the first time.",
-   "medium": "King Charles has used his Christmas message to warn that new technology could do great harm as well as great good. He said the light of humanity must not be lost. The speech was filmed at Highgrove, his private home in Gloucestershire, for the first time.",
-   "hard": "Can machines replace human kindness? King Charles thinks not. In his 2026 Christmas message, he said the potential of new technology is \"almost limitless\" - for good and for harm. The speech was filmed at Highgrove (a first); it also mentioned 2 big moments: a US visit marking 250 years of independence, and the Bayeux Tapestry's arrival in Britain."
+   "title": "Boxing Day hunts meet as a ban looms",
+   "src": "BBC via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/crowds-trail-hunts-government-ban-155717403.html",
+   "easy": "crowds came out to watch boxing day hunts. in a trail hunt, dogs follow a scent and not a real fox. the government wants to ban it, but hunt supporters say that would be wrong.",
+   "medium": "Crowds turned out for Boxing Day trail hunts while the government plans to ban them. The hounds are meant to follow a scent that has been laid, not a live fox. Critics say it is used to hide illegal hunting, but supporters say a ban is not needed.",
+   "hard": "Should trail hunting be banned? Fox hunting with dogs was outlawed in 2005; trail hunts are different: hounds follow a laid scent. Labour promised a ban in its 2024 manifesto, and a consultation closed in June - but no new law has been introduced yet. The Countryside Alliance calls the plan \"unnecessary\"; the League Against Cruel Sports (a charity) says it is \"overdue\"."
   },
   {
-   "id": "mild-christmas-record",
+   "id": "boxing-day-sales",
    "cat": "UK",
-   "title": "Christmas Day just misses the heat record",
+   "title": "Rain keeps Boxing Day shoppers at home",
    "src": "PA via Yahoo News",
-   "url": "https://uk.news.yahoo.com/heavy-rain-way-very-mild-015308766.html",
-   "easy": "it was a very mild christmas day in the uk. the warmest place was in north yorkshire, and it only just missed the record. now rain is on the way, and it will turn colder.",
-   "medium": "The UK came within a whisker of its warmest Christmas Day on record. Topcliffe in North Yorkshire was the warmest place, just short of a record set in Devon over a century ago. A village in Wales did set a new record for the mildest Christmas night. Rain and cooler air come next.",
-   "hard": "How close can you get? Topcliffe (North Yorkshire) reached 15.5C on Christmas Day - just 0.1C below the record of 15.6C, set in Devon in 1920. One record did fall: the lowest temperature in Abergwyngregyn, Wales, was 12.8C; the old mark was 12.4C, from 2023. Next comes rain, with a yellow warning in southern Scotland from 3am to 2pm."
+   "url": "https://uk.news.yahoo.com/boxing-day-sales-dampened-heavy-182525774.html",
+   "easy": "fewer people went to the boxing day sales this year. heavy rain and wind kept some shoppers away. money is tight for many families too, so people are thinking harder about what they buy.",
+   "medium": "Heavy rain put a dampener on the Boxing Day sales, with fewer shoppers out than last year. High streets were hit hardest, while indoor shopping centres held up better. One expert said tight budgets and the cost of fuel and energy are making people more careful with money.",
+   "hard": "Where did all the shoppers go? By 5pm on Boxing Day, visits to UK shops were down 11% on 2025. Retail parks fell 10.8%; shopping centres (warm and dry!) slipped just 2%. Spending was expected to reach 3 billion pounds - down from 3.6 billion last year. One analyst's explanation: budgets have been \"so tight\" since the start of the year."
   },
   {
-   "id": "energy-bills-january",
-   "cat": "UK",
-   "title": "Energy bills to jump in the new year",
-   "src": "PA via Yahoo News",
-   "url": "https://uk.news.yahoo.com/households-urged-seek-fixed-deals-024544485.html",
-   "easy": "energy bills will go up for millions of homes on the first of january. experts say people should look for a fixed deal now. a fixed deal keeps the price the same for a set time.",
-   "medium": "Energy prices will rise by about a quarter for millions of homes on New Year's Day. Experts are urging people to compare fixed deals, because many are cheaper than the new price cap. Anyone already on a fixed deal should check for exit fees before they switch.",
-   "hard": "Is it time to fix your energy deal? The price cap rises by 26% on 1 January: a typical yearly bill would go from 1,723 to 2,166 pounds. That is 443 pounds more! Uswitch says the cheapest fixed deals are about 17% below the new cap; Which? says people should compare unit rates (and check \"exit fees\") - not just the total cost."
-  },
-  {
-   "id": "betting-sponsor-ban",
-   "cat": "Sport",
-   "title": "Unlicensed betting firms banned from sport",
-   "src": "GOV.UK",
-   "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-   "easy": "betting firms with no british licence will not be allowed to sponsor sport. the new rule starts next august, before the new football season. it covers shirts, stadiums and signs around the pitch.",
-   "medium": "Gambling companies without a British licence will be banned from sponsoring sport from next August. The rule covers football kits, stadium names and signs beside the pitch. Clubs with existing deals will not be let off, and breaking the ban will be a criminal offence.",
-   "hard": "Who should be allowed to sponsor a football club? From August 2027, gambling firms without a British licence will be banned from sponsoring sport; there is no exemption for existing contracts. The ban covers kits (including sleeves), pitchside adverts and stadium names. Culture Secretary Lisa Nandy said of the firms: \"They are irresponsible and unaccountable.\""
-  },
-  {
-   "id": "rio-heat-alert",
+   "id": "new-zealand-wildfire",
    "cat": "World",
-   "title": "Rio reaches its highest heat alert",
+   "title": "Wildfire forces Christmas Day evacuation",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
-   "easy": "it was a very hot christmas in brazil. the city of rio is on its highest heat alert for the first time. it has opened special places where people can go to cool down.",
-   "medium": "Rio de Janeiro spent Christmas under its highest heat alert, a level it had never reached before this week. The city has opened dozens of cooling points to help people cope. Thousands have needed treatment for problems that may be linked to the heat, which should ease on Sunday.",
-   "hard": "How hot is too hot? Rio de Janeiro has reached level 5 - the top of its heat alert scale - for the first time since the system began in 2024. One station recorded 40.5C on Thursday; with humidity, it felt like 44.8C. The city opened 76 cooling points, and 4,086 people were treated for problems \"possibly related to the heat\" (since Saturday)."
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
+   "easy": "a big wildfire in new zealand made hundreds of people leave home on christmas day. some houses have been lost. fire crews and helicopters are working hard, but the job could take at least two weeks.",
+   "medium": "Hundreds of people in New Zealand had to leave their homes on Christmas Day because of a wildfire near Christchurch. At least sixteen houses have been destroyed. Crews have made good progress, but they warn that a change in the wind could put more homes at risk.",
+   "hard": "What if you had to leave home on Christmas Day? More than 600 people did: a wildfire was burning in West Melton, New Zealand. It has destroyed at least 16 homes and burned over 2,900 hectares; almost 100 firefighters responded. By Saturday, control lines were \"70 percent secure\" - but crews expect to stay for 2 weeks or more. The cause (so far): unknown."
   },
   {
-   "id": "christmas-eve-spacewalk",
+   "id": "korea-nuclear-submarine",
+   "cat": "World",
+   "title": "South Korea starts nuclear submarine plan",
+   "src": "AP via PBS News",
+   "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+   "easy": "south korea has started work on its first submarine with nuclear power. there is money to make a detailed plan. but it needs special fuel from america, and the two sides have not agreed a deal yet.",
+   "medium": "South Korea says it has begun preparing to build its first nuclear powered submarine. The government has set aside money for a detailed design. One big problem remains, because the fuel must come from the United States and talks about it have been stuck for months.",
+   "hard": "Can you build a submarine without fuel for it? South Korea has begun preparing its first nuclear-powered submarine; President Lee Jae Myung says there is a budget for a detailed design. The catch: its uranium must be \"imported from the United States\", and talks have stalled. Launch is expected in the mid-2030s, with service later that decade - and it would carry conventional (not nuclear) weapons."
+  },
+  {
+   "id": "riemann-ai-proof",
    "cat": "Science",
-   "title": "Stuck clamp slows space station repair",
-   "src": "Xinhua",
-   "url": "https://english.news.cn/northamerica/20261225/eb8c7bcc3dc64c95a12fc400e27891c4/c.html",
-   "easy": "two astronauts went outside the space station on christmas eve. they were trying to fix a broken cooling pump. a clamp got stuck, so they could not finish, and another trip outside is needed.",
-   "medium": "Two astronauts spent Christmas Eve outside the International Space Station, working on a broken cooling pump. They removed two of its four fluid lines, but a stuck clamp stopped them from going further. Engineers are studying photos of the problem so they can plan another spacewalk.",
-   "hard": "What do you do when a clamp gets stuck in space? On 24 December, Anil Menon (NASA) and Joshua Kutryk (Canada) spent 6 hours and 20 minutes outside the space station; their job was to help replace a failed cooling pump. They removed 2 of its 4 fluid lines - then a clamp jammed. It was the station's 287th spacewalk: at least 1 more is needed."
+   "title": "AI may have cracked a famous maths puzzle",
+   "src": "The Conversation via ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "easy": "a famous maths puzzle may have been solved with help from ai. people have tried to solve it for more than a century. the answer is so long that no human understands it yet, so experts are still checking.",
+   "medium": "A mathematician says he has used AI to prove one of the most famous unsolved ideas in maths, the Riemann hypothesis. Computer checks support the proof, but it is so long that no human understands it yet. Many experts want more than a computer check before they accept it.",
+   "hard": "Is a proof still a proof if nobody understands it? Levent Alpoge, who works at the AI firm Anthropic, says AI helped him prove the Riemann hypothesis: a puzzle from 1859 with a $1 million prize. The proof is over 17 million lines of code; software checks support it - but one mathematician pointed out: \"No human understands it yet\" (so the debate goes on)."
   },
   {
-   "id": "mediterranean-tsunami",
+   "id": "most-distant-quasar",
    "cat": "Science",
-   "title": "Why the Mediterranean plans for tsunamis",
+   "title": "Webb confirms the most distant quasar yet",
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-   "easy": "big waves called tsunamis can happen in the mediterranean sea, not just in the pacific. experts say one is almost certain in the coming decades. towns in france are putting up signs and practising what to do.",
-   "medium": "Tsunamis are not only a Pacific problem. Experts say a wave over a metre high is almost certain in the Mediterranean within the next few decades. Towns on the French Riviera are getting ready with warning signs, safe places to gather and practice drills.",
-   "hard": "Did you know the Mediterranean gets tsunamis? In 2022, UNESCO said the chance of a wave over 1 metre within 30 years was close to 100%. About 20 have been recorded on the French Riviera since the 16th century. France is preparing: its warning centre can send an alert in under 15 minutes; nearly 800 \"Tsunami Ready\" signs (399 in Nice) are up."
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "easy": "a space telescope has helped find a very bright object from long ago. it is powered by a giant black hole. its light left when the universe was young, and it is the most distant one of its kind.",
+   "medium": "Astronomers have confirmed the most distant quasar ever seen. A quasar is a very bright object powered by a giant black hole pulling in matter. Its light set off when the universe was still young, so it could help explain how black holes grew so big so quickly.",
+   "hard": "How did black holes get so big, so fast? Astronomers have found a quasar from just 630 million years after the Big Bang - 40 million years earlier than the old record holder. Its black hole has the mass of about 360 million Suns! The Euclid telescope spotted it first; James Webb (and others) followed up. Its nickname: \"Dun Aonghasa\"."
   },
   {
-   "id": "ai-changes-minds",
-   "cat": "Tech",
-   "title": "Five minute AI chat can change minds",
+   "id": "hidden-flower-fossil",
+   "cat": "Science",
+   "title": "Tiny ancient flower found inside a rock",
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-   "easy": "can a chat with a computer change your mind. a new study says it can. people talked to an ai for five minutes about a false belief, and almost a third of them gave it up.",
-   "medium": "A short chat with an AI can change what people believe, a new study suggests. Each person spent five minutes discussing a false belief with a chatbot, and nearly a third dropped it. The chatbot worked best when people thought they were talking to a human expert.",
-   "hard": "Could a chatbot change your mind in 5 minutes? Researchers asked 1,730 Americans to discuss a false belief online; every chat was run by AI, but some people were told it was an expert (or another volunteer). Afterwards, 29% dropped the belief completely. The twist: the AI was most persuasive when people thought it was a \"human expert\" - not a machine."
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "easy": "scientists have found a tiny flower shape hidden in a rock. it is from the time of the dinosaurs. the rock had been in a collection for over a century, and nobody knew the flower was there.",
+   "medium": "A tiny flower from the age of the dinosaurs has been found by chance inside a museum rock. Scientists were scanning the rock to study a different fossil when they spotted it. The flower itself rotted away long ago, but it left a hollow shape behind.",
+   "hard": "What else is hiding in museum drawers? A scan of a rock collected in Kansas over 130 years ago has revealed a flower about 100 million years old. It is tiny: just 1.5 mm tall, with 3 petals and 6 stamens. The find was luck - the team was studying another fossil; one expert (from Kew) said it looks \"familiar and modern\"."
   },
   {
-   "id": "korea-customs-hack",
+   "id": "new-york-data-centres",
    "cat": "Tech",
-   "title": "AI suspected in Korean travel data hack",
-   "src": "Reuters via Gulf Times",
-   "url": "https://www.gulf-times.com/article/740889/international/korea/korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
-   "easy": "hackers have broken into a travel website in south korea. the details of many travellers may have been seen. officials think the hackers used ai to help them, but they have not said why.",
-   "medium": "South Korea says hackers broke into the website travellers use for customs forms, and it suspects they had help from AI. Names, birthdays and parts of passport numbers may have been exposed. Officials blocked the attack and plan to contact the people affected.",
-   "hard": "Did AI help hackers break in? South Korea's customs agency suspects so. It says data on about 860,000 travellers may have been exposed: names, birth dates and the first 3 characters of passport numbers. The \"abnormal access\" was spotted on Tuesday and blocked; no suspects have been named - and the agency (so far) has not explained why it blames AI."
+   "title": "New York gets tough on giant data centres",
+   "src": "New York Post via AOL",
+   "url": "https://www.aol.com/articles/hochul-cuts-deal-expand-ny-173713000.html",
+   "easy": "new york has made new rules for giant data centres. these are huge buildings full of computers, and they use a lot of power. a pause on building the biggest ones will now last longer.",
+   "medium": "New York has passed a tough new law on data centres, the huge buildings full of computers that help run AI. A pause on building the largest ones will last six months longer. Big sites must also use more clean energy, but business leaders fear the law could cost jobs.",
+   "hard": "Who should pay for the power that AI uses? A new law in New York says data centres of 20 megawatts or more must get at least 70% of energy from renewables by 2040. A \"first-in-the-nation\" pause on the biggest sites (begun in July) gets 6 more months; business groups fear job losses - but some campaigners say the law is too weak: who is right?"
   },
   {
-   "id": "lebron-v-bronny",
-   "cat": "Sport",
-   "title": "LeBron James plays against his own son",
-   "src": "NBA.com",
-   "url": "https://www.nba.com/news/lebron-bronny-father-son-history",
-   "easy": "basketball star lebron james played against his son bronny on christmas day. they had never faced each other in a game before. they even guarded each other, and the team of lebron won easily.",
-   "medium": "LeBron James and his son Bronny have faced each other in an NBA game for the first time. They guarded each other late on Christmas Day, as Philadelphia beat the Lakers easily. LeBron left the Lakers in July, so the two are no longer teammates.",
-   "hard": "What is it like to guard your own dad? Bronny James found out on 25 December: he and LeBron played against each other for the first time. LeBron (now in his 24th NBA season) had 24 points and 12 rebounds; his Philadelphia 76ers beat the Los Angeles Lakers 126-104. His verdict on the big moment - \"It's really cool.\""
+   "id": "chatgpt-sound-maker",
+   "cat": "Tech",
+   "title": "ChatGPT can now make sound effects",
+   "src": "Android Headlines",
+   "url": "https://androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html",
+   "easy": "chatgpt can now make sounds. you type what you want to hear, and it makes a new clip. it can do music with no singing, but it will not copy a real voice. only people who pay can use it.",
+   "medium": "ChatGPT can now turn a written description into sound. It can make effects, background noise, speech and music without singing. It will not copy a real person's voice, and each clip has a hidden mark to show it was made by AI. For now, only paying users can try it.",
+   "hard": "Need the sound of rain on a tin roof? ChatGPT can now make it from a written prompt. It offers effects, speech and instrumental music; it won't clone voices. Every clip carries a hidden \"SynthID\" watermark, and OpenAI says 98.7% of rule-breaking prompts were blocked in tests. The catch: it is for paid plans only - free users (sorry!) miss out."
   },
   {
-   "id": "sydney-hobart-start",
+   "id": "city-beat-newcastle",
    "cat": "Sport",
-   "title": "Sydney to Hobart yacht race sets sail",
+   "title": "Man City win at Newcastle to chase Arsenal",
+   "src": "Manchester City",
+   "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+   "easy": "manchester city won at newcastle on boxing day. haaland scored first, then newcastle got one back. doku soon put city in front again, and they held on. city are second, just behind arsenal.",
+   "medium": "Manchester City beat Newcastle on Boxing Day to stay close to Arsenal at the top of the Premier League. Erling Haaland scored first, before Jacob Murphy made it level. Jeremy Doku put City back in front just before half time, and they held on to win.",
+   "hard": "Can anyone catch Arsenal? Manchester City won 2-1 at Newcastle on Boxing Day: Erling Haaland scored after 17 minutes, Jacob Murphy levelled on 41, and Jeremy Doku hit the winner on 44. City now have 34 points from 17 games; Arsenal have 37, and Brighton (in third) have 33. City's manager, Maresca, called it \"a massive win\" - next up is Everton on 29 December."
+  },
+  {
+   "id": "boxing-day-test-rain",
+   "cat": "Sport",
+   "title": "Rain spoils day one of the Boxing Day Test",
    "src": "ABC News Australia",
-   "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
-   "easy": "a famous boat race has started in australia. the yachts sail from sydney to hobart, and the trip can take days. a big yacht called tribeca loyal was in front as they left the harbour.",
-   "medium": "One of the world's great yacht races is under way in Australia. The fleet left Sydney on Boxing Day and is heading south to Hobart, with big waves waiting outside the harbour. Tribeca Loyal took the early lead, with three other giant yachts close behind.",
-   "hard": "Who will reach Hobart first? The 81st Sydney to Hobart race began at 1pm on Boxing Day, with 92 boats (down from 129 last year). Tribeca Loyal led early; Wild Thing 100, InfoTrack and Palm Beach XI followed. The course is 628 nautical miles - about 1,163 km - and the record is quick: 1 day, 9 hours and 15 minutes, set by \"Comanche\" in 2017."
+   "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+   "easy": "rain spoiled the first day of a big cricket match in melbourne. australia are playing new zealand. the players kept going on and off the field, and australia lost three wickets in the short time they had.",
+   "medium": "Rain spoiled the first day of the Boxing Day Test between Australia and New Zealand in Melbourne. The players were on and off the field all day. Australia lost two early wickets, then Travis Head batted well before he was out just short of fifty.",
+   "hard": "Are there 3 sadder words in cricket than \"rain stopped play\"? Only 29 overs were bowled on day 1 of the Boxing Day Test in Melbourne; Australia reached 81 for 3 against New Zealand. Travis Head made 48 (so close) before Kyle Jamieson got him out - and that was a big moment: it was Jamieson's 100th Test wicket."
   }
  ]
 }

@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-28",
+ "top": "serbia-president",
+ "stories": [
+  {
+   "id": "serbia-president",
+   "cat": "World",
+   "title": "Student-backed professor wins in Serbia",
+   "src": "Euronews via Yahoo News",
+   "url": "https://uk.news.yahoo.com/student-movement-backed-saicic-wins-045303224.html",
+   "easy": "serbia has picked a new president. he is a chemistry professor who is new to politics, and a student movement backed him. he won by a huge margin, but only about a third of voters took part.",
+   "medium": "A chemistry professor backed by a student movement has won Serbia's presidential election by a huge margin. Radomir Saicic is new to politics and beat two rivals. Only about a third of voters took part, far fewer than in October, when the students also won control of parliament.",
+   "hard": "Who is Radomir Saicic? He is a 65-year-old chemistry professor - and Serbia's next president. Early results gave him 84.75% of the vote; his nearest rival, Ivica Dacic, had 8.5%. One warning sign: turnout was just 33.2% (it was nearly 70% in October). Students backed him (their movement is called the \"Student List\"); he is new to politics."
+  },
+  {
+   "id": "england-drought",
+   "cat": "UK",
+   "title": "England still in drought despite the rain",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027",
+   "easy": "it has rained a lot, but much of england is still in drought. many reservoirs are lower than normal. farmers may not have enough water for their crops next year, so they are being told to store it now.",
+   "medium": "Heavy rain has not ended the drought in large parts of England. Most reservoirs are lower than they should be at this time of year, and hosepipe bans remain in many places. Farmers have been urged to store water this winter, because they could struggle to water their crops next year.",
+   "hard": "How can England be wet and in drought? Reservoirs are only 72.7% full - that is 13.2 percentage points below the seasonal average. Eight are less than half full; Bewl Water (in Kent) is at just 37.6%. Hosepipe bans cover all or parts of 9 water company areas. The next meeting of the \"National Drought Group\": 14 January."
+  },
+  {
+   "id": "rail-disruption",
+   "cat": "UK",
+   "title": "Strikes and repairs cause train chaos",
+   "src": "ITV News",
+   "url": "https://itv.com/news/2026-12-27/avoid-travel-warning-as-strikes-and-major-engineering-works-cancel-trains",
+   "easy": "many trains were cancelled on sunday, and people were told not to travel if they could avoid it. some rail workers were on strike, some firms were short of staff, and big repairs closed parts of the network.",
+   "medium": "Rail passengers across much of the country were told to avoid travelling on Sunday. Strikes, a shortage of train crew and major engineering work all hit at the same time. The worst problems were on the East Coast Main Line, while the trains that did run were expected to be very busy.",
+   "hard": "Planning a train trip? Check first! On 27 December, National Rail warned that services would be \"significantly disrupted\" by strikes, crew shortages and engineering works. The worst-hit route: Doncaster to Edinburgh. Services at Birmingham New Street resume on 29 December; London Paddington (used by Great Western Railway) has no GWR trains until 4 January - over a week away."
+  },
+  {
+   "id": "wildlife-extremes",
+   "cat": "UK",
+   "title": "Extreme weather puts UK wildlife under strain",
+   "src": "Morning Star",
+   "url": "https://morningstaronline.co.uk/article/warning-signs-everywhere-say-experts-nature-struggles-under-climate-extremes",
+   "easy": "it was a hard year for wildlife in britain. the summer was the hottest on record, and rivers ran dry. some toads lost their pools, and fish died. butterflies did well, and wetlands made by beavers stayed green.",
+   "medium": "The National Trust says British wildlife has faced another year of extreme weather. Storms brought down trees, then the hottest summer on record dried up rivers and pools. Fish and toads suffered, but some butterflies and birds of prey did well, and wetlands built by beavers stayed lush.",
+   "hard": "What did 2026 do to British wildlife? The National Trust's annual review (published on 27 December) lists storms, wildfires and a 2nd year of drought; it was also the hottest summer on record. There were bright spots - butterflies, owls and beaver-made wetlands. Its director general, Hilary McGrady, was blunt: \"This is our new reality and it demands urgent action.\""
+  },
+  {
+   "id": "us-noreaster",
+   "cat": "World",
+   "title": "Powerful storm heads for the US east coast",
+   "src": "Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-into-bomb-cyclone-with-60-million-americans-on-high-alert-212922324.html",
+   "easy": "a big storm is moving up the east coast of america. it could bring floods, strong winds and deep snow. the ground is already wet, so trees may fall. many people are travelling home, and flights could be delayed.",
+   "medium": "A powerful storm is expected to sweep up the east coast of the United States as people travel home from the holidays. Forecasters warn of floods, strong winds and heavy snow in the mountains. The ground is already soaked from an earlier storm, so more trees could fall.",
+   "hard": "What is a \"bomb cyclone\"? It is a storm whose central pressure drops by at least 24 millibars in 24 hours - and one may be forming off the US east coast. More than 60 million people could be affected on 28 December: gusts of 65 mph near Boston; 1 to 3 inches of rain; and 8 to 14 inches of snow (in the Catskills)."
+  },
+  {
+   "id": "us-chip-law",
+   "cat": "Tech",
+   "title": "Trump will not sign new computer chip law",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "easy": "america will soon have a new law to stop its best computer chips from reaching china. president trump does not like it and will not sign it. it is still expected to become law early in january.",
+   "medium": "President Trump says he will not sign a new law that limits sales of advanced computer chips to China. He believes it will damage relations between the two countries. Congress backed it strongly, so it is expected to become law in January without his signature. China has warned that it will respond.",
+   "hard": "Can a bill become law without the president's signature? Yes - and this one probably will in early January. The House passed it by 331 votes to 0; no senator objected either. It aims to keep advanced AI chips out of China, and raises some fines from $300,000 to $1.2 million (4 times higher). Trump's verdict: \"misguided\"."
+  },
+  {
+   "id": "hynix-memory-chip",
+   "cat": "Tech",
+   "title": "New memory chip built for AI goes into production",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big",
+   "easy": "a company in south korea has started making a new kind of memory chip. it is very fast, and it uses power better than the last one. it has eight thin layers, and it will help run ai.",
+   "medium": "The South Korean company SK Hynix has begun mass production of a new memory chip for artificial intelligence. It says it is the first in the world to do so. The chip is made by stacking eight layers on top of each other, and it is faster and wastes less power than the last version.",
+   "hard": "How do you make AI computers faster? One answer: better memory. On 27 December, SK Hynix (a South Korean firm) said it had started mass production of \"HBM4E\" - its 7th-generation chip. It stacks 8 layers to hold 32GB; each pin moves over 16 gigabits per second. Power efficiency is more than 20% better than before."
+  },
+  {
+   "id": "mistral-breach",
+   "cat": "Tech",
+   "title": "AI firm Mistral reveals a security breach",
+   "src": "Trending Topics",
+   "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+   "easy": "a french ai company says someone broke into part of its system in november. it only told the affected users on christmas eve. they should change any passwords that they stored there. nobody knows who did it.",
+   "medium": "The French company Mistral has confirmed that an intruder got into some of the online workspaces used by its AI coding tool. It happened in early November, but users were only warned on Christmas Eve. They have been advised to change passwords and check their accounts for anything unusual.",
+   "hard": "Why did it take about 50 days? Mistral (a French AI firm) says an intruder reached \"a limited number\" of customer workspaces in early November; users were told on 24 December. What might have been exposed: code, files, chats and passwords. There is no proof that data was taken - but users should replace any passwords or keys stored there."
+  },
+  {
+   "id": "greenland-whales",
+   "cat": "Science",
+   "title": "Thousands of whales flock to East Greenland",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "easy": "thousands of whales now spend the summer near east greenland. the sea there is warmer and has less ice than before. small fish have moved in, and the whales follow them. this could be bad news for narwhals.",
+   "medium": "Thousands of whales are now feeding off East Greenland in summer, in waters where some were once rarely seen. Scientists say the sea has warmed and the ice has shrunk, so small fish have moved in and the whales have followed. Narwhals, which depend on ice, may be pushed out.",
+   "hard": "Why are whales crowding into East Greenland? The sea there has warmed by about 2 degrees C since the 1990s; ice has retreated, and small fish called capelin have arrived. The estimate for summer 2024: 4,000 humpback, 6,000 fin and 6,000 minke whales (about 16,000 in total). Researchers call it a \"major ecological regime shift\" - a big, lasting change."
+  },
+  {
+   "id": "mummy-sales-risk",
+   "cat": "Science",
+   "title": "Mummies sold online could be a health risk",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "easy": "some people buy and sell parts of mummies online. scientists say this could make people ill. old remains can carry mould and poison, and sellers rarely explain how to handle them. the team wants clearer rules.",
+   "medium": "Mummified remains are being sold online, and scientists say they could make people ill. A team led by the University of Staffordshire found signs of mould on some items, while others may contain toxic metals. Sellers rarely gave safety advice, so the researchers want clearer rules for websites and delivery firms.",
+   "hard": "Is the \"mummy's curse\" real? Not quite - but the health risks might be. Researchers studied 128 online posts and listings for mummified remains; some showed visible fungus. Other possible dangers: arsenic, mercury and lead (once used in embalming). The study, led by Dr Kirsty Squires and published in 2026, says buyers, couriers and customs staff could all be exposed."
+  },
+  {
+   "id": "palace-arsenal-draw",
+   "cat": "Sport",
+   "title": "Palace hold leaders Arsenal to a draw",
+   "src": "Arseblog News",
+   "url": "https://arseblog.news/2026/12/report-crystal-palace-1-1-arsenal-inc-goals-2/",
+   "easy": "arsenal could only draw at crystal palace on sunday. they had more of the ball and scored first, but palace hit back with a header soon after. arsenal are still top of the league, but their lead is smaller.",
+   "medium": "Arsenal dropped points in the title race after a draw at Crystal Palace. Kai Havertz put the visitors ahead with a volley in the second half, but Axel Disasi headed in a free kick a few minutes later. Arsenal are still top of the Premier League, although their lead has been cut.",
+   "hard": "How did Arsenal fail to win this one? They had 66% of the ball, 9 corners and 7 shots on target; Crystal Palace had just 1. Kai Havertz scored in about the 70th minute - a \"VAR\" check let the goal stand. Then came the reply: Axel Disasi's header, some 9 minutes later. Final score: 1-1 (Arsenal now lead by 4 points)."
+  },
+  {
+   "id": "boxing-day-test-day-two",
+   "cat": "Sport",
+   "title": "Ravindra stars as Boxing Day Test heats up",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+   "easy": "new zealand had a good second day in the big cricket match in melbourne. they bowled australia out before lunch. then they lost three wickets, so both teams still have a chance. a very hot day comes next.",
+   "medium": "The Boxing Day Test is finely balanced after two days in Melbourne. New Zealand bowled Australia out before lunch, with Rachin Ravindra taking four wickets for very few runs. Australia then hit back with three wickets of their own, helped by some brilliant catching from Alex Carey.",
+   "hard": "Who is on top at the MCG? It is hard to say! Australia were all out for 228 on 27 December; Rachin Ravindra took 4 wickets for 14 runs (his best figures), while Pat Cummins made 58. New Zealand closed on 109 for 3 - still 119 behind. One name kept appearing: \"caught Carey\", which happened 3 times."
+  }
+ ]
+}

@@ -1,126 +1,126 @@
 {
- "date": "2026-12-27",
- "top": "congo-ebola-toll",
+ "date": "2026-12-28",
+ "top": "serbia-president",
  "stories": [
   {
-   "id": "congo-ebola-toll",
+   "id": "serbia-president",
    "cat": "World",
-   "title": "Congo's Ebola outbreak passes a grim mark",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
-   "easy": "more than seven thousand people have died from ebola in congo. it is the second biggest outbreak ever. there is no approved vaccine for this type, and fighting makes it hard for health workers to help.",
-   "medium": "The Ebola outbreak in the Democratic Republic of Congo has now killed more than seven thousand people. Only the West African outbreak a decade ago was worse. This type of the virus has no approved vaccine, and fighting in the east is making it harder for health workers to reach people.",
-   "hard": "Why is this outbreak so hard to stop? Congo has reported 7,021 Ebola deaths and 13,946 confirmed cases since 15 May; 3,921 people have recovered. The cause is the Bundibugyo virus - it has no approved vaccine or treatment. Another problem: fighting in the east. The head of the WHO (the UN's health agency) wants a \"ceasefire\" so health workers can operate safely."
+   "title": "Student-backed professor wins in Serbia",
+   "src": "Euronews via Yahoo News",
+   "url": "https://uk.news.yahoo.com/student-movement-backed-saicic-wins-045303224.html",
+   "easy": "serbia has picked a new president. he is a chemistry professor who is new to politics, and a student movement backed him. he won by a huge margin, but only about a third of voters took part.",
+   "medium": "A chemistry professor backed by a student movement has won Serbia's presidential election by a huge margin. Radomir Saicic is new to politics and beat two rivals. Only about a third of voters took part, far fewer than in October, when the students also won control of parliament.",
+   "hard": "Who is Radomir Saicic? He is a 65-year-old chemistry professor - and Serbia's next president. Early results gave him 84.75% of the vote; his nearest rival, Ivica Dacic, had 8.5%. One warning sign: turnout was just 33.2% (it was nearly 70% in October). Students backed him (their movement is called the \"Student List\"); he is new to politics."
   },
   {
-   "id": "trail-hunting-ban",
+   "id": "england-drought",
    "cat": "UK",
-   "title": "Boxing Day hunts meet as a ban looms",
-   "src": "BBC via Yahoo News",
-   "url": "https://www.yahoo.com/news/world/articles/crowds-trail-hunts-government-ban-155717403.html",
-   "easy": "crowds came out to watch boxing day hunts. in a trail hunt, dogs follow a scent and not a real fox. the government wants to ban it, but hunt supporters say that would be wrong.",
-   "medium": "Crowds turned out for Boxing Day trail hunts while the government plans to ban them. The hounds are meant to follow a scent that has been laid, not a live fox. Critics say it is used to hide illegal hunting, but supporters say a ban is not needed.",
-   "hard": "Should trail hunting be banned? Fox hunting with dogs was outlawed in 2005; trail hunts are different: hounds follow a laid scent. Labour promised a ban in its 2024 manifesto, and a consultation closed in June - but no new law has been introduced yet. The Countryside Alliance calls the plan \"unnecessary\"; the League Against Cruel Sports (a charity) says it is \"overdue\"."
+   "title": "England still in drought despite the rain",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027",
+   "easy": "it has rained a lot, but much of england is still in drought. many reservoirs are lower than normal. farmers may not have enough water for their crops next year, so they are being told to store it now.",
+   "medium": "Heavy rain has not ended the drought in large parts of England. Most reservoirs are lower than they should be at this time of year, and hosepipe bans remain in many places. Farmers have been urged to store water this winter, because they could struggle to water their crops next year.",
+   "hard": "How can England be wet and in drought? Reservoirs are only 72.7% full - that is 13.2 percentage points below the seasonal average. Eight are less than half full; Bewl Water (in Kent) is at just 37.6%. Hosepipe bans cover all or parts of 9 water company areas. The next meeting of the \"National Drought Group\": 14 January."
   },
   {
-   "id": "boxing-day-sales",
+   "id": "rail-disruption",
    "cat": "UK",
-   "title": "Rain keeps Boxing Day shoppers at home",
-   "src": "PA via Yahoo News",
-   "url": "https://uk.news.yahoo.com/boxing-day-sales-dampened-heavy-182525774.html",
-   "easy": "fewer people went to the boxing day sales this year. heavy rain and wind kept some shoppers away. money is tight for many families too, so people are thinking harder about what they buy.",
-   "medium": "Heavy rain put a dampener on the Boxing Day sales, with fewer shoppers out than last year. High streets were hit hardest, while indoor shopping centres held up better. One expert said tight budgets and the cost of fuel and energy are making people more careful with money.",
-   "hard": "Where did all the shoppers go? By 5pm on Boxing Day, visits to UK shops were down 11% on 2025. Retail parks fell 10.8%; shopping centres (warm and dry!) slipped just 2%. Spending was expected to reach 3 billion pounds - down from 3.6 billion last year. One analyst's explanation: budgets have been \"so tight\" since the start of the year."
+   "title": "Strikes and repairs cause train chaos",
+   "src": "ITV News",
+   "url": "https://itv.com/news/2026-12-27/avoid-travel-warning-as-strikes-and-major-engineering-works-cancel-trains",
+   "easy": "many trains were cancelled on sunday, and people were told not to travel if they could avoid it. some rail workers were on strike, some firms were short of staff, and big repairs closed parts of the network.",
+   "medium": "Rail passengers across much of the country were told to avoid travelling on Sunday. Strikes, a shortage of train crew and major engineering work all hit at the same time. The worst problems were on the East Coast Main Line, while the trains that did run were expected to be very busy.",
+   "hard": "Planning a train trip? Check first! On 27 December, National Rail warned that services would be \"significantly disrupted\" by strikes, crew shortages and engineering works. The worst-hit route: Doncaster to Edinburgh. Services at Birmingham New Street resume on 29 December; London Paddington (used by Great Western Railway) has no GWR trains until 4 January - over a week away."
   },
   {
-   "id": "new-zealand-wildfire",
+   "id": "wildlife-extremes",
+   "cat": "UK",
+   "title": "Extreme weather puts UK wildlife under strain",
+   "src": "Morning Star",
+   "url": "https://morningstaronline.co.uk/article/warning-signs-everywhere-say-experts-nature-struggles-under-climate-extremes",
+   "easy": "it was a hard year for wildlife in britain. the summer was the hottest on record, and rivers ran dry. some toads lost their pools, and fish died. butterflies did well, and wetlands made by beavers stayed green.",
+   "medium": "The National Trust says British wildlife has faced another year of extreme weather. Storms brought down trees, then the hottest summer on record dried up rivers and pools. Fish and toads suffered, but some butterflies and birds of prey did well, and wetlands built by beavers stayed lush.",
+   "hard": "What did 2026 do to British wildlife? The National Trust's annual review (published on 27 December) lists storms, wildfires and a 2nd year of drought; it was also the hottest summer on record. There were bright spots - butterflies, owls and beaver-made wetlands. Its director general, Hilary McGrady, was blunt: \"This is our new reality and it demands urgent action.\""
+  },
+  {
+   "id": "us-noreaster",
    "cat": "World",
-   "title": "Wildfire forces Christmas Day evacuation",
+   "title": "Powerful storm heads for the US east coast",
+   "src": "Yahoo News",
+   "url": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-into-bomb-cyclone-with-60-million-americans-on-high-alert-212922324.html",
+   "easy": "a big storm is moving up the east coast of america. it could bring floods, strong winds and deep snow. the ground is already wet, so trees may fall. many people are travelling home, and flights could be delayed.",
+   "medium": "A powerful storm is expected to sweep up the east coast of the United States as people travel home from the holidays. Forecasters warn of floods, strong winds and heavy snow in the mountains. The ground is already soaked from an earlier storm, so more trees could fall.",
+   "hard": "What is a \"bomb cyclone\"? It is a storm whose central pressure drops by at least 24 millibars in 24 hours - and one may be forming off the US east coast. More than 60 million people could be affected on 28 December: gusts of 65 mph near Boston; 1 to 3 inches of rain; and 8 to 14 inches of snow (in the Catskills)."
+  },
+  {
+   "id": "us-chip-law",
+   "cat": "Tech",
+   "title": "Trump will not sign new computer chip law",
    "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
-   "easy": "a big wildfire in new zealand made hundreds of people leave home on christmas day. some houses have been lost. fire crews and helicopters are working hard, but the job could take at least two weeks.",
-   "medium": "Hundreds of people in New Zealand had to leave their homes on Christmas Day because of a wildfire near Christchurch. At least sixteen houses have been destroyed. Crews have made good progress, but they warn that a change in the wind could put more homes at risk.",
-   "hard": "What if you had to leave home on Christmas Day? More than 600 people did: a wildfire was burning in West Melton, New Zealand. It has destroyed at least 16 homes and burned over 2,900 hectares; almost 100 firefighters responded. By Saturday, control lines were \"70 percent secure\" - but crews expect to stay for 2 weeks or more. The cause (so far): unknown."
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "easy": "america will soon have a new law to stop its best computer chips from reaching china. president trump does not like it and will not sign it. it is still expected to become law early in january.",
+   "medium": "President Trump says he will not sign a new law that limits sales of advanced computer chips to China. He believes it will damage relations between the two countries. Congress backed it strongly, so it is expected to become law in January without his signature. China has warned that it will respond.",
+   "hard": "Can a bill become law without the president's signature? Yes - and this one probably will in early January. The House passed it by 331 votes to 0; no senator objected either. It aims to keep advanced AI chips out of China, and raises some fines from $300,000 to $1.2 million (4 times higher). Trump's verdict: \"misguided\"."
   },
   {
-   "id": "korea-nuclear-submarine",
-   "cat": "World",
-   "title": "South Korea starts nuclear submarine plan",
-   "src": "AP via PBS News",
-   "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
-   "easy": "south korea has started work on its first submarine with nuclear power. there is money to make a detailed plan. but it needs special fuel from america, and the two sides have not agreed a deal yet.",
-   "medium": "South Korea says it has begun preparing to build its first nuclear powered submarine. The government has set aside money for a detailed design. One big problem remains, because the fuel must come from the United States and talks about it have been stuck for months.",
-   "hard": "Can you build a submarine without fuel for it? South Korea has begun preparing its first nuclear-powered submarine; President Lee Jae Myung says there is a budget for a detailed design. The catch: its uranium must be \"imported from the United States\", and talks have stalled. Launch is expected in the mid-2030s, with service later that decade - and it would carry conventional (not nuclear) weapons."
-  },
-  {
-   "id": "riemann-ai-proof",
-   "cat": "Science",
-   "title": "AI may have cracked a famous maths puzzle",
-   "src": "The Conversation via ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-   "easy": "a famous maths puzzle may have been solved with help from ai. people have tried to solve it for more than a century. the answer is so long that no human understands it yet, so experts are still checking.",
-   "medium": "A mathematician says he has used AI to prove one of the most famous unsolved ideas in maths, the Riemann hypothesis. Computer checks support the proof, but it is so long that no human understands it yet. Many experts want more than a computer check before they accept it.",
-   "hard": "Is a proof still a proof if nobody understands it? Levent Alpoge, who works at the AI firm Anthropic, says AI helped him prove the Riemann hypothesis: a puzzle from 1859 with a $1 million prize. The proof is over 17 million lines of code; software checks support it - but one mathematician pointed out: \"No human understands it yet\" (so the debate goes on)."
-  },
-  {
-   "id": "most-distant-quasar",
-   "cat": "Science",
-   "title": "Webb confirms the most distant quasar yet",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-   "easy": "a space telescope has helped find a very bright object from long ago. it is powered by a giant black hole. its light left when the universe was young, and it is the most distant one of its kind.",
-   "medium": "Astronomers have confirmed the most distant quasar ever seen. A quasar is a very bright object powered by a giant black hole pulling in matter. Its light set off when the universe was still young, so it could help explain how black holes grew so big so quickly.",
-   "hard": "How did black holes get so big, so fast? Astronomers have found a quasar from just 630 million years after the Big Bang - 40 million years earlier than the old record holder. Its black hole has the mass of about 360 million Suns! The Euclid telescope spotted it first; James Webb (and others) followed up. Its nickname: \"Dun Aonghasa\"."
-  },
-  {
-   "id": "hidden-flower-fossil",
-   "cat": "Science",
-   "title": "Tiny ancient flower found inside a rock",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-   "easy": "scientists have found a tiny flower shape hidden in a rock. it is from the time of the dinosaurs. the rock had been in a collection for over a century, and nobody knew the flower was there.",
-   "medium": "A tiny flower from the age of the dinosaurs has been found by chance inside a museum rock. Scientists were scanning the rock to study a different fossil when they spotted it. The flower itself rotted away long ago, but it left a hollow shape behind.",
-   "hard": "What else is hiding in museum drawers? A scan of a rock collected in Kansas over 130 years ago has revealed a flower about 100 million years old. It is tiny: just 1.5 mm tall, with 3 petals and 6 stamens. The find was luck - the team was studying another fossil; one expert (from Kew) said it looks \"familiar and modern\"."
-  },
-  {
-   "id": "new-york-data-centres",
+   "id": "hynix-memory-chip",
    "cat": "Tech",
-   "title": "New York gets tough on giant data centres",
-   "src": "New York Post via AOL",
-   "url": "https://www.aol.com/articles/hochul-cuts-deal-expand-ny-173713000.html",
-   "easy": "new york has made new rules for giant data centres. these are huge buildings full of computers, and they use a lot of power. a pause on building the biggest ones will now last longer.",
-   "medium": "New York has passed a tough new law on data centres, the huge buildings full of computers that help run AI. A pause on building the largest ones will last six months longer. Big sites must also use more clean energy, but business leaders fear the law could cost jobs.",
-   "hard": "Who should pay for the power that AI uses? A new law in New York says data centres of 20 megawatts or more must get at least 70% of energy from renewables by 2040. A \"first-in-the-nation\" pause on the biggest sites (begun in July) gets 6 more months; business groups fear job losses - but some campaigners say the law is too weak: who is right?"
+   "title": "New memory chip built for AI goes into production",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big",
+   "easy": "a company in south korea has started making a new kind of memory chip. it is very fast, and it uses power better than the last one. it has eight thin layers, and it will help run ai.",
+   "medium": "The South Korean company SK Hynix has begun mass production of a new memory chip for artificial intelligence. It says it is the first in the world to do so. The chip is made by stacking eight layers on top of each other, and it is faster and wastes less power than the last version.",
+   "hard": "How do you make AI computers faster? One answer: better memory. On 27 December, SK Hynix (a South Korean firm) said it had started mass production of \"HBM4E\" - its 7th-generation chip. It stacks 8 layers to hold 32GB; each pin moves over 16 gigabits per second. Power efficiency is more than 20% better than before."
   },
   {
-   "id": "chatgpt-sound-maker",
+   "id": "mistral-breach",
    "cat": "Tech",
-   "title": "ChatGPT can now make sound effects",
-   "src": "Android Headlines",
-   "url": "https://androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html",
-   "easy": "chatgpt can now make sounds. you type what you want to hear, and it makes a new clip. it can do music with no singing, but it will not copy a real voice. only people who pay can use it.",
-   "medium": "ChatGPT can now turn a written description into sound. It can make effects, background noise, speech and music without singing. It will not copy a real person's voice, and each clip has a hidden mark to show it was made by AI. For now, only paying users can try it.",
-   "hard": "Need the sound of rain on a tin roof? ChatGPT can now make it from a written prompt. It offers effects, speech and instrumental music; it won't clone voices. Every clip carries a hidden \"SynthID\" watermark, and OpenAI says 98.7% of rule-breaking prompts were blocked in tests. The catch: it is for paid plans only - free users (sorry!) miss out."
+   "title": "AI firm Mistral reveals a security breach",
+   "src": "Trending Topics",
+   "url": "https://www.trendingtopics.eu/mistral-cyberattack-vibe-sandbox-users/",
+   "easy": "a french ai company says someone broke into part of its system in november. it only told the affected users on christmas eve. they should change any passwords that they stored there. nobody knows who did it.",
+   "medium": "The French company Mistral has confirmed that an intruder got into some of the online workspaces used by its AI coding tool. It happened in early November, but users were only warned on Christmas Eve. They have been advised to change passwords and check their accounts for anything unusual.",
+   "hard": "Why did it take about 50 days? Mistral (a French AI firm) says an intruder reached \"a limited number\" of customer workspaces in early November; users were told on 24 December. What might have been exposed: code, files, chats and passwords. There is no proof that data was taken - but users should replace any passwords or keys stored there."
   },
   {
-   "id": "city-beat-newcastle",
-   "cat": "Sport",
-   "title": "Man City win at Newcastle to chase Arsenal",
-   "src": "Manchester City",
-   "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
-   "easy": "manchester city won at newcastle on boxing day. haaland scored first, then newcastle got one back. doku soon put city in front again, and they held on. city are second, just behind arsenal.",
-   "medium": "Manchester City beat Newcastle on Boxing Day to stay close to Arsenal at the top of the Premier League. Erling Haaland scored first, before Jacob Murphy made it level. Jeremy Doku put City back in front just before half time, and they held on to win.",
-   "hard": "Can anyone catch Arsenal? Manchester City won 2-1 at Newcastle on Boxing Day: Erling Haaland scored after 17 minutes, Jacob Murphy levelled on 41, and Jeremy Doku hit the winner on 44. City now have 34 points from 17 games; Arsenal have 37, and Brighton (in third) have 33. City's manager, Maresca, called it \"a massive win\" - next up is Everton on 29 December."
+   "id": "greenland-whales",
+   "cat": "Science",
+   "title": "Thousands of whales flock to East Greenland",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "easy": "thousands of whales now spend the summer near east greenland. the sea there is warmer and has less ice than before. small fish have moved in, and the whales follow them. this could be bad news for narwhals.",
+   "medium": "Thousands of whales are now feeding off East Greenland in summer, in waters where some were once rarely seen. Scientists say the sea has warmed and the ice has shrunk, so small fish have moved in and the whales have followed. Narwhals, which depend on ice, may be pushed out.",
+   "hard": "Why are whales crowding into East Greenland? The sea there has warmed by about 2 degrees C since the 1990s; ice has retreated, and small fish called capelin have arrived. The estimate for summer 2024: 4,000 humpback, 6,000 fin and 6,000 minke whales (about 16,000 in total). Researchers call it a \"major ecological regime shift\" - a big, lasting change."
   },
   {
-   "id": "boxing-day-test-rain",
+   "id": "mummy-sales-risk",
+   "cat": "Science",
+   "title": "Mummies sold online could be a health risk",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+   "easy": "some people buy and sell parts of mummies online. scientists say this could make people ill. old remains can carry mould and poison, and sellers rarely explain how to handle them. the team wants clearer rules.",
+   "medium": "Mummified remains are being sold online, and scientists say they could make people ill. A team led by the University of Staffordshire found signs of mould on some items, while others may contain toxic metals. Sellers rarely gave safety advice, so the researchers want clearer rules for websites and delivery firms.",
+   "hard": "Is the \"mummy's curse\" real? Not quite - but the health risks might be. Researchers studied 128 online posts and listings for mummified remains; some showed visible fungus. Other possible dangers: arsenic, mercury and lead (once used in embalming). The study, led by Dr Kirsty Squires and published in 2026, says buyers, couriers and customs staff could all be exposed."
+  },
+  {
+   "id": "palace-arsenal-draw",
    "cat": "Sport",
-   "title": "Rain spoils day one of the Boxing Day Test",
+   "title": "Palace hold leaders Arsenal to a draw",
+   "src": "Arseblog News",
+   "url": "https://arseblog.news/2026/12/report-crystal-palace-1-1-arsenal-inc-goals-2/",
+   "easy": "arsenal could only draw at crystal palace on sunday. they had more of the ball and scored first, but palace hit back with a header soon after. arsenal are still top of the league, but their lead is smaller.",
+   "medium": "Arsenal dropped points in the title race after a draw at Crystal Palace. Kai Havertz put the visitors ahead with a volley in the second half, but Axel Disasi headed in a free kick a few minutes later. Arsenal are still top of the Premier League, although their lead has been cut.",
+   "hard": "How did Arsenal fail to win this one? They had 66% of the ball, 9 corners and 7 shots on target; Crystal Palace had just 1. Kai Havertz scored in about the 70th minute - a \"VAR\" check let the goal stand. Then came the reply: Axel Disasi's header, some 9 minutes later. Final score: 1-1 (Arsenal now lead by 4 points)."
+  },
+  {
+   "id": "boxing-day-test-day-two",
+   "cat": "Sport",
+   "title": "Ravindra stars as Boxing Day Test heats up",
    "src": "ABC News Australia",
-   "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-   "easy": "rain spoiled the first day of a big cricket match in melbourne. australia are playing new zealand. the players kept going on and off the field, and australia lost three wickets in the short time they had.",
-   "medium": "Rain spoiled the first day of the Boxing Day Test between Australia and New Zealand in Melbourne. The players were on and off the field all day. Australia lost two early wickets, then Travis Head batted well before he was out just short of fifty.",
-   "hard": "Are there 3 sadder words in cricket than \"rain stopped play\"? Only 29 overs were bowled on day 1 of the Boxing Day Test in Melbourne; Australia reached 81 for 3 against New Zealand. Travis Head made 48 (so close) before Kyle Jamieson got him out - and that was a big moment: it was Jamieson's 100th Test wicket."
+   "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+   "easy": "new zealand had a good second day in the big cricket match in melbourne. they bowled australia out before lunch. then they lost three wickets, so both teams still have a chance. a very hot day comes next.",
+   "medium": "The Boxing Day Test is finely balanced after two days in Melbourne. New Zealand bowled Australia out before lunch, with Rachin Ravindra taking four wickets for very few runs. Australia then hit back with three wickets of their own, helped by some brilliant catching from Alex Carey.",
+   "hard": "Who is on top at the MCG? It is hard to say! Australia were all out for 228 on 27 December; Rachin Ravindra took 4 wickets for 14 runs (his best figures), while Pat Cummins made 58. New Zealand closed on 109 for 3 - still 119 behind. One name kept appearing: \"caught Carey\", which happened 3 times."
   }
  ]
 }

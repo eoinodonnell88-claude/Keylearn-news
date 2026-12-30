@@ -1,126 +1,126 @@
 {
- "date": "2026-12-29",
- "top": "us-strike-cuba",
+ "date": "2026-12-30",
+ "top": "new-year-truce",
  "stories": [
   {
-   "id": "us-strike-cuba",
+   "id": "new-year-truce",
    "cat": "World",
-   "title": "US jets strike a military site in Havana",
-   "src": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-   "easy": "the united states has attacked a military site in cuba. it says drones were being built there, but cuba says that is false. cuba has cut its ties with america and wants the united nations to meet.",
-   "medium": "American jets have struck a military site and a shipyard in Havana. President Trump said Cuba was building drones that could threaten the United States, but he gave no evidence. Cuba denied the claim, cut diplomatic ties with Washington and asked the United Nations to hold emergency meetings.",
-   "hard": "Why did the US strike Cuba? On 28 December, F-35 jets hit a military site in Havana; President Trump called Cuba a \"direct threat\" but gave no evidence. Cuba's reply: the claim is \"slanderous and false\". One person was hurt, Cuba says. It is the most direct US attack on the island since 1961 (the failed Bay of Pigs invasion) - over 60 years ago."
-  },
-  {
-   "id": "new-year-snow",
-   "cat": "UK",
-   "title": "Snow possible as the UK turns colder",
+   "title": "Ukraine and Russia set for New Year truce",
    "src": "Yahoo News UK",
-   "url": "https://uk.news.yahoo.com/met-office-forecast-wintry-showers-160226321.html",
-   "easy": "the year will end with cold weather across the country. snow could fall in the north and in south wales, mostly on high ground. it will be windy too, so wrap up warm if you go out.",
-   "medium": "Forecasters say the year will end on a cold note across the country. The wind is turning to the north, bringing chilly air in time for New Year's Eve. Snow could fall in northern areas and southern Wales, mainly over high ground, after a fairly mild Christmas Day.",
-   "hard": "Will it snow on New Year's Eve? Possibly - the Met Office says northern areas and southern Wales have the best chance (mainly on high ground). Wednesday's top temperatures: about 4C in the north; 6C in the south. Forecaster Greg Dewhurst said there is \"a colder feel to end the year\". Boxing Day was wet instead: 52.9mm of rain fell at Force Crag, Cumbria."
+   "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-034333372.html",
+   "easy": "russia and ukraine are due to stop fighting for two days over the new year. america helped to arrange the pause. the two sides also plan to swap many prisoners, so hundreds of people could soon be home.",
+   "medium": "A two day pause in the war between Russia and Ukraine is due to begin tonight. The United States helped to arrange it, along with a large swap of prisoners. Hours before the truce, Russia launched an air attack on Kyiv, although no casualties were immediately reported.",
+   "hard": "Will the truce hold? A 48-hour pause in the war is due to start at 12:01am Moscow time on 31 December (9:01pm tonight in the UK). President Trump expects both sides to \"fully honor\" it. Also planned: a swap of 1,400 prisoners - 700 from each side. Yet Kyiv was attacked early on Wednesday; no casualties were immediately reported."
   },
   {
-   "id": "vodafone-attack",
-   "cat": "UK",
-   "title": "Vodafone customers caught in cyber attack",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2027-12-27/vodafone-says-some-customer-information-accessed-in-cyber-attack",
-   "easy": "hackers have broken into part of a big phone company. they saw some facts about some of its customers. the firm shut down the systems that were hit and sent emails to the people affected. calls still work as normal.",
-   "medium": "Vodafone says hackers got into part of its computer systems just before Christmas and saw limited information about some customers. The company took the affected systems offline and emailed the people involved. It says phone services were not harmed and that it has seen no more suspicious activity.",
-   "hard": "What did the hackers see? Vodafone says only \"limited information\" about some customers was accessed. The timeline: a break-in was spotted on 22 December; customers were emailed on 27 December - 5 days later. Phone services were not affected (the firm says), and regulators have been told. Other UK names hit recently include Sainsbury's, Asos and New Look; is your password strong enough?"
-  },
-  {
-   "id": "artemis-rollout",
-   "cat": "Science",
-   "title": "Artemis moon rocket heads to the launch pad",
-   "src": "The Spokesman-Review",
-   "url": "https://www.spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes/",
-   "easy": "a giant rocket has begun a slow trip to its launch pad in florida. engineers will fill it with fuel to check for leaks. next year it should carry a crew into space to practise for a moon landing.",
-   "medium": "NASA has started moving its giant Artemis rocket to the launch pad in Florida. Engineers will fill it with very cold fuel to check that new parts do not leak. The crew will not go to the Moon on this flight, but will practise docking with lunar landers near Earth.",
-   "hard": "How fast does a moon rocket travel? On the ground, under 1 mph! On 28 December, NASA began rolling part of its Artemis III rocket (212 feet tall) to the pad: a 4.2-mile trip that can take 12 hours. Next comes a leak test with 733,000 gallons of fuel; launch is planned for 2027. A Moon landing - Artemis IV - is due in 2028."
-  },
-  {
-   "id": "denisovan-bone",
-   "cat": "Science",
-   "title": "Cave bones shed light on lost human relatives",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-   "easy": "scientists have found bones from a lost group of ancient humans in a cave in china. one is part of a lower arm, never found before. it looks a bit like ours and a bit like a neanderthal one.",
-   "medium": "Five fossils from a cave in southwest China belong to the Denisovans, a mysterious group of ancient humans. One is the first forearm bone ever confirmed from the group. It shares some features with Neanderthals and others with modern people, giving scientists a rare clue about how Denisovans were built.",
-   "hard": "Who were the Denisovans? They were ancient relatives of ours - known from very few bones. Now 5 more fossils have been identified at Bianfu Cave (in Yunnan, China): 2 skull pieces, 2 teeth and a forearm bone. Finding them was hard work; the site held over 60,000 bone fragments. The forearm bone is 134,000 to 148,000 years old and is the \"first confirmed\" one."
-  },
-  {
-   "id": "playstation-ai",
-   "cat": "Tech",
-   "title": "PlayStation can use player data to train AI",
-   "src": "Kotaku",
-   "url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
-   "easy": "the company behind playstation has changed its privacy rules. it can now use facts about players to train computer programs that learn. some players are not happy, because it is not clear how they can say no.",
-   "medium": "Sony has been emailing PlayStation players about a change to its privacy rules. The new wording lets the company use account data to develop and train artificial intelligence. Some players are unhappy because there seems to be no simple way to refuse, and others have asked whether the change fits European law.",
-   "hard": "Have you read PlayStation's privacy policy? Players began reporting emails about it on 26 December, but the change took effect on 29 September - almost 3 months earlier. The key line: Sony may use data for \"developing and training artificial intelligence\". Can you opt out? It is unclear; the UK version mentions a right to \"restrict\" data use (in some circumstances only)."
-  },
-  {
-   "id": "greaves-darts",
-   "cat": "Sport",
-   "title": "Beau Greaves makes darts history",
-   "src": "The Irish Times",
-   "url": "https://www.irishtimes.com/sport/2026/12/28/beau-greaves-makes-history-as-first-woman-to-reach-pdc-world-championship-last-16/",
-   "easy": "beau greaves has made history at the world darts championship. she is the first woman to reach the last sixteen. she was behind in her match, but she won three sets in a row to beat jack drayton.",
-   "medium": "Beau Greaves has become the first woman to reach the last sixteen of the World Darts Championship. She was behind against Jack Drayton in London, but won three sets in a row to take the match. Next she plays Rob Cross, a former champion who calls her the best women's player he has seen.",
-   "hard": "Can anyone stop Beau Greaves? On 27 December she beat Jack Drayton 4-2 at Alexandra Palace, after trailing 2-1; no woman had ever reached the last 16 before. Her reaction: \"I'm speechless.\" She has earned 60,000 pounds so far. Next up is Rob Cross (the 2018 champion) on 29 December - and the winner could face Luke Littler on New Year's Day."
-  },
-  {
-   "id": "istanbul-collapse",
+   "id": "un-cuba-debate",
    "cat": "World",
-   "title": "Tower block falls onto Istanbul highway",
-   "src": "Africanews",
-   "url": "https://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/",
-   "easy": "a tall building in istanbul tipped over while it was being knocked down. it landed on a busy road and damaged several cars. luckily, nobody was reported hurt. officials now want to know what went wrong.",
-   "medium": "A tall building in Istanbul tipped over and fell onto a busy highway while workers were knocking it down. Several vehicles were damaged and rubble covered the road, but nobody was reported hurt. A private company was running the demolition, and officials have begun two investigations into what went wrong.",
-   "hard": "How does a \"controlled\" demolition go wrong? At about 2pm on 28 December, an 11-storey building in Istanbul tilted and crashed onto the E-5 highway. Several vehicles were damaged; amazingly, no injuries were reported. The debris hit three places: the northbound carriageway, a service road and an overpass. There are now 2 investigations (one by the governor's office; one by prosecutors)."
+   "title": "Countries clash at the UN over Cuba strike",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+   "easy": "world leaders sent their speakers to an urgent meeting about cuba. many of them said the american attack was wrong. america said it had to act to stay safe. britain said it had not seen proof.",
+   "medium": "The United Nations Security Council has held an emergency meeting about the American strike on Cuba. The head of the United Nations said the attack broke international law. The United States defended its action, but Britain said it had not seen the evidence and could not support the strike.",
+   "hard": "Was the US strike on Cuba legal? On 29 December, the UN Security Council held an emergency meeting - 1 day after the attack. UN chief Antonio Guterres called it a \"violation of international law\"; China, Russia and France agreed. The US reply: it \"does not have to wait to be attacked\". Britain (a close US ally) said it \"cannot support\" the strike."
   },
   {
-   "id": "silk-manuscript",
-   "cat": "World",
-   "title": "Ancient silk book returns to China",
-   "src": "Dawn",
-   "url": "https://www.dawn.com/news/2054261/us-returns-2300-year-old-silk-manuscript-volume-to-china",
-   "easy": "a very old text on silk has gone home to china. robbers took it from a grave long ago, and it was later carried to america. now all three parts are back, and they are kept in a museum.",
-   "medium": "An ancient text written on silk has returned to China after eighty years in the United States. Grave robbers stole it from a tomb in the city of Changsha during the Second World War. An American foundation gave back the last of its three volumes, which is now in a museum in Hunan.",
-   "hard": "What is 2,300 years old and made of silk? The Zidanku manuscript: the earliest Chinese silk text ever found. Grave robbers took it in 1942; by 1946 it was in the US. Volume I (over 900 characters, plus paintings) was handed back in November - it is the \"best-preserved\" of the 3. The other two volumes went home in May 2025."
-  },
-  {
-   "id": "runner-heart",
+   "id": "north-east-forest",
    "cat": "UK",
-   "title": "Runner with heart condition goes the distance",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2027-12-27/runner-with-heart-condition-completes-equivalent-of-marathon-a-week-in-2026",
-   "easy": "a father from edinburgh has run the length of a marathon every week this year. he has a heart condition and will need surgery. his runs have raised money for a heart charity, and his own father is very proud.",
-   "medium": "A man with a heart condition has run the distance of a marathon every week this year. Graham Turnbull from Edinburgh is raising money for the British Heart Foundation. He is due to have surgery next year, and says he is training for it as if it were a big match.",
-   "hard": "Could you run 26.2 miles every week for a year? Graham Turnbull (37, from Edinburgh) has done it - with a heart condition. He started on 1 January 2026 and plans to finish on 31 December; so far he has raised over 2,200 pounds for charity. Surgery is expected in 2027. His view: it is \"something to train for, like a big match\"."
+   "title": "North East to get a huge new national forest",
+   "src": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/government-confirms-75m-for-new-national-forest-in-north-east",
+   "easy": "a huge new forest is coming to the north east of england. it will bring trees and green space closer to people in towns and cities. the first tree should go in the ground next november.",
+   "medium": "The North East of England will be home to a new national forest. It will stretch across Durham, Newcastle, Gateshead and Sunderland, bringing trees to places that lack green space. The project will be launched in May, and the first tree should be planted in November.",
+   "hard": "How big is 600 square miles? That is the area a new national forest could cover in North East England; the government is giving up to 7.5 million pounds. Why there? About 70% of the region's 1.8 million residents live in areas with below-average tree cover. Key dates: a launch in May 2027, then the first tree (of \"millions\") in November 2027."
   },
   {
-   "id": "airlander-firm",
+   "id": "emergency-winter",
+   "cat": "UK",
+   "title": "Emergency doctors warn of a tough winter",
+   "src": "Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/es-face-perfect-storm-winter-000100953.html",
+   "easy": "a top doctor says hospitals are under great strain this winter. there are fewer beds than last year, and some jobs have not been filled. the health service says it now has more doctors than it did last winter.",
+   "medium": "A leading emergency doctor has warned that hospitals in England have no room to cope with extra demand this winter. Ian Higginson says there are fewer beds than last year and too few staff. The health service says demand is at record levels, but that thousands more doctors are now working.",
+   "hard": "Can hospitals cope this winter? Dr Ian Higginson, a leading emergency doctor, says they face \"a perfect storm\". One problem: NHS England began winter with 1,000 fewer beds than last year. The government has offered 30 million pounds to help patients leave sooner; he calls that \"too little, too late\". The NHS says it has almost 5,000 more doctors (compared with last winter)."
+  },
+  {
+   "id": "earth-glint",
+   "cat": "Science",
+   "title": "Ocean sparkle could help find living worlds",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/a-glimmer-of-light-from-earth-could-help-nasa-find-another-habitable-world/",
+   "easy": "scientists looked back at earth from far away in space. they saw sunlight shining off the sea. if they ever see the same sparkle on a distant planet, it could be a sign that the planet has oceans too.",
+   "medium": "NASA scientists have tested a new way to search for planets that could support life. They used a spacecraft to study Earth as if it were a distant world, and spotted sunlight shining off the oceans. The same sparkle on another planet could be a clue that it has seas.",
+   "hard": "What does Earth look like from 10 million miles away? NASA's OSIRIS-APEX spacecraft found out: it saw only a thin crescent, yet it still detected \"ocean glint\" (sunlight bouncing off the sea). Scientist Amy Simon was \"pleasantly surprised\" by the clear signal. The study came out on 16 December 2026; more tests are planned for 2027 and 2029 - all to help find habitable planets."
+  },
+  {
+   "id": "arizona-jaguar",
+   "cat": "Science",
+   "title": "Wild jaguar spotted in Arizona",
+   "src": "ABC News",
+   "url": "https://abcnews.com/US/wireStory/jaguar-spotted-arizona-raising-hope-species-us-139247988",
+   "easy": "a hidden camera has taken a photo of a wild jaguar in arizona. the big cat came from mexico. people once thought these cats were almost gone from america, so experts are full of hope.",
+   "medium": "A wild jaguar from Mexico has been photographed by a hidden camera in southern Arizona. Hunting and the loss of habitat almost wiped out these big cats in the United States. Experts are hopeful, but they say females must also arrive before jaguars can settle there for good.",
+   "hard": "Who is Seis? He is a young male jaguar, caught on camera in Arizona on 21 December. His name means \"six\" in Spanish; he is the 6th jaguar confirmed in the area in 15 years (and the 3rd in under 18 months). At first, experts mixed him up with another cat - Cinco! Over 100 cameras watch the area, helped by about 50 volunteers."
+  },
+  {
+   "id": "glow-materials",
+   "cat": "Science",
+   "title": "A cleaner way to glow in the dark",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/scientists-just-found-a-clever-new-way-to-make-things-glow-in-the-dark/",
+   "easy": "scientists in japan are working on better ways to make things glow in the dark. most glowing signs use rare metals, which cost a lot and can harm nature when they are mined. the new type does not need them.",
+   "medium": "Many safety signs glow in the dark thanks to rare metals, which are expensive and can harm nature when they are mined. Scientists in Japan have now worked out how to design better glowing materials without them. The materials could one day be used in exit signs and security markings.",
+   "hard": "How do exit signs glow without power? Most use rare earth elements: mining them harms nature. A team in Okinawa, Japan, made its first organic (carbon-based) version in 2017; by 2021 it was 10 times better. Now a new study sets out design rules. The challenge, says Ryota Kabe, is to \"store the absorbed energy\" - and still shine brightly."
+  },
+  {
+   "id": "xpeng-robots",
    "cat": "Tech",
-   "title": "Giant airship maker runs out of money",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/anglia/2026-12-27/company-behind-worlds-largest-hybrid-aircraft-goes-into-administration",
-   "easy": "the company behind a giant airship has run out of money. it built one and flew it, but it could not raise enough to finish the job. experts will now see if the airship can still have a future.",
-   "medium": "The company behind the world's largest hybrid aircraft has gone into administration. Hybrid Air Vehicles, based in Bedford, built and flew a full size version of its giant Airlander. However, it could not find the money needed to get the aircraft approved and into production. Its future is now uncertain.",
-   "hard": "What next for the Airlander 10? Its maker, Hybrid Air Vehicles (of Bedford), went into administration on 23 December; it could not raise enough money to start production. It had a bumpy past: it crash-landed on its 2nd flight in August 2016, and repairs cost about 7 million pounds - yet it flew again 8 months later. The firm's dream was to \"Rethink the Skies\"."
+   "title": "Carmaker bets on humanoid robots",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "easy": "a chinese car company plans to build lots of robots shaped like people. they could greet visitors and help shoppers. the boss thinks the robots may soon make more money than the cars do.",
+   "medium": "The Chinese carmaker XPeng plans to start building large numbers of humanoid robots in January. Its boss believes they could earn more profit than cars within four years. The first robots will go to businesses such as shops, pharmacies and museums, where they could greet visitors and answer questions.",
+   "hard": "Would you ask a robot for help? Chinese carmaker XPeng will start mass-producing its IRON robot in January 2027. Boss He Xiaopeng says robots could make more profit than cars in 3 to 4 years; about 75% of the car technology can be reused. The goal: 30 to 40 languages. Robots are its \"third growth driver\" (after cars and overseas sales) - but tricky to build."
   },
   {
-   "id": "centurion-test",
+   "id": "crypto-theft",
+   "cat": "Tech",
+   "title": "North Korea blamed for record crypto theft",
+   "src": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/politics/2026/12/29/north-korea-stole-record-93-trillion-won-in-crypto-this",
+   "easy": "south korea says hackers from the north stole a record amount of digital money this year. some of them copied the faces of real people on video calls. experts warn that smart computer programs could make such attacks worse.",
+   "medium": "South Korea's spy agency says North Korea stole a record amount of digital money from foreign companies this year. Some hackers recorded people's faces on video calls, then pretended to be them to trick their friends. The agency warns that artificial intelligence could make attacks harder to stop next year.",
+   "hard": "Can you trust a face on a video call? South Korea's spy agency says North Korea stole 9.3 trillion won in digital money in 2026 - a record. One trick (\"face stealer\"): hackers recorded victims, then posed as them. The FBI says that scheme alone took over 400 million dollars - from about 1,400 people."
+  },
+  {
+   "id": "pope-puppy",
+   "cat": "World",
+   "title": "Fluffy puppy Max joins the Pope's household",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max/",
+   "easy": "a fluffy white puppy named max has moved in with the pope. he was a gift from someone whose name is secret. the staff look after him, and he has already been seen riding in the car with the pope.",
+   "medium": "A fluffy white chow chow puppy called Max has joined the household of Pope Leo. He was a gift from a secret giver, and the staff take care of him. The Vatican says he is not the Pope's own pet, but he has already travelled in the papal motorcade.",
+   "hard": "Who is the Vatican's newest resident? Meet Max: a white chow chow puppy, born on 19 June. The Vatican confirmed on 29 December 2026 that he was a gift (the giver is anonymous). Is he the Pope's pet? Not officially - staff look after him, to create \"a sense of family\". His \"lion-like mane\" suits the name Leo; the Pope also has a white horse, Proton."
+  },
+  {
+   "id": "centurion-defeat",
    "cat": "Sport",
-   "title": "England face a record chase at Centurion",
-   "src": "cricket.com.au",
-   "url": "https://www.cricket.com.au/news/4628823/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-day-three-bedingham-bavuma-jansen",
-   "easy": "england are in trouble in the second test in south africa. david bedingham scored a huge number of runs for the home side. england must now make history with the bat if they want to win the match.",
-   "medium": "South Africa are in control of the second Test against England at Centurion. David Bedingham made the highest Test score of his career, and Temba Bavuma batted on through an injury to help him. England will need the biggest successful run chase in their history to win the match.",
-   "hard": "Can England pull off a record chase? After day 3 at Centurion, South Africa were 405 for 9 - a lead of 385. The star was David Bedingham: he made 182, his best Test score, and added 167 with Temba Bavuma (who made 56 while injured). England's highest successful chase is 378, against India; the best at this ground is just 249, in 2000."
+   "title": "South Africa beat England to level the series",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series",
+   "easy": "england have lost the second test in south africa. they needed a huge score to win, but their best batters were soon out. each team has now won one match, so the last game will decide who wins.",
+   "medium": "South Africa have beaten England in the second Test at Centurion to level the series. England lost early wickets and never recovered, although Gus Atkinson and Jofra Archer fought hard near the end. The deciding match begins in Cape Town on Sunday, with everything still to play for.",
+   "hard": "What went wrong for England? Chasing 409 at Centurion, they were all out for 217 on 29 December; South Africa won by 191 runs. At lunch it was already 81-5. Kagiso Rabada and Anrich Nortje took 4 wickets each (both for 59 runs), while Gus Atkinson hit 48 off 45 balls. The series is now 1-1 - the decider starts in Cape Town on Sunday."
+  },
+  {
+   "id": "greaves-out",
+   "cat": "Sport",
+   "title": "Beau Greaves bows out of World Darts",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
+   "easy": "beau greaves is out of the world darts championship. she made a slow start and could not catch rob cross. she still made history, as no woman had ever gone so far. cross will now play luke littler.",
+   "medium": "Beau Greaves has been knocked out of the World Darts Championship by Rob Cross. She started slowly, then won two sets, but it was not enough. She was the first woman to reach the fourth round. Cross will now face Luke Littler in the quarter finals on New Year's Day.",
+   "hard": "How do you stop a history-maker? Rob Cross won the first 10 legs against Beau Greaves, then held on to win 4-2; his average was 103.48. Greaves (the first woman to reach round 4) said: \"It took me too long to get into it\". Next for Cross is Luke Littler, who beat Cor Dekker 4-1 - his 17th win in a row at Alexandra Palace."
   }
  ]
 }

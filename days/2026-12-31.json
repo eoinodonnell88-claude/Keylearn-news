@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-31",
+ "top": "new-year-truce-begins",
+ "stories": [
+  {
+   "id": "new-year-truce-begins",
+   "cat": "World",
+   "title": "New Year truce begins in Ukraine",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+   "easy": "a new year truce between russia and ukraine has begun. it should last for two days. before it started, both sides sent hundreds of prisoners home. more swaps are planned, and many families are waiting.",
+   "medium": "A two day truce between Russia and Ukraine began on Wednesday night. The United States helped to arrange it, and it covers all types of weapons. Hundreds of prisoners were swapped beforehand, but both countries accused each other of deadly attacks in the hours before the fighting was due to stop.",
+   "hard": "Can the guns stay silent? A 48-hour truce between Russia and Ukraine began at 21:01 GMT on 30 December; it runs until the same time on 1 January. It covers \"all types of weapons\" - on land and in the Black Sea. Also under way: a swap of 1,400 prisoners (spread over two days), with another exchange agreed for January."
+  },
+  {
+   "id": "new-year-honours",
+   "cat": "UK",
+   "title": "Wallace and Gromit creator is knighted",
+   "src": "The Guardian via AOL",
+   "url": "https://www.aol.co.uk/articles/nick-park-sarah-storey-lando-223032000.html",
+   "easy": "the man who created wallace and gromit is now a knight. nick park is on the new year honours list, along with racing driver lando norris. the oldest person on the list is over one hundred.",
+   "medium": "Nick Park, who created Wallace and Gromit, has been given a knighthood in the New Year Honours. Racing driver Lando Norris and comedian Sarah Millican are also on the list. More than a thousand people were recognised, including many who have spent years helping others in their communities.",
+   "hard": "Who made the New Year Honours list? There are 1,171 names: among them, Wallace and Gromit creator Nick Park (now a knight) and Formula One driver Lando Norris, who becomes an MBE. Park called it \"totally unexpected\". The oldest is Marianne Philipps, 102, honoured for Holocaust education; the youngest is Caitlyn Beardsmore - she is just 20."
+  },
+  {
+   "id": "storm-eric",
+   "cat": "UK",
+   "title": "Storm Eric to bring a wintry New Year",
+   "src": "ITV News",
+   "url": "https://itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued",
+   "easy": "it will be a cold night for new year parties in the uk. most places should be dry at midnight. then a storm called eric will bring wind, rain and some snow on the first day of the year.",
+   "medium": "Anyone heading out for New Year's Eve will need a warm coat. Most of the UK should be dry around midnight, but it will be cold and windy. Storm Eric then arrives on New Year's Day, bringing heavy rain, strong gusts and some snow on higher ground.",
+   "hard": "Going out tonight? Wrap up: highs of just 4 to 5C are expected in some places, with frost and ice after dark. Snow and ice warnings cover northern England and Scotland this morning (31 December); on 1 January, snow and wind warnings cover southern England and Wales. The cause - Storm Eric - is a \"multi-winter hazard event\", says the Met Office."
+  },
+  {
+   "id": "sydney-fireworks",
+   "cat": "World",
+   "title": "Sydney gets ready for a giant firework show",
+   "src": "The National Tribune",
+   "url": "https://www.nationaltribune.com.au/ready-set-sydney-prepares-for-2027",
+   "easy": "sydney is ready to welcome the new year with a huge firework show. the famous bridge will light up at midnight, and fireworks will also fly from boats and rooftops. it took over a year to plan.",
+   "medium": "Sydney is preparing to welcome the new year with a giant firework display. The show took more than fifteen months to plan. Fireworks will launch from the Harbour Bridge, the Opera House, barges and city rooftops, while an orchestra provides the soundtrack for the midnight display.",
+   "hard": "How do you build a midnight show? In Sydney, it takes 15 months of planning, over 30 km of cable and more than 9 tonnes of fireworks! Crews will launch from 270 positions on the Harbour Bridge (more than ever before); 8 barges and 6 rooftops join in too. In total: over 40,000 effects - and a \"double waterfall\" on the bridge."
+  },
+  {
+   "id": "google-code-theft",
+   "cat": "Tech",
+   "title": "Hacker steals code for Google AI models",
+   "src": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "easy": "a hacker has stolen computer code from google. the code was for two of its ai models. google says it has now blocked the attacker, and it has found no sign that customer data was taken.",
+   "medium": "Google says a hacker stole code for two of its Gemini AI models over Christmas. The attacker used a weakness linked to an employee's login details to enter a testing system. Google has blocked the intruder, and it says there is no sign that customer data was accessed.",
+   "hard": "How safe are the world's top AI models? Google says an attacker broke into a testing system on 24 and 25 December, stealing code for two Gemini 4 models: Hydrogen and Carbon. The hacker used a flaw \"involving an employee credential\" - in other words, login details. Google found no sign of customer data being accessed; police are now involved (the thief is unknown)."
+  },
+  {
+   "id": "maths-ai-proof",
+   "cat": "Tech",
+   "title": "Mystery author posts huge AI maths proof",
+   "src": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+   "easy": "a mystery writer has shared a giant maths proof online. it was reportedly made with help from ai. if it is right, it could solve part of a very old puzzle. experts are still checking it.",
+   "medium": "An unknown author has posted a huge maths proof online, reportedly made with the help of AI. It claims to settle a major part of the Langlands program, a set of ideas that has challenged experts since the sixties. Mathematicians are still checking whether it really works.",
+   "hard": "Has AI cracked one of the hardest problems in maths? An anonymous author has posted over 18 million lines of code, claiming to prove a major part of the Langlands program (ideas first set out in a 1967 letter). Is it right? Nobody is sure yet: 5 of 8 computer checks had passed by 29 December; what the proof really shows is \"a separate question\"."
+  },
+  {
+   "id": "claude-scanner",
+   "cat": "Tech",
+   "title": "Claude app drops hidden device scanner",
+   "src": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "easy": "the company behind the claude ai app has removed a hidden tool. it collected facts about the computers people were using. the firm said it was a test to catch fake accounts, but many users were upset.",
+   "medium": "Anthropic, the company behind the AI app Claude, has removed a hidden tool after a privacy backlash. A developer found that the desktop app was collecting details about users' computers. The company said it was a test to catch account farms, and that it did not read people's chats.",
+   "hard": "What was the Claude app checking? A developer found a hidden tool, called \"Umber Finch\", that could report 136 details about a computer (such as hardware, usernames and IP addresses). Anthropic, which makes Claude, says it was a test to \"catch account farms\" - not to read chats. It has now been switched off; version 20.3155.2 of the app no longer includes it."
+  },
+  {
+   "id": "velociraptor-species",
+   "cat": "Science",
+   "title": "Velociraptor may really be four species",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "easy": "scientists have taken a new look at velociraptor fossils. they thought the bones all came from one kind of dinosaur. now they say there were four, and one of them has a name that means feather thief.",
+   "medium": "Velociraptor may have been hiding a secret. Scientists studied fossils that were all thought to belong to one species, and they now believe there were actually four. The team used a new method that looks at features which stay the same as an animal grows. Most of the fossils came from Mongolia.",
+   "hard": "One dinosaur, or four? Fossils once labelled Velociraptor mongoliensis really belong to 4 species, a study published on 7 December says: the original, plus 3 new ones. One is named Pterolestes (meaning \"feather thief\" or \"wing thief\"). Most of the bones came from the Gobi Desert in the 1990s; the famous \"Fighting Dinosaurs\" fossil - a Velociraptor battling a Protoceratops - keeps its old name."
+  },
+  {
+   "id": "resolutions-work",
+   "cat": "Science",
+   "title": "New Year's resolutions can really work",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "easy": "do you want to start a new habit this year. good news, more than half of people in a study kept their goals going. it helps to start something new, and one bad day does not mean you have failed.",
+   "medium": "New Year's resolutions may work better than people think. Researchers in Sweden followed hundreds of people for a year, and more than half were still keeping their goals in December. Those who wanted to start something new did better than those who were trying to stop an old habit.",
+   "hard": "Do resolutions really fail by February? Not according to researchers in Stockholm: 81% of people were on track at the end of January, and 59.4% still were in December. Starting something new worked for 61%; stopping an old habit worked for 56%. The top goal was exercise (32%). Resolutions have an \"undeservedly bad reputation\" - so why not try one?"
+  },
+  {
+   "id": "pristine-galaxy",
+   "cat": "Science",
+   "title": "Galaxy found with almost no metal",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/",
+   "easy": "astronomers have found a very strange galaxy. it is made almost completely from gas left over from the big bang. it is far away, very small and too faint to see, so they found it by luck.",
+   "medium": "Astronomers have found the purest galaxy ever seen. It is made almost entirely of hydrogen and helium left over from the Big Bang. The galaxy is too faint to see directly, but it blocked some of the light from a bright object behind it, and that gave it away.",
+   "hard": "What was the early Universe like? A tiny galaxy, UMP-DLA-1, offers a clue: it is nearly all hydrogen and helium, with 11,000 times less carbon than our Solar System. We see it as it was 1.1 billion years after the Big Bang; such a galaxy \"was not expected to exist\". It may hold under 10,000 stars (the Milky Way has over 100 billion)."
+  },
+  {
+   "id": "house-prices-dip",
+   "cat": "UK",
+   "title": "UK house prices end the year slightly down",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2027-12-30/lacklustre-end-to-2026-for-uk-housing-market-as-annual-prices-fall-01",
+   "easy": "house prices in the uk fell a little this year. homes in the north of england went up in price, but homes in london went down. experts think prices will only rise slowly next year.",
+   "medium": "House prices in the UK have ended the year slightly lower than they started it. Nationwide says high borrowing costs and weak confidence have held the market back. Prices rose fastest in the north of England, while London and much of the south saw them fall.",
+   "hard": "Is it getting cheaper to buy a home? Only just: the average UK house cost 270,693 pounds in December, down 0.1% in a year. The picture varies, though; prices rose 5.4% in the North but fell 1.2% in London (where the average is 522,785 pounds). Nationwide called it a \"lacklustre\" end to 2026 - and expects growth of about 1% in 2027."
+  },
+  {
+   "id": "ipswich-chelsea",
+   "cat": "Sport",
+   "title": "Caicedo scores twice as Chelsea win 4-0",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+   "easy": "chelsea beat ipswich by four goals to nil on wednesday night. moises caicedo scored two of them. ipswich have not won in twelve league games, so they will start the new year at the bottom.",
+   "medium": "Chelsea finished the year in style with a big win at Ipswich. Moises Caicedo scored twice, before Morgan Rogers and Joao Pedro added late goals. Ipswich haven't won any of their last twelve league games, and they will begin the new year at the bottom of the Premier League.",
+   "hard": "Could Ipswich have stopped them? Probably not: Chelsea had 13 shots on target - the most by any team in a Premier League game this season - and won 4-0. Moises Caicedo struck twice (37 and 50 minutes); Morgan Rogers and Joao Pedro added late goals. For Ipswich, the \"winless\" run is now 12 league games, and they start 2027 in last place."
+  }
+ ]
+}

@@ -1,126 +1,126 @@
 {
- "date": "2026-12-31",
- "top": "new-year-truce-begins",
+ "date": "2027-01-01",
+ "top": "smoke-free-generation",
  "stories": [
   {
-   "id": "new-year-truce-begins",
+   "id": "smoke-free-generation",
+   "cat": "UK",
+   "title": "UK starts its smoke-free generation law",
+   "src": "North Wales Live via Yahoo",
+   "url": "https://uk.news.yahoo.com/major-law-smoking-comes-force-000100494.html",
+   "easy": "a big new law starts in the uk today. shops can never sell tobacco to anyone born from the start of two thousand and nine. the rule will stay with them, even when they are grown up.",
+   "medium": "A major new smoking law starts across the UK today. Shops can no longer sell tobacco to anyone born in two thousand and nine or later, and that will stay true as they grow older. The aim is to create a generation that never starts smoking, and shops that break the rule can be fined.",
+   "hard": "Could this be the end of smoking? From 1 January 2027, UK shops cannot sell tobacco to anyone born on or after 1 January 2009 - ever. Why: in Wales alone, smoking was linked to an average of 3,845 deaths a year (2020 to 2022). Officials call it \"one of the largest causes of preventable death\"; shops that break the law face fines."
+  },
+  {
+   "id": "world-welcomes-2027",
    "cat": "World",
-   "title": "New Year truce begins in Ukraine",
+   "title": "Cities around the world welcome 2027",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+   "easy": "people around the world have welcomed the new year. there were fireworks in sydney, bells in seoul and big crowds in paris. in japan, temples rang their bells over one hundred times.",
+   "medium": "Cities around the world have welcomed the new year. Auckland lit up its Sky Tower, and Sydney held its biggest ever harbour display. In Seoul, thousands braved icy streets to hear a famous bell ring, while Buddhist temples across Japan rang their bells more than a hundred times.",
+   "hard": "Who got to 2027 first? The Pacific island of Kiritimati was among the earliest; Auckland and Sydney soon followed. Sydney's show used over 9 tons of fireworks in 12 minutes - its biggest yet. Elsewhere: Japan's temples rang bells 108 times (an old ritual), and Paris put more than 10,000 security and emergency staff on duty; its \"multimedia show\" began at 11:50 p.m."
+  },
+  {
+   "id": "london-fireworks",
+   "cat": "UK",
+   "title": "London lights up the Thames for New Year",
+   "src": "Greater London Authority",
+   "url": "https://www.london.gov.uk/london-welcomes-2027-spectacular-new-years-eve-celebration",
+   "easy": "london welcomed the new year with a huge show by the river. big crowds watched fireworks, lights and lasers fill the sky. the show was short, but it took many months to plan.",
+   "medium": "Huge crowds lined the River Thames to watch London welcome the new year. Thousands of fireworks filled the sky, along with hundreds of lights and lasers. The show lasted just twelve minutes, but planning began in July and a large crew worked for days to set it up.",
+   "hard": "What does it take to light up London? For the New Year show: 12,000 fireworks, 340 lights and lasers, 18km of cable and 31 tonnes of equipment! Around 100,000 ticketholders watched from the Thames; the display lasted 12 minutes. A crew of 75 had worked since 27 December (planning began in July). Mayor Sadiq Khan said London is \"for everyone\" - and always will be."
+  },
+  {
+   "id": "pm-new-year-message",
+   "cat": "UK",
+   "title": "Prime minister shares his plans for 2027",
+   "src": "HuffPost UK via Yahoo",
+   "url": "https://uk.news.yahoo.com/andy-burnham-vows-put-britain-003020943.html",
+   "easy": "the prime minister has shared his new year message. andy burnham says life in britain will get better this year. he plans to help with energy bills and bus fares, but some people say his plans are too weak.",
+   "medium": "Prime Minister Andy Burnham has used his New Year message to promise better times for Britain. He points to help with energy bills, a cap on bus fares and new council homes. Not everyone is convinced, though, and the Welsh first minister has said he is not impressed by the long term plan.",
+   "hard": "Will 2027 be a better year? Andy Burnham says so: it is when \"we finally put Britain back on the right track\". He highlights a 2 pound cap on single bus fares in England and 100 pounds off energy bills for 20 million homes (starting on 1 January). Critics disagree; Wales's first minister called his 10-year plan \"deeply underwhelming\" - hardly a glowing review."
+  },
+  {
+   "id": "prisoner-swap",
+   "cat": "World",
+   "title": "Hundreds more prisoners head home",
    "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-   "easy": "a new year truce between russia and ukraine has begun. it should last for two days. before it started, both sides sent hundreds of prisoners home. more swaps are planned, and many families are waiting.",
-   "medium": "A two day truce between Russia and Ukraine began on Wednesday night. The United States helped to arrange it, and it covers all types of weapons. Hundreds of prisoners were swapped beforehand, but both countries accused each other of deadly attacks in the hours before the fighting was due to stop.",
-   "hard": "Can the guns stay silent? A 48-hour truce between Russia and Ukraine began at 21:01 GMT on 30 December; it runs until the same time on 1 January. It covers \"all types of weapons\" - on land and in the Black Sea. Also under way: a swap of 1,400 prisoners (spread over two days), with another exchange agreed for January."
+   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+   "easy": "ukraine and russia have sent hundreds more prisoners home. it was the second swap in two days. a short new year truce seems to be holding, and there may be more peace talks this month.",
+   "medium": "Ukraine and Russia have swapped hundreds more prisoners, the second exchange in two days. It came during a short New Year truce, which the United States helped to arrange. Russia has accused Ukraine of breaking the truce, but it also says there has been less fire along the front line.",
+   "hard": "Is the truce working? On 31 December, Ukraine and Russia each freed 350 prisoners; they had done the same a day earlier. That makes 1,400 people in 2 days. Moscow claims there were 420 violations by Ukraine - yet it also reports \"a decrease in the intensity of fire\". What comes next: possible new talks in January (though a US official says nothing is confirmed)."
   },
   {
-   "id": "new-year-honours",
-   "cat": "UK",
-   "title": "Wallace and Gromit creator is knighted",
-   "src": "The Guardian via AOL",
-   "url": "https://www.aol.co.uk/articles/nick-park-sarah-storey-lando-223032000.html",
-   "easy": "the man who created wallace and gromit is now a knight. nick park is on the new year honours list, along with racing driver lando norris. the oldest person on the list is over one hundred.",
-   "medium": "Nick Park, who created Wallace and Gromit, has been given a knighthood in the New Year Honours. Racing driver Lando Norris and comedian Sarah Millican are also on the list. More than a thousand people were recognised, including many who have spent years helping others in their communities.",
-   "hard": "Who made the New Year Honours list? There are 1,171 names: among them, Wallace and Gromit creator Nick Park (now a knight) and Formula One driver Lando Norris, who becomes an MBE. Park called it \"totally unexpected\". The oldest is Marianne Philipps, 102, honoured for Holocaust education; the youngest is Caitlyn Beardsmore - she is just 20."
-  },
-  {
-   "id": "storm-eric",
-   "cat": "UK",
-   "title": "Storm Eric to bring a wintry New Year",
-   "src": "ITV News",
-   "url": "https://itv.com/news/2026-12-30/storm-eric-uk-to-see-in-new-year-with-ice-and-snow-as-weather-warnings-issued",
-   "easy": "it will be a cold night for new year parties in the uk. most places should be dry at midnight. then a storm called eric will bring wind, rain and some snow on the first day of the year.",
-   "medium": "Anyone heading out for New Year's Eve will need a warm coat. Most of the UK should be dry around midnight, but it will be cold and windy. Storm Eric then arrives on New Year's Day, bringing heavy rain, strong gusts and some snow on higher ground.",
-   "hard": "Going out tonight? Wrap up: highs of just 4 to 5C are expected in some places, with frost and ice after dark. Snow and ice warnings cover northern England and Scotland this morning (31 December); on 1 January, snow and wind warnings cover southern England and Wales. The cause - Storm Eric - is a \"multi-winter hazard event\", says the Met Office."
-  },
-  {
-   "id": "sydney-fireworks",
-   "cat": "World",
-   "title": "Sydney gets ready for a giant firework show",
-   "src": "The National Tribune",
-   "url": "https://www.nationaltribune.com.au/ready-set-sydney-prepares-for-2027",
-   "easy": "sydney is ready to welcome the new year with a huge firework show. the famous bridge will light up at midnight, and fireworks will also fly from boats and rooftops. it took over a year to plan.",
-   "medium": "Sydney is preparing to welcome the new year with a giant firework display. The show took more than fifteen months to plan. Fireworks will launch from the Harbour Bridge, the Opera House, barges and city rooftops, while an orchestra provides the soundtrack for the midnight display.",
-   "hard": "How do you build a midnight show? In Sydney, it takes 15 months of planning, over 30 km of cable and more than 9 tonnes of fireworks! Crews will launch from 270 positions on the Harbour Bridge (more than ever before); 8 barges and 6 rooftops join in too. In total: over 40,000 effects - and a \"double waterfall\" on the bridge."
-  },
-  {
-   "id": "google-code-theft",
-   "cat": "Tech",
-   "title": "Hacker steals code for Google AI models",
-   "src": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "easy": "a hacker has stolen computer code from google. the code was for two of its ai models. google says it has now blocked the attacker, and it has found no sign that customer data was taken.",
-   "medium": "Google says a hacker stole code for two of its Gemini AI models over Christmas. The attacker used a weakness linked to an employee's login details to enter a testing system. Google has blocked the intruder, and it says there is no sign that customer data was accessed.",
-   "hard": "How safe are the world's top AI models? Google says an attacker broke into a testing system on 24 and 25 December, stealing code for two Gemini 4 models: Hydrogen and Carbon. The hacker used a flaw \"involving an employee credential\" - in other words, login details. Google found no sign of customer data being accessed; police are now involved (the thief is unknown)."
-  },
-  {
-   "id": "maths-ai-proof",
-   "cat": "Tech",
-   "title": "Mystery author posts huge AI maths proof",
-   "src": "SiliconANGLE",
-   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
-   "easy": "a mystery writer has shared a giant maths proof online. it was reportedly made with help from ai. if it is right, it could solve part of a very old puzzle. experts are still checking it.",
-   "medium": "An unknown author has posted a huge maths proof online, reportedly made with the help of AI. It claims to settle a major part of the Langlands program, a set of ideas that has challenged experts since the sixties. Mathematicians are still checking whether it really works.",
-   "hard": "Has AI cracked one of the hardest problems in maths? An anonymous author has posted over 18 million lines of code, claiming to prove a major part of the Langlands program (ideas first set out in a 1967 letter). Is it right? Nobody is sure yet: 5 of 8 computer checks had passed by 29 December; what the proof really shows is \"a separate question\"."
-  },
-  {
-   "id": "claude-scanner",
-   "cat": "Tech",
-   "title": "Claude app drops hidden device scanner",
-   "src": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "easy": "the company behind the claude ai app has removed a hidden tool. it collected facts about the computers people were using. the firm said it was a test to catch fake accounts, but many users were upset.",
-   "medium": "Anthropic, the company behind the AI app Claude, has removed a hidden tool after a privacy backlash. A developer found that the desktop app was collecting details about users' computers. The company said it was a test to catch account farms, and that it did not read people's chats.",
-   "hard": "What was the Claude app checking? A developer found a hidden tool, called \"Umber Finch\", that could report 136 details about a computer (such as hardware, usernames and IP addresses). Anthropic, which makes Claude, says it was a test to \"catch account farms\" - not to read chats. It has now been switched off; version 20.3155.2 of the app no longer includes it."
-  },
-  {
-   "id": "velociraptor-species",
+   "id": "hidden-amphibian",
    "cat": "Science",
-   "title": "Velociraptor may really be four species",
+   "title": "Hidden species found after a century",
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
-   "easy": "scientists have taken a new look at velociraptor fossils. they thought the bones all came from one kind of dinosaur. now they say there were four, and one of them has a name that means feather thief.",
-   "medium": "Velociraptor may have been hiding a secret. Scientists studied fossils that were all thought to belong to one species, and they now believe there were actually four. The team used a new method that looks at features which stay the same as an animal grows. Most of the fossils came from Mongolia.",
-   "hard": "One dinosaur, or four? Fossils once labelled Velociraptor mongoliensis really belong to 4 species, a study published on 7 December says: the original, plus 3 new ones. One is named Pterolestes (meaning \"feather thief\" or \"wing thief\"). Most of the bones came from the Gobi Desert in the 1990s; the famous \"Fighting Dinosaurs\" fossil - a Velociraptor battling a Protoceratops - keeps its old name."
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+   "easy": "scientists in brazil have named a new animal. it looks like a snake, but it is really an amphibian with no legs. one had been sitting in a museum for over a hundred years with the wrong name.",
+   "medium": "Scientists have named a new species of legless amphibian from Brazil. It looks a bit like a snake and is rarely seen in the wild. One example was collected more than a century ago, but it was given the wrong name, so nobody realised that it was something new.",
+   "hard": "How can a species hide for over 120 years? With the wrong label! Siphonops maria (a legless amphibian from Brazil) was mistaken for a relative; one museum example dates from 1902. DNA tests revealed the truth. Its name - Maria - is shared by over 12 million Brazilians. One expert admits: \"I myself have only seen one in the field once.\""
   },
   {
-   "id": "resolutions-work",
+   "id": "viking-fake-sword",
    "cat": "Science",
-   "title": "New Year's resolutions can really work",
-   "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-   "easy": "do you want to start a new habit this year. good news, more than half of people in a study kept their goals going. it helps to start something new, and one bad day does not mean you have failed.",
-   "medium": "New Year's resolutions may work better than people think. Researchers in Sweden followed hundreds of people for a year, and more than half were still keeping their goals in December. Those who wanted to start something new did better than those who were trying to stop an old habit.",
-   "hard": "Do resolutions really fail by February? Not according to researchers in Stockholm: 81% of people were on track at the end of January, and 59.4% still were in December. Starting something new worked for 61%; stopping an old habit worked for 56%. The top goal was exercise (32%). Resolutions have an \"undeservedly bad reputation\" - so why not try one?"
-  },
-  {
-   "id": "pristine-galaxy",
-   "cat": "Science",
-   "title": "Galaxy found with almost no metal",
+   "title": "Viking sword may be a medieval fake",
    "src": "SciTechDaily",
-   "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/",
-   "easy": "astronomers have found a very strange galaxy. it is made almost completely from gas left over from the big bang. it is far away, very small and too faint to see, so they found it by luck.",
-   "medium": "Astronomers have found the purest galaxy ever seen. It is made almost entirely of hydrogen and helium left over from the Big Bang. The galaxy is too faint to see directly, but it blocked some of the light from a bright object behind it, and that gave it away.",
-   "hard": "What was the early Universe like? A tiny galaxy, UMP-DLA-1, offers a clue: it is nearly all hydrogen and helium, with 11,000 times less carbon than our Solar System. We see it as it was 1.1 billion years after the Big Bang; such a galaxy \"was not expected to exist\". It may hold under 10,000 stars (the Milky Way has over 100 billion)."
+   "url": "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/",
+   "easy": "an old viking sword from finland may be a fake. it has a famous name on the blade, but the name is spelled wrong. tests show that its metal is also different from the other swords in the study.",
+   "medium": "A Viking sword found in Finland may be a very old fake. The blade carries a famous maker's name, but it is spelled wrongly. Researchers tested the metal and found that it did not match the other swords they studied, so it could be a copy made by somebody else.",
+   "hard": "Did Vikings buy fakes? Perhaps! Researchers in Helsinki tested 14 swords from Finland; one stood out. It bears the famous name \"Ulfberht\" - but spelled wrongly. Its metal \"clearly differed\" from the rest, too. Around 170 Ulfberht swords are known in Europe (31 were found in Finland), and most date from the 10th and 11th centuries. The big mystery: who made the copy?"
   },
   {
-   "id": "house-prices-dip",
-   "cat": "UK",
-   "title": "UK house prices end the year slightly down",
-   "src": "ITV News",
-   "url": "https://www.itv.com/news/2027-12-30/lacklustre-end-to-2026-for-uk-housing-market-as-annual-prices-fall-01",
-   "easy": "house prices in the uk fell a little this year. homes in the north of england went up in price, but homes in london went down. experts think prices will only rise slowly next year.",
-   "medium": "House prices in the UK have ended the year slightly lower than they started it. Nationwide says high borrowing costs and weak confidence have held the market back. Prices rose fastest in the north of England, while London and much of the south saw them fall.",
-   "hard": "Is it getting cheaper to buy a home? Only just: the average UK house cost 270,693 pounds in December, down 0.1% in a year. The picture varies, though; prices rose 5.4% in the North but fell 1.2% in London (where the average is 522,785 pounds). Nationwide called it a \"lacklustre\" end to 2026 - and expects growth of about 1% in 2027."
+   "id": "manta-rays",
+   "cat": "Science",
+   "title": "Manta rays hurt by fishing gear",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/even-protected-waters-may-not-be-safe-for-caribbean-manta-rays/",
+   "easy": "scientists have studied photos of manta rays near mexico. about one in ten had been hurt by people, mostly by fishing gear. the rays often come back to the same places, so keeping those waters safe matters.",
+   "medium": "Manta rays near Mexico are being hurt by fishing gear, even in some protected waters. Scientists studied years of photos and found that about one in ten rays had injuries caused by people. Many of the animals return to the same places, so making those waters safer could really help.",
+   "hard": "Are protected seas really safe? Scientists used photos from 2010 to 2022 to identify 237 manta rays off Mexico; 48 were injured. People caused 25 of those injuries - and 22 were linked to fishing gear. Some rays had lost a head fin (used to guide plankton into the mouth). There is one bright spot: \"Mantas heal quickly\", says researcher Jane Vinesky."
   },
   {
-   "id": "ipswich-chelsea",
+   "id": "firefox-choice",
+   "cat": "Tech",
+   "title": "Firefox gains millions after EU rule",
+   "src": "Dexerto",
+   "url": "https://www.dexerto.com/entertainment/firefox-gained-over-8-million-users-after-eu-law-made-phones-ask-users-which-browser-they-want-3440445/",
+   "easy": "millions more people are using the firefox web browser. a rule in europe makes phones ask people which browser they want. the boss of firefox says that many people pick something new when they get a choice.",
+   "medium": "The web browser Firefox says it has gained millions of users thanks to a European rule. Phones there must now ask people which browser they want, instead of simply choosing one for them. The boss of Mozilla, which makes Firefox, says things change when people are given a real choice.",
+   "hard": "Did you choose your web browser, or did your phone? In the EU, a law from 2024 makes phones ask; Firefox says it has gained over 8 million users as a result. When people get a choice, \"things shift\", says its boss. It is still small, though: Firefox has 4.5% of Europe's market, while Chrome has 60% (says Statcounter) - a big gap."
+  },
+  {
+   "id": "apple-age-checks",
+   "cat": "Tech",
+   "title": "Apple starts age checks in California",
+   "src": "gHacks",
+   "url": "https://www.ghacks.net/2026/12/30/apple-account-age-confirmation-california/",
+   "easy": "apple has new rules for young people in california. from today, a parent must confirm the age of a child who opens a new account. apps can then learn the age group, but not the birthday.",
+   "medium": "Apple is bringing in new age rules for young people in California. From today, a parent or guardian must confirm the age of anyone under eighteen who opens a new account. Apps can then be told which age group the user is in, but not their actual date of birth.",
+   "hard": "How old are you - and who needs to know? From 1 January 2027, a parent or guardian in California must confirm the age of under-18s who open new Apple accounts. Apps can ask for an \"age category\"; they do not get the exact birthday. Elsewhere: Texas began on 4 June 2026, while Alabama's rollout is paused (for now)."
+  },
+  {
+   "id": "liverpool-comeback",
    "cat": "Sport",
-   "title": "Caicedo scores twice as Chelsea win 4-0",
+   "title": "Liverpool hit five in wild comeback",
+   "src": "3News",
+   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026",
+   "easy": "liverpool have won a wild game at aston villa. they were two goals down, but they came back to score five. arsenal also won, and they are now six points clear at the top of the table.",
+   "medium": "Liverpool came from two goals down to win a thrilling match at Aston Villa. Villa started brightly but had a player sent off before half time, and Liverpool went on to score five. Arsenal also came from behind to beat Fulham, which leaves them six points clear at the top.",
+   "hard": "Is 2-0 a \"safe\" lead? Not for Aston Villa: they were two up after 26 minutes; then Tyrone Mings was sent off (40 minutes) and Liverpool stormed back to win 5-2. Arsenal beat Fulham 2-1 and now lead with 41 points from 18 games - six clear of Manchester City, who drew 0-0 at Everton. Up next: Leeds v Everton, tonight."
+  },
+  {
+   "id": "darts-quarter-finals",
+   "cat": "Sport",
+   "title": "Darts stars battle for semi-final spots",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
-   "easy": "chelsea beat ipswich by four goals to nil on wednesday night. moises caicedo scored two of them. ipswich have not won in twelve league games, so they will start the new year at the bottom.",
-   "medium": "Chelsea finished the year in style with a big win at Ipswich. Moises Caicedo scored twice, before Morgan Rogers and Joao Pedro added late goals. Ipswich haven't won any of their last twelve league games, and they will begin the new year at the bottom of the Premier League.",
-   "hard": "Could Ipswich have stopped them? Probably not: Chelsea had 13 shots on target - the most by any team in a Premier League game this season - and won 4-0. Moises Caicedo struck twice (37 and 50 minutes); Morgan Rogers and Joao Pedro added late goals. For Ipswich, the \"winless\" run is now 12 league games, and they start 2027 in last place."
+   "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+   "easy": "eight players are left at the world darts championship in london. they all play today, and four of them will go through. luke littler is the champion, and he faces rob cross tonight.",
+   "medium": "The World Darts Championship reaches the quarter finals today, with eight players left in London. Luke Littler is hoping to keep his title, but first he must beat Rob Cross this evening. Luke Humphries and Gary Anderson are also in action, and the winners will play again tomorrow.",
+   "hard": "Can anyone stop Luke Littler at \"Ally Pally\"? The champion meets Rob Cross tonight in the quarter-finals (best of 9 sets). Play starts at 12.30pm with Alan Soutar v Ryan Joyce; the evening session begins at 7pm. The semi-finals are on 2 January, and the final is on 3 January - first to 7 sets. The winner's prize: 1 million pounds!"
   }
  ]
 }

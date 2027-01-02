@@ -1,0 +1,116 @@
+{
+ "date": "2027-01-02",
+ "top": "us-israel-strikes-iran",
+ "stories": [
+  {
+   "id": "us-israel-strikes-iran",
+   "cat": "World",
+   "title": "US and Israel launch new strikes on Iran",
+   "src": "AP via ClickOrlando",
+   "url": "https://www.clickorlando.com/news/world/2027/01/01/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+   "easy": "the united states and israel have started new air strikes on iran. it ends a calmer spell that had lasted for months. iran then fired missiles at israel, and people there were told to take shelter.",
+   "medium": "The United States and Israel have launched new joint strikes on Iran, ending a quieter spell that had lasted for months. Iranian state media reported explosions across the country, including in Tehran. Iran then fired missiles at Israel. President Trump accused Iran of developing chemical weapons, but he didn't give any evidence.",
+   "hard": "Why has the conflict flared up again? On 1 January 2027, President Trump announced new joint US-Israeli strikes on Iran; the war is now 10 months old. He accused Tehran of \"rapid development of chemical weapons\" (he gave no evidence). Early on 2 January, Iranian media reported explosions - and Israel's military said Iran had fired missiles back."
+  },
+  {
+   "id": "energy-bills-rise",
+   "cat": "UK",
+   "title": "Energy bills jump as new price cap begins",
+   "src": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+   "easy": "energy bills have gone up for millions of homes in britain. the price of gas has climbed because of war in the middle east. many homes will get some money from the government to help.",
+   "medium": "Energy bills have risen for millions of homes after a new price cap began on New Year's Day. The regulator, Ofgem, says conflict in the Middle East has pushed up the price of gas. Homes on fixed deals won't see a change until their deal ends, and many households will get help from the government.",
+   "hard": "How much more will homes pay? From 1 January, Ofgem's price cap rose by 26%: a typical yearly bill goes from 1,723 to 2,166 pounds. About 20 million households are affected; roughly 10 million on fixed deals are not (for now). The cause? \"Conflict in the Middle East continues to drive energy costs higher,\" said Ofgem's Neil Kenward."
+  },
+  {
+   "id": "storm-eric",
+   "cat": "UK",
+   "title": "Storm Eric brings snow and wind warnings",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2027-01-01/storm-eric-to-bring-rain-wind-and-snow-on-new-years-day",
+   "easy": "a storm named eric gave the uk a cold start to the year. there were warnings for snow, ice and strong wind. drivers were told to think about whether they really needed to travel.",
+   "medium": "Storm Eric gave the UK a wintry start to the new year, with warnings for snow, ice and strong winds. Forecasters said the heaviest snow was likely on high ground, while many other places would just see rain or sleet. People were asked to check on older neighbours while the cold weather lasts.",
+   "hard": "Did you wake up to snow? Storm Eric (named by the French forecaster, Meteo-France) led to warnings on 1 January: up to 10cm of snow above 300 metres; gusts of 70mph in the far South West. Cold health alerts run until 8am on 4 January - and hikers were told to \"plan your route\" first."
+  },
+  {
+   "id": "us-bans-chinese-cars",
+   "cat": "World",
+   "title": "US bans Chinese cars for fifteen years",
+   "src": "1News",
+   "url": "https://www.1news.co.nz/2027/01/01/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years/",
+   "easy": "the united states has banned cars linked to china. the new law also covers some of the software inside cars. china is angry about it, and some people fear that car prices will stay high.",
+   "medium": "President Trump has signed a law that bans cars linked to China from being sold in the United States. It also covers some car software, as well as vehicles linked to Russia, Iran and North Korea. Big American car makers support the ban, but critics say it could keep prices high for buyers.",
+   "hard": "Could you buy a Chinese car in America? Not for at least 15 years! The Connected Vehicle Security Act (signed on 30 December) bans vehicles linked to 4 countries: China, Russia, Iran and North Korea. Beijing \"firmly opposes\" it; China exported over 10 million vehicles in 11 months, and its firm BYD sold 2.26 million electric cars in 2025."
+  },
+  {
+   "id": "california-feeds-ruling",
+   "cat": "Tech",
+   "title": "Tech giants lose fight over child safety law",
+   "src": "Reuters via GV Wire",
+   "url": "https://gvwire.com/2026/12/30/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/",
+   "easy": "three big tech firms have lost a fight in court. they wanted to stop a new law in california. the law aims to keep children from getting hooked on social media apps.",
+   "medium": "A judge in the United States has refused to block a new California law about children and social media. The law aims to lower the risk of children under sixteen becoming addicted to these platforms. Google, Meta and TikTok said it broke their free speech rights, but the judge thought they were unlikely to win.",
+   "hard": "Can a state limit how apps hook children? On 30 December 2026, Judge Edward Davila rejected requests by 3 tech giants - Google, Meta and TikTok - to block a California law. Its aim: to \"limit the risk of addicting children under age 16\" to social media. The firms cited free speech (the First Amendment); he said they were unlikely to succeed."
+  },
+  {
+   "id": "browser-privacy-switch",
+   "cat": "Tech",
+   "title": "Web browsers must add a privacy switch",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+   "easy": "a new law in california says web browsers must have a privacy switch. it tells websites not to sell or share your data. you may have to turn it on yourself, so check your settings.",
+   "medium": "A new California law says web browsers must include a privacy switch. When it is turned on, it tells websites not to sell or share your personal information. Most big browsers already have one, but the law doesn't make companies turn it on for you, so many users will need to find the setting themselves.",
+   "hard": "Who is selling your data? In 2027, California's \"Opt Me Out Act\" (also called SB 566) makes browsers offer a privacy setting: it signals that sites must not sell or share personal details. Chrome, Safari, Firefox and Edge - 4 big names - already have it; Brave and DuckDuckGo switch it on by default. Still, no browser is 100% private!"
+  },
+  {
+   "id": "star-false-signs-of-life",
+   "cat": "Science",
+   "title": "Star could trick us into seeing alien life",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/a-nearby-star-could-fool-astronomers-into-thinking-theyve-found-life/",
+   "easy": "a small star could trick us into thinking we have found alien life. its light can change the air on a planet with no life at all. that could make an empty world look like a living one.",
+   "medium": "A small, faint star could fool astronomers into thinking they have found alien life. Scientists in California used computer models to study how its light affects a planet like Earth. They found that gases often linked with life, such as methane and ozone, could build up even on a world with no life at all.",
+   "hard": "Is it alien life - or just a trick of the light? TRAPPIST-1, a red dwarf about 40 light-years away, has 7 Earth-size planets; 3 could hold liquid water. A new study warns that its ultraviolet light may create methane and ozone \"without any life at all\". One clue to a false alarm: lots of carbon monoxide (a leftover gas)."
+  },
+  {
+   "id": "rare-wildlife-sightings",
+   "cat": "Science",
+   "title": "Rare animals spotted after years away",
+   "src": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026",
+   "easy": "some very rare animals were seen again last year. a rare parrot was caught on camera on an island. wild dogs came back to a park in malawi, and a jaguar was seen high in the hills.",
+   "medium": "Scientists have been sharing some of their happiest wildlife sightings from last year. A very rare parrot was photographed on an island in Indonesia, and wild dogs were seen in a park in Malawi for the first time in over ten years. In Honduras, a jaguar was spotted much higher up a mountain than usual.",
+   "hard": "Which rare animals turned up in 2026? In April, a blue-fronted lorikeet was photographed in Indonesia: only the 2nd photo record in over 100 years! In July, 4 African wild dogs appeared in a Malawi park; they had travelled hundreds of kilometres from Zambia. A jaguar was also snapped at 2,200 metres (most stay below 1,000) - true \"snapshots of hope\"."
+  },
+  {
+   "id": "coffee-climate-taste",
+   "cat": "Science",
+   "title": "Warmer nights could spoil great coffee",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "easy": "the best coffee in the world may not taste as good in the future. warm nights and dry weather can harm the beans. some types of coffee plant seem to cope better, so they could help farmers.",
+   "medium": "Some of the world's best coffee could taste worse as the planet warms. Researchers studied farms in Guatemala and found that warmer nights and drought did the most harm to quality. Lower quality means lower prices for farmers, but some plants that first came from Ethiopia kept their flavour and could help.",
+   "hard": "Will your coffee taste worse? Scientists checked records from 17 farms in Antigua, Guatemala (2015 to 2021): average quality slipped from 85.1 to 84.2 out of 100. If the climate warms by 4 degrees, prices could fall by 15.6%; at 2 degrees, just 3.6%. The good news - Ethiopian types like Gesha \"kept their high quality\"."
+  },
+  {
+   "id": "littler-humphries-semi",
+   "cat": "Sport",
+   "title": "Littler and Humphries meet in darts semi",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+   "easy": "luke littler is into the last four of the world darts championship. he beat rob cross in a very close match. tonight he plays luke humphries, and the winner will go through to the final.",
+   "medium": "Luke Littler is through to the semi finals of the World Darts Championship after a thrilling win over Rob Cross. He will face Luke Humphries tonight in a repeat of the final they played three years ago. Ryan Joyce and Ross Smith meet in the other match, both there for the first time.",
+   "hard": "Can anyone stop Luke Littler? The 19-year-old beat Rob Cross 5-3 on 1 January to reach his 4th world semi-final in a row; Cross (the 2018 champion) \"made it difficult straight from the start\", he said. Next up: Luke Humphries, who won 5-1 and hit 17 maximums. Play starts at 7.30pm on 2 January - first to 6 sets wins."
+  },
+  {
+   "id": "leeds-beat-everton",
+   "cat": "Sport",
+   "title": "Leeds climb to fourth with Everton win",
+   "src": "Goal",
+   "url": "https://www.goal.com/en-sg/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+   "easy": "leeds have climbed to fourth place in the premier league. they beat everton at home on the first day of the year. all three of their goals came in the first half, putting them well ahead.",
+   "medium": "Leeds United started the new year in style by beating Everton at Elland Road. They scored all three of their goals before the break, and Dominic Calvert Lewin got one of them against his old club. The win lifts Leeds to fourth in the Premier League, while Everton still can't find a way to win.",
+   "hard": "What a way to start 2027! Leeds beat Everton 3-1 on 1 January; the goals came from Noah Okafor (9 minutes), Sean Longstaff (24) and Dominic Calvert-Lewin, who struck just before half-time. Charly Alcaraz pulled 1 back after 80 minutes - too late. The result: Leeds are up to 4th (level on points with Liverpool), while Everton sit 14th with 0 wins in 5."
+  }
+ ]
+}

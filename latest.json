@@ -1,126 +1,116 @@
 {
- "date": "2027-01-01",
- "top": "smoke-free-generation",
+ "date": "2027-01-02",
+ "top": "us-israel-strikes-iran",
  "stories": [
   {
-   "id": "smoke-free-generation",
-   "cat": "UK",
-   "title": "UK starts its smoke-free generation law",
-   "src": "North Wales Live via Yahoo",
-   "url": "https://uk.news.yahoo.com/major-law-smoking-comes-force-000100494.html",
-   "easy": "a big new law starts in the uk today. shops can never sell tobacco to anyone born from the start of two thousand and nine. the rule will stay with them, even when they are grown up.",
-   "medium": "A major new smoking law starts across the UK today. Shops can no longer sell tobacco to anyone born in two thousand and nine or later, and that will stay true as they grow older. The aim is to create a generation that never starts smoking, and shops that break the rule can be fined.",
-   "hard": "Could this be the end of smoking? From 1 January 2027, UK shops cannot sell tobacco to anyone born on or after 1 January 2009 - ever. Why: in Wales alone, smoking was linked to an average of 3,845 deaths a year (2020 to 2022). Officials call it \"one of the largest causes of preventable death\"; shops that break the law face fines."
-  },
-  {
-   "id": "world-welcomes-2027",
+   "id": "us-israel-strikes-iran",
    "cat": "World",
-   "title": "Cities around the world welcome 2027",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "easy": "people around the world have welcomed the new year. there were fireworks in sydney, bells in seoul and big crowds in paris. in japan, temples rang their bells over one hundred times.",
-   "medium": "Cities around the world have welcomed the new year. Auckland lit up its Sky Tower, and Sydney held its biggest ever harbour display. In Seoul, thousands braved icy streets to hear a famous bell ring, while Buddhist temples across Japan rang their bells more than a hundred times.",
-   "hard": "Who got to 2027 first? The Pacific island of Kiritimati was among the earliest; Auckland and Sydney soon followed. Sydney's show used over 9 tons of fireworks in 12 minutes - its biggest yet. Elsewhere: Japan's temples rang bells 108 times (an old ritual), and Paris put more than 10,000 security and emergency staff on duty; its \"multimedia show\" began at 11:50 p.m."
+   "title": "US and Israel launch new strikes on Iran",
+   "src": "AP via ClickOrlando",
+   "url": "https://www.clickorlando.com/news/world/2027/01/01/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+   "easy": "the united states and israel have started new air strikes on iran. it ends a calmer spell that had lasted for months. iran then fired missiles at israel, and people there were told to take shelter.",
+   "medium": "The United States and Israel have launched new joint strikes on Iran, ending a quieter spell that had lasted for months. Iranian state media reported explosions across the country, including in Tehran. Iran then fired missiles at Israel. President Trump accused Iran of developing chemical weapons, but he didn't give any evidence.",
+   "hard": "Why has the conflict flared up again? On 1 January 2027, President Trump announced new joint US-Israeli strikes on Iran; the war is now 10 months old. He accused Tehran of \"rapid development of chemical weapons\" (he gave no evidence). Early on 2 January, Iranian media reported explosions - and Israel's military said Iran had fired missiles back."
   },
   {
-   "id": "london-fireworks",
+   "id": "energy-bills-rise",
    "cat": "UK",
-   "title": "London lights up the Thames for New Year",
-   "src": "Greater London Authority",
-   "url": "https://www.london.gov.uk/london-welcomes-2027-spectacular-new-years-eve-celebration",
-   "easy": "london welcomed the new year with a huge show by the river. big crowds watched fireworks, lights and lasers fill the sky. the show was short, but it took many months to plan.",
-   "medium": "Huge crowds lined the River Thames to watch London welcome the new year. Thousands of fireworks filled the sky, along with hundreds of lights and lasers. The show lasted just twelve minutes, but planning began in July and a large crew worked for days to set it up.",
-   "hard": "What does it take to light up London? For the New Year show: 12,000 fireworks, 340 lights and lasers, 18km of cable and 31 tonnes of equipment! Around 100,000 ticketholders watched from the Thames; the display lasted 12 minutes. A crew of 75 had worked since 27 December (planning began in July). Mayor Sadiq Khan said London is \"for everyone\" - and always will be."
+   "title": "Energy bills jump as new price cap begins",
+   "src": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+   "easy": "energy bills have gone up for millions of homes in britain. the price of gas has climbed because of war in the middle east. many homes will get some money from the government to help.",
+   "medium": "Energy bills have risen for millions of homes after a new price cap began on New Year's Day. The regulator, Ofgem, says conflict in the Middle East has pushed up the price of gas. Homes on fixed deals won't see a change until their deal ends, and many households will get help from the government.",
+   "hard": "How much more will homes pay? From 1 January, Ofgem's price cap rose by 26%: a typical yearly bill goes from 1,723 to 2,166 pounds. About 20 million households are affected; roughly 10 million on fixed deals are not (for now). The cause? \"Conflict in the Middle East continues to drive energy costs higher,\" said Ofgem's Neil Kenward."
   },
   {
-   "id": "pm-new-year-message",
+   "id": "storm-eric",
    "cat": "UK",
-   "title": "Prime minister shares his plans for 2027",
-   "src": "HuffPost UK via Yahoo",
-   "url": "https://uk.news.yahoo.com/andy-burnham-vows-put-britain-003020943.html",
-   "easy": "the prime minister has shared his new year message. andy burnham says life in britain will get better this year. he plans to help with energy bills and bus fares, but some people say his plans are too weak.",
-   "medium": "Prime Minister Andy Burnham has used his New Year message to promise better times for Britain. He points to help with energy bills, a cap on bus fares and new council homes. Not everyone is convinced, though, and the Welsh first minister has said he is not impressed by the long term plan.",
-   "hard": "Will 2027 be a better year? Andy Burnham says so: it is when \"we finally put Britain back on the right track\". He highlights a 2 pound cap on single bus fares in England and 100 pounds off energy bills for 20 million homes (starting on 1 January). Critics disagree; Wales's first minister called his 10-year plan \"deeply underwhelming\" - hardly a glowing review."
+   "title": "Storm Eric brings snow and wind warnings",
+   "src": "ITV News",
+   "url": "https://www.itv.com/news/2027-01-01/storm-eric-to-bring-rain-wind-and-snow-on-new-years-day",
+   "easy": "a storm named eric gave the uk a cold start to the year. there were warnings for snow, ice and strong wind. drivers were told to think about whether they really needed to travel.",
+   "medium": "Storm Eric gave the UK a wintry start to the new year, with warnings for snow, ice and strong winds. Forecasters said the heaviest snow was likely on high ground, while many other places would just see rain or sleet. People were asked to check on older neighbours while the cold weather lasts.",
+   "hard": "Did you wake up to snow? Storm Eric (named by the French forecaster, Meteo-France) led to warnings on 1 January: up to 10cm of snow above 300 metres; gusts of 70mph in the far South West. Cold health alerts run until 8am on 4 January - and hikers were told to \"plan your route\" first."
   },
   {
-   "id": "prisoner-swap",
+   "id": "us-bans-chinese-cars",
    "cat": "World",
-   "title": "Hundreds more prisoners head home",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
-   "easy": "ukraine and russia have sent hundreds more prisoners home. it was the second swap in two days. a short new year truce seems to be holding, and there may be more peace talks this month.",
-   "medium": "Ukraine and Russia have swapped hundreds more prisoners, the second exchange in two days. It came during a short New Year truce, which the United States helped to arrange. Russia has accused Ukraine of breaking the truce, but it also says there has been less fire along the front line.",
-   "hard": "Is the truce working? On 31 December, Ukraine and Russia each freed 350 prisoners; they had done the same a day earlier. That makes 1,400 people in 2 days. Moscow claims there were 420 violations by Ukraine - yet it also reports \"a decrease in the intensity of fire\". What comes next: possible new talks in January (though a US official says nothing is confirmed)."
+   "title": "US bans Chinese cars for fifteen years",
+   "src": "1News",
+   "url": "https://www.1news.co.nz/2027/01/01/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years/",
+   "easy": "the united states has banned cars linked to china. the new law also covers some of the software inside cars. china is angry about it, and some people fear that car prices will stay high.",
+   "medium": "President Trump has signed a law that bans cars linked to China from being sold in the United States. It also covers some car software, as well as vehicles linked to Russia, Iran and North Korea. Big American car makers support the ban, but critics say it could keep prices high for buyers.",
+   "hard": "Could you buy a Chinese car in America? Not for at least 15 years! The Connected Vehicle Security Act (signed on 30 December) bans vehicles linked to 4 countries: China, Russia, Iran and North Korea. Beijing \"firmly opposes\" it; China exported over 10 million vehicles in 11 months, and its firm BYD sold 2.26 million electric cars in 2025."
   },
   {
-   "id": "hidden-amphibian",
+   "id": "california-feeds-ruling",
+   "cat": "Tech",
+   "title": "Tech giants lose fight over child safety law",
+   "src": "Reuters via GV Wire",
+   "url": "https://gvwire.com/2026/12/30/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law/",
+   "easy": "three big tech firms have lost a fight in court. they wanted to stop a new law in california. the law aims to keep children from getting hooked on social media apps.",
+   "medium": "A judge in the United States has refused to block a new California law about children and social media. The law aims to lower the risk of children under sixteen becoming addicted to these platforms. Google, Meta and TikTok said it broke their free speech rights, but the judge thought they were unlikely to win.",
+   "hard": "Can a state limit how apps hook children? On 30 December 2026, Judge Edward Davila rejected requests by 3 tech giants - Google, Meta and TikTok - to block a California law. Its aim: to \"limit the risk of addicting children under age 16\" to social media. The firms cited free speech (the First Amendment); he said they were unlikely to succeed."
+  },
+  {
+   "id": "browser-privacy-switch",
+   "cat": "Tech",
+   "title": "Web browsers must add a privacy switch",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+   "easy": "a new law in california says web browsers must have a privacy switch. it tells websites not to sell or share your data. you may have to turn it on yourself, so check your settings.",
+   "medium": "A new California law says web browsers must include a privacy switch. When it is turned on, it tells websites not to sell or share your personal information. Most big browsers already have one, but the law doesn't make companies turn it on for you, so many users will need to find the setting themselves.",
+   "hard": "Who is selling your data? In 2027, California's \"Opt Me Out Act\" (also called SB 566) makes browsers offer a privacy setting: it signals that sites must not sell or share personal details. Chrome, Safari, Firefox and Edge - 4 big names - already have it; Brave and DuckDuckGo switch it on by default. Still, no browser is 100% private!"
+  },
+  {
+   "id": "star-false-signs-of-life",
    "cat": "Science",
-   "title": "Hidden species found after a century",
+   "title": "Star could trick us into seeing alien life",
+   "src": "SciTechDaily",
+   "url": "https://scitechdaily.com/a-nearby-star-could-fool-astronomers-into-thinking-theyve-found-life/",
+   "easy": "a small star could trick us into thinking we have found alien life. its light can change the air on a planet with no life at all. that could make an empty world look like a living one.",
+   "medium": "A small, faint star could fool astronomers into thinking they have found alien life. Scientists in California used computer models to study how its light affects a planet like Earth. They found that gases often linked with life, such as methane and ozone, could build up even on a world with no life at all.",
+   "hard": "Is it alien life - or just a trick of the light? TRAPPIST-1, a red dwarf about 40 light-years away, has 7 Earth-size planets; 3 could hold liquid water. A new study warns that its ultraviolet light may create methane and ozone \"without any life at all\". One clue to a false alarm: lots of carbon monoxide (a leftover gas)."
+  },
+  {
+   "id": "rare-wildlife-sightings",
+   "cat": "Science",
+   "title": "Rare animals spotted after years away",
+   "src": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026",
+   "easy": "some very rare animals were seen again last year. a rare parrot was caught on camera on an island. wild dogs came back to a park in malawi, and a jaguar was seen high in the hills.",
+   "medium": "Scientists have been sharing some of their happiest wildlife sightings from last year. A very rare parrot was photographed on an island in Indonesia, and wild dogs were seen in a park in Malawi for the first time in over ten years. In Honduras, a jaguar was spotted much higher up a mountain than usual.",
+   "hard": "Which rare animals turned up in 2026? In April, a blue-fronted lorikeet was photographed in Indonesia: only the 2nd photo record in over 100 years! In July, 4 African wild dogs appeared in a Malawi park; they had travelled hundreds of kilometres from Zambia. A jaguar was also snapped at 2,200 metres (most stay below 1,000) - true \"snapshots of hope\"."
+  },
+  {
+   "id": "coffee-climate-taste",
+   "cat": "Science",
+   "title": "Warmer nights could spoil great coffee",
    "src": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
-   "easy": "scientists in brazil have named a new animal. it looks like a snake, but it is really an amphibian with no legs. one had been sitting in a museum for over a hundred years with the wrong name.",
-   "medium": "Scientists have named a new species of legless amphibian from Brazil. It looks a bit like a snake and is rarely seen in the wild. One example was collected more than a century ago, but it was given the wrong name, so nobody realised that it was something new.",
-   "hard": "How can a species hide for over 120 years? With the wrong label! Siphonops maria (a legless amphibian from Brazil) was mistaken for a relative; one museum example dates from 1902. DNA tests revealed the truth. Its name - Maria - is shared by over 12 million Brazilians. One expert admits: \"I myself have only seen one in the field once.\""
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "easy": "the best coffee in the world may not taste as good in the future. warm nights and dry weather can harm the beans. some types of coffee plant seem to cope better, so they could help farmers.",
+   "medium": "Some of the world's best coffee could taste worse as the planet warms. Researchers studied farms in Guatemala and found that warmer nights and drought did the most harm to quality. Lower quality means lower prices for farmers, but some plants that first came from Ethiopia kept their flavour and could help.",
+   "hard": "Will your coffee taste worse? Scientists checked records from 17 farms in Antigua, Guatemala (2015 to 2021): average quality slipped from 85.1 to 84.2 out of 100. If the climate warms by 4 degrees, prices could fall by 15.6%; at 2 degrees, just 3.6%. The good news - Ethiopian types like Gesha \"kept their high quality\"."
   },
   {
-   "id": "viking-fake-sword",
-   "cat": "Science",
-   "title": "Viking sword may be a medieval fake",
-   "src": "SciTechDaily",
-   "url": "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/",
-   "easy": "an old viking sword from finland may be a fake. it has a famous name on the blade, but the name is spelled wrong. tests show that its metal is also different from the other swords in the study.",
-   "medium": "A Viking sword found in Finland may be a very old fake. The blade carries a famous maker's name, but it is spelled wrongly. Researchers tested the metal and found that it did not match the other swords they studied, so it could be a copy made by somebody else.",
-   "hard": "Did Vikings buy fakes? Perhaps! Researchers in Helsinki tested 14 swords from Finland; one stood out. It bears the famous name \"Ulfberht\" - but spelled wrongly. Its metal \"clearly differed\" from the rest, too. Around 170 Ulfberht swords are known in Europe (31 were found in Finland), and most date from the 10th and 11th centuries. The big mystery: who made the copy?"
-  },
-  {
-   "id": "manta-rays",
-   "cat": "Science",
-   "title": "Manta rays hurt by fishing gear",
-   "src": "SciTechDaily",
-   "url": "https://scitechdaily.com/even-protected-waters-may-not-be-safe-for-caribbean-manta-rays/",
-   "easy": "scientists have studied photos of manta rays near mexico. about one in ten had been hurt by people, mostly by fishing gear. the rays often come back to the same places, so keeping those waters safe matters.",
-   "medium": "Manta rays near Mexico are being hurt by fishing gear, even in some protected waters. Scientists studied years of photos and found that about one in ten rays had injuries caused by people. Many of the animals return to the same places, so making those waters safer could really help.",
-   "hard": "Are protected seas really safe? Scientists used photos from 2010 to 2022 to identify 237 manta rays off Mexico; 48 were injured. People caused 25 of those injuries - and 22 were linked to fishing gear. Some rays had lost a head fin (used to guide plankton into the mouth). There is one bright spot: \"Mantas heal quickly\", says researcher Jane Vinesky."
-  },
-  {
-   "id": "firefox-choice",
-   "cat": "Tech",
-   "title": "Firefox gains millions after EU rule",
-   "src": "Dexerto",
-   "url": "https://www.dexerto.com/entertainment/firefox-gained-over-8-million-users-after-eu-law-made-phones-ask-users-which-browser-they-want-3440445/",
-   "easy": "millions more people are using the firefox web browser. a rule in europe makes phones ask people which browser they want. the boss of firefox says that many people pick something new when they get a choice.",
-   "medium": "The web browser Firefox says it has gained millions of users thanks to a European rule. Phones there must now ask people which browser they want, instead of simply choosing one for them. The boss of Mozilla, which makes Firefox, says things change when people are given a real choice.",
-   "hard": "Did you choose your web browser, or did your phone? In the EU, a law from 2024 makes phones ask; Firefox says it has gained over 8 million users as a result. When people get a choice, \"things shift\", says its boss. It is still small, though: Firefox has 4.5% of Europe's market, while Chrome has 60% (says Statcounter) - a big gap."
-  },
-  {
-   "id": "apple-age-checks",
-   "cat": "Tech",
-   "title": "Apple starts age checks in California",
-   "src": "gHacks",
-   "url": "https://www.ghacks.net/2026/12/30/apple-account-age-confirmation-california/",
-   "easy": "apple has new rules for young people in california. from today, a parent must confirm the age of a child who opens a new account. apps can then learn the age group, but not the birthday.",
-   "medium": "Apple is bringing in new age rules for young people in California. From today, a parent or guardian must confirm the age of anyone under eighteen who opens a new account. Apps can then be told which age group the user is in, but not their actual date of birth.",
-   "hard": "How old are you - and who needs to know? From 1 January 2027, a parent or guardian in California must confirm the age of under-18s who open new Apple accounts. Apps can ask for an \"age category\"; they do not get the exact birthday. Elsewhere: Texas began on 4 June 2026, while Alabama's rollout is paused (for now)."
-  },
-  {
-   "id": "liverpool-comeback",
+   "id": "littler-humphries-semi",
    "cat": "Sport",
-   "title": "Liverpool hit five in wild comeback",
-   "src": "3News",
-   "url": "https://3news.com/sports/football/premier-league-results-30-december-2026",
-   "easy": "liverpool have won a wild game at aston villa. they were two goals down, but they came back to score five. arsenal also won, and they are now six points clear at the top of the table.",
-   "medium": "Liverpool came from two goals down to win a thrilling match at Aston Villa. Villa started brightly but had a player sent off before half time, and Liverpool went on to score five. Arsenal also came from behind to beat Fulham, which leaves them six points clear at the top.",
-   "hard": "Is 2-0 a \"safe\" lead? Not for Aston Villa: they were two up after 26 minutes; then Tyrone Mings was sent off (40 minutes) and Liverpool stormed back to win 5-2. Arsenal beat Fulham 2-1 and now lead with 41 points from 18 games - six clear of Manchester City, who drew 0-0 at Everton. Up next: Leeds v Everton, tonight."
-  },
-  {
-   "id": "darts-quarter-finals",
-   "cat": "Sport",
-   "title": "Darts stars battle for semi-final spots",
+   "title": "Littler and Humphries meet in darts semi",
    "src": "Sky Sports",
-   "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-   "easy": "eight players are left at the world darts championship in london. they all play today, and four of them will go through. luke littler is the champion, and he faces rob cross tonight.",
-   "medium": "The World Darts Championship reaches the quarter finals today, with eight players left in London. Luke Littler is hoping to keep his title, but first he must beat Rob Cross this evening. Luke Humphries and Gary Anderson are also in action, and the winners will play again tomorrow.",
-   "hard": "Can anyone stop Luke Littler at \"Ally Pally\"? The champion meets Rob Cross tonight in the quarter-finals (best of 9 sets). Play starts at 12.30pm with Alan Soutar v Ryan Joyce; the evening session begins at 7pm. The semi-finals are on 2 January, and the final is on 3 January - first to 7 sets. The winner's prize: 1 million pounds!"
+   "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+   "easy": "luke littler is into the last four of the world darts championship. he beat rob cross in a very close match. tonight he plays luke humphries, and the winner will go through to the final.",
+   "medium": "Luke Littler is through to the semi finals of the World Darts Championship after a thrilling win over Rob Cross. He will face Luke Humphries tonight in a repeat of the final they played three years ago. Ryan Joyce and Ross Smith meet in the other match, both there for the first time.",
+   "hard": "Can anyone stop Luke Littler? The 19-year-old beat Rob Cross 5-3 on 1 January to reach his 4th world semi-final in a row; Cross (the 2018 champion) \"made it difficult straight from the start\", he said. Next up: Luke Humphries, who won 5-1 and hit 17 maximums. Play starts at 7.30pm on 2 January - first to 6 sets wins."
+  },
+  {
+   "id": "leeds-beat-everton",
+   "cat": "Sport",
+   "title": "Leeds climb to fourth with Everton win",
+   "src": "Goal",
+   "url": "https://www.goal.com/en-sg/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+   "easy": "leeds have climbed to fourth place in the premier league. they beat everton at home on the first day of the year. all three of their goals came in the first half, putting them well ahead.",
+   "medium": "Leeds United started the new year in style by beating Everton at Elland Road. They scored all three of their goals before the break, and Dominic Calvert Lewin got one of them against his old club. The win lifts Leeds to fourth in the Premier League, while Everton still can't find a way to win.",
+   "hard": "What a way to start 2027! Leeds beat Everton 3-1 on 1 January; the goals came from Noah Okafor (9 minutes), Sean Longstaff (24) and Dominic Calvert-Lewin, who struck just before half-time. Charly Alcaraz pulled 1 back after 80 minutes - too late. The result: Leeds are up to 4th (level on points with Liverpool), while Everton sit 14th with 0 wins in 5."
   }
  ]
 }
